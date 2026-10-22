@@ -1,0 +1,18 @@
+{
+ "batch_id": "2026-10-22-selftest",
+ "approval": "pending",
+ "note": "One test email to Musab's own Gmail to check the whole loop: approval by phone, sending, formatting.",
+ "items": [
+  {
+   "id": "selftest-1",
+   "business": "Self test",
+   "to": "musabalam22@gmail.com",
+   "region": "us",
+   "kind": "test",
+   "subject": "Outbox test: this is how a lead sees your email",
+   "body_text": "Hi Musab,\n\nThis is a test from your new outbox. If you can read this with your photo and signature below, sending works.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-22T00:00:00Z",
+   "status": "queued"
+  }
+ ]
+}
