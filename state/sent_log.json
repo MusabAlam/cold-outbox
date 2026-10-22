@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "at": "2026-10-22T21:35:34.420521+00:00",
+  "to": "musabalam22@gmail.com",
+  "subject": "Outbox test: this is how a lead sees your email",
+  "batch": "2026-10-22-selftest",
+  "status": "sent"
+ }
+]
