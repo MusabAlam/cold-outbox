@@ -223,7 +223,15 @@ def process_inbox(conn, s, all_batches, sup, inbox_state, events):
                     if b.get("approval_code") == code and b.get("approval") == "pending":
                         if re.match(r"^(ok|okay|yes|approve|approved|send|go)\b", word):
                             b["approval"] = "approved"; b["approved_at"] = NOW.isoformat()
-                            events.append(f"Batch {b['batch_id']} approved from phone.")
+                            drop = []
+                            ex = re.search(r"except\s+([\d ,&and]+)", word)
+                            if ex:
+                                drop = sorted({int(n) for n in re.findall(r"\d+", ex.group(1))})
+                                for n in drop:
+                                    if 1 <= n <= len(b["items"]):
+                                        b["items"][n - 1]["status"] = "dropped"
+                            note = f", dropped #{', #'.join(map(str, drop))}" if drop else ""
+                            events.append(f"Batch {b['batch_id']} approved from phone{note}.")
                         elif re.match(r"^(no|cancel|stop|hold)\b", word):
                             b["approval"] = "cancelled"
                             events.append(f"Batch {b['batch_id']} cancelled from phone.")
@@ -272,7 +280,8 @@ def send_digests(s, all_batches, events):
             lines += [f"{i}. {it.get('business','')} <{it['to']}>  {when}", f"   Subject: {it['subject']}"]
             lines += ["   " + l for l in it["body_text"].strip().splitlines() if l.strip()][:8]
             lines.append("")
-        lines += ["Reply OK to send all of these on schedule.", "Reply CANCEL to drop the batch.", "",
+        lines += ["Reply OK to send all of these on schedule.", "Reply OK except 3, 7 to send all but those numbers.",
+                  "Reply CANCEL to drop the batch.", "",
                   "Nothing goes out until you reply OK."]
         system_mail(s, None, f"[Outbox] Approve {len(b['items'])} emails: {b['batch_id']} [code {b['approval_code']}]", "\n".join(lines))
         b["digest_sent"] = NOW.isoformat()
