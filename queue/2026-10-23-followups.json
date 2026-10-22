@@ -171,5 +171,7 @@
    "local_send_hour_utc": 12,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "6CVG0",
+ "digest_sent": "2026-10-22T21:33:29.569669+00:00"
 }
