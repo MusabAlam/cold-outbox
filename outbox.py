@@ -133,7 +133,7 @@ def render(item):
         f'<p style="margin:0 0 16px;">{html.escape(p).replace(chr(10), "<br>")}</p>' for p in body.split("\n\n")
     )
     tpl = (ROOT / "templates" / f"{item.get('template', 'letter')}.html").read_text(encoding="utf-8")
-    page = (tpl.replace("{{BODY_HTML}}", paras).replace("{{AVATAR}}", CFG["avatar_url"])
+    page = (tpl.replace("{{BODY_HTML}}", paras).replace("{{AVATAR}}", "cid:avatar")
                .replace("{{SIGNATURE_LINE}}", signature_line(region)).replace("{{ADDRESS}}", html.escape(CFG["address"]))
                .replace("{{SUBJECT}}", html.escape(item["subject"])))
     return plain, page
@@ -152,6 +152,10 @@ def build(item, in_reply_to=None):
         m["References"] = in_reply_to
     m.set_content(plain)
     m.add_alternative(page, subtype="html")
+    # photo travels inside the email (no public hosting needed)
+    html_part = m.get_payload()[1]
+    html_part.add_related((ROOT / "templates" / "musab-avatar.jpg").read_bytes(), "image", "jpeg", cid="<avatar>",
+                          filename="musab.jpg")
     return m
 
 
@@ -415,6 +419,9 @@ def main():
     st = load("run_state.json", {})
     events = []
     all_batches = batches()
+    if not a.dry_run and not os.environ.get("TITAN_PASSWORD"):
+        print("TITAN_PASSWORD secret is not set yet; nothing to do.")
+        return
     if a.dry_run:
         for p, b in all_batches:
             b["approval"] = "approved" if b.get("approval") == "pending" else b.get("approval")
