@@ -114,8 +114,8 @@ def first_lines(text, n=4):
 # ---------- rendering ----------
 def signature_line(region):
     if region == "me":
-        return f"Web &amp; UX Designer &middot; WhatsApp: {CFG['whatsapp']} &middot; {CFG['website']}"
-    return f"Web &amp; UX Designer &middot; {CFG['website']} &middot; {CFG['linkedin']}"
+        return f"Web &amp; UX Designer<br>WhatsApp: {CFG['whatsapp']} &middot; {CFG['website']}"
+    return f"Web &amp; UX Designer<br>{CFG['website']} &middot; {CFG['linkedin']}"
 
 
 def signature_text(region):
