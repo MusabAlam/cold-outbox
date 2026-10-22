@@ -5,5 +5,12 @@
   "subject": "Outbox test: this is how a lead sees your email",
   "batch": "2026-10-22-selftest",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-22T21:42:30.060529+00:00",
+  "to": "musabalam22@gmail.com",
+  "subject": "Outbox test 2: bigger photo",
+  "batch": "2026-10-22-selftest-2",
+  "status": "sent"
  }
 ]
