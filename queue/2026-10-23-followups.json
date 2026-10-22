@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-23-followups",
- "approval": "pending",
+ "approval": "approved",
  "note": "Follow-up #1 for Oct 15-20 leads, problem re-checked live on Oct 23.",
  "items": [
   {
@@ -173,5 +173,6 @@
   }
  ],
  "approval_code": "X89NV",
- "digest_sent": "2026-10-22T21:53:20.033386+00:00"
+ "digest_sent": "2026-10-22T21:53:20.033386+00:00",
+ "approved_at": "2026-10-22T21:55:32.050379+00:00"
 }
