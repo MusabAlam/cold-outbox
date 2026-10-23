@@ -167,5 +167,7 @@
    "local_send_hour_utc": 23,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "3WDV2",
+ "digest_sent": "2026-10-23T21:13:12.689480+00:00"
 }
