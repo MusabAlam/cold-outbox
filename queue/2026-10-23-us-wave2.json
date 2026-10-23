@@ -1,0 +1,34 @@
+{
+ "batch_id": "2026-10-23-us-wave2",
+ "approval": "pending",
+ "items": [
+  {
+   "id": "us2-01",
+   "business": "CrossFit Fair Oaks Ranch",
+   "to": "info@crossfitfairoaksranch.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "gym / CrossFit",
+   "country": "US",
+   "subject": "CrossFit Fair Oaks Ranch, a security warning on your website",
+   "body_text": "Hi CrossFit Fair Oaks Ranch team,\n\nI spent some time on your CrossFit Fair Oaks Ranch website and noticed the secure version shows a \"Your connection is not private\" warning. Its security certificate is for another site and expired in 2019.\n\nMost people back out at that warning, so they never see your class times or the Get Started form.\n\nYou can check it in 10 seconds: type https:// before your web address in Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T14:05:00Z",
+   "local_send_hour_utc": 14,
+   "status": "queued"
+  },
+  {
+   "id": "us2-02",
+   "business": "John the Greek Restaurant",
+   "to": "info@johnthegreek.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "restaurant",
+   "country": "US",
+   "subject": "John, your website shrinks to tiny text on phones",
+   "body_text": "Hi John,\n\nI spent some time on your John the Greek Restaurant website and noticed that on a phone it shows the shrunken desktop layout, so the hours and menu are too small to read.\n\nMost people check a restaurant on their phone, and a page they have to pinch and zoom loses them. Your phone number can't be tapped either.\n\nYou can check it in 10 seconds: open your web address on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T14:15:00Z",
+   "local_send_hour_utc": 14,
+   "status": "queued"
+  }
+ ]
+}
