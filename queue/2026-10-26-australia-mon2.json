@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-26-australia-mon2",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "id": "au3-01",
@@ -169,5 +169,6 @@
   }
  ],
  "approval_code": "3WDV2",
- "digest_sent": "2026-10-23T21:13:12.689480+00:00"
+ "digest_sent": "2026-10-23T21:13:12.689480+00:00",
+ "approved_at": "2026-10-23T21:30:25.173946+00:00"
 }
