@@ -156,5 +156,7 @@
    "local_send_hour_utc": 4,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "LUAC5",
+ "digest_sent": "2026-10-23T03:35:55.591234+00:00"
 }
