@@ -182,5 +182,7 @@
    "local_send_hour_utc": 9,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "I3440",
+ "digest_sent": "2026-10-23T22:24:42.010122+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-26-middle-east-mon2",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "id": "me2-01",
@@ -169,5 +169,6 @@
   }
  ],
  "approval_code": "1VXIN",
- "digest_sent": "2026-10-23T22:08:14.738894+00:00"
+ "digest_sent": "2026-10-23T22:08:14.738894+00:00",
+ "approved_at": "2026-10-23T22:24:42.010122+00:00"
 }
