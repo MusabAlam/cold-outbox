@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-23-us-wave2",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "id": "us2-01",
@@ -32,5 +32,6 @@
   }
  ],
  "approval_code": "81KXJ",
- "digest_sent": "2026-10-23T05:05:58.014823+00:00"
+ "digest_sent": "2026-10-23T05:05:58.014823+00:00",
+ "approved_at": "2026-10-23T05:22:45.833479+00:00"
 }
