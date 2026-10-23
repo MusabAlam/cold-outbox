@@ -15,7 +15,9 @@
    "body_text": "Hi Lisa,\n\nI checked again today, and every Book Now button on your site still opens a blank booking page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T15:35:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278075705.2135.8237543094719010643@musabalam.com>"
   },
   {
    "id": "fu1-03",
@@ -29,7 +31,9 @@
    "body_text": "Hi Tamara,\n\nI checked again today, and your Videos page still has the template heading \"It all begins with an idea\" on it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T15:41:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278083268.2135.6520113558052792811@musabalam.com>"
   },
   {
    "id": "fu1-04",
@@ -43,7 +47,9 @@
    "body_text": "Hi Jessica,\n\nI checked again today, and your Botox page still shows up in Google and the browser tab as \"Contact Us.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T14:35:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278090780.2135.15568822264934258726@musabalam.com>"
   },
   {
    "id": "fu1-05",
@@ -57,7 +63,9 @@
    "body_text": "Hi Silk Touch team,\n\nI checked again today, and your Video Gallery still reads \"Videos of our popular treatments coming soon\" with no videos on it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T14:41:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278100993.2135.1709984166172800079@musabalam.com>"
   },
   {
    "id": "fu1-06",
@@ -71,7 +79,9 @@
    "body_text": "Hi Dr. Jensen,\n\nI checked again today, and your Resources page still shows the Squarespace sample text \"It all begins with an idea\" on a blog post.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T14:47:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278109306.2135.13841691887924424365@musabalam.com>"
   },
   {
    "id": "fu1-07",
@@ -85,7 +95,9 @@
    "body_text": "Hi Lisa,\n\nI checked again today, and your CO2 Lift Pro Mask page still shows up in Google as \"Pearl Medical Aesthein Boise.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T14:53:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T18:39:14.093160+00:00",
+   "message_id": "<179278118019.2135.17102713108804517933@musabalam.com>"
   },
   {
    "id": "fu1-09",

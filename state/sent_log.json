@@ -96,5 +96,47 @@
   "subject": "T Nails & Spa, your web address opens a gambling site",
   "batch": "2026-10-23-us-austin-phoenix",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:39:17.680511+00:00",
+  "to": "info@skinwell.co",
+  "subject": "Re: Lisa, your Book Now button opens a blank page",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:40:32.806786+00:00",
+  "to": "info@evomedspa.com",
+  "subject": "Re: Tamara, your Videos page still says \"It all begins with an idea\"",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:41:47.936300+00:00",
+  "to": "jessica@premieraestheticsofidaho.com",
+  "subject": "Re: Jessica, your Botox page shows up as \"Contact Us\"",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:43:30.066708+00:00",
+  "to": "info@silktouchmedspa.com",
+  "subject": "Re: Your Video Gallery still says \"coming soon\"",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:44:53.194118+00:00",
+  "to": "Info@mindful-medspa.com",
+  "subject": "Re: Dr. Jensen, your blog still has template text",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T18:46:20.329931+00:00",
+  "to": "info@pearlboise.com",
+  "subject": "Re: Lisa, your CO2 page shows up as \"Aesthein\" in Google",
+  "batch": "2026-10-23-followups",
+  "status": "sent"
  }
 ]
