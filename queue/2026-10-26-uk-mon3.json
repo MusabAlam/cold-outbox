@@ -12,10 +12,11 @@
    "country": "UK",
    "city": "Leeds",
    "subject": "Dr Rai, two popups stacked on your phone homepage",
-   "body_text": "I spent some time on your Meliora Dental website and noticed that on a phone, the \"We are now open Sundays\" popup opens right on top of the cookie banner, with a chat bubble beside it.\n\nVisitors must clear two layers before seeing anything, and that is when many tap back.\n\nYou can check it in 10 seconds: open the homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Rai,\n\nI spent some time on your Meliora Dental website and noticed that on a phone, the \"We are now open Sundays\" popup opens right on top of the cookie banner, with a chat bubble beside it.\n\nVisitors must clear two layers before seeing anything, and that is when many tap back.\n\nYou can check it in 10 seconds: open the homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T08:38:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Rai"
   },
   {
    "id": "uk3-02",
@@ -27,10 +28,11 @@
    "country": "UK",
    "city": "Leeds",
    "subject": "Dr Thornton, two different GDC numbers for you",
-   "body_text": "I spent some time on your Ivory Dental website and noticed your About Us page lists you with GDC number 72022, while the Meet the Team page gives you 113816 and shows 72022 under Robert Campbell.\n\nPatients who check a dentist's registration before booking will spot the mismatch. Your own photo is also still a grey placeholder.\n\nYou can check it in 10 seconds: compare your card on both pages.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Thornton,\n\nI spent some time on your Ivory Dental website and noticed your About Us page lists you with GDC number 72022, while the Meet the Team page gives you 113816 and shows 72022 under Robert Campbell.\n\nPatients who check a dentist's registration before booking will spot the mismatch. Your own photo is also still a grey placeholder.\n\nYou can check it in 10 seconds: compare your card on both pages.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T08:45:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Thornton"
   },
   {
    "id": "uk3-03",
@@ -42,10 +44,11 @@
    "country": "UK",
    "city": "Leeds",
    "subject": "Dr Hawker, your Dental Fees page shows no prices",
-   "body_text": "I spent some time on your Rawdon Lights Dental Care website and noticed the Dental Fees page has an \"Our Fees\" heading with nothing underneath it: just white space.\n\nNervous patients want a rough cost before calling, so an empty fees page sends many elsewhere. The only email on the site is also a personal Hotmail address.\n\nYou can check it in 10 seconds: click Dental Fees in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Hawker,\n\nI spent some time on your Rawdon Lights Dental Care website and noticed the Dental Fees page has an \"Our Fees\" heading with nothing underneath it: just white space.\n\nNervous patients want a rough cost before calling, so an empty fees page sends many elsewhere. The only email on the site is also a personal Hotmail address.\n\nYou can check it in 10 seconds: click Dental Fees in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T08:52:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Hawker"
   },
   {
    "id": "uk3-04",

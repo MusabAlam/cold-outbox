@@ -12,10 +12,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Yarraville Dental team, emergency card shows children's text",
-   "body_text": "I spent some time on your Yarraville Dental website and noticed the \"Emergency Dentist\" card on the homepage describes kids' care instead: \"Our kid-friendly dentists make every visit easy and stress-free\".\n\nSomeone in pain may read that and call another clinic. Also, the 0400 509 492 number in the homepage contact block rings the landline.\n\nYou can check it in 10 seconds: scroll your homepage to the Emergency Dentist card.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Yarraville Dental team,\n\nI spent some time on your Yarraville Dental website and noticed the \"Emergency Dentist\" card on the homepage describes kids' care instead: \"Our kid-friendly dentists make every visit easy and stress-free\".\n\nSomeone in pain may read that and call another clinic. Also, the 0400 509 492 number in the homepage contact block rings the landline.\n\nYou can check it in 10 seconds: scroll your homepage to the Emergency Dentist card.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:41:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Yarraville Dental team"
   },
   {
    "id": "au3-02",
@@ -27,10 +28,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Dr Lee, Chrome marks your site \"Not secure\"",
-   "body_text": "I spent some time on your Smilee Dental website and noticed Chrome shows \"Not secure\" next to the address on every page, including the contact form where patients type their details.\n\nMany people leave a health site when they see that warning. Also, the Meet our Dentist page lists you as \"Principle Dentist\".\n\nYou can check it in 10 seconds: type your web address into Chrome and look left of it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Lee,\n\nI spent some time on your Smilee Dental website and noticed Chrome shows \"Not secure\" next to the address on every page, including the contact form where patients type their details.\n\nMany people leave a health site when they see that warning. Also, the Meet our Dentist page lists you as \"Principle Dentist\".\n\nYou can check it in 10 seconds: type your web address into Chrome and look left of it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:50:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Lee"
   },
   {
    "id": "au3-03",
@@ -42,10 +44,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Dr Savage, your website shows \"Account Suspended\"",
-   "body_text": "I spent some time on your Wonder Smiles website and noticed it no longer loads the practice site. Every visit now lands on a plain page that says \"Account Suspended. This Account has been suspended.\"\n\nAnyone checking you on Google before booking sees that and will likely assume the clinic has closed.\n\nYou can check it in 10 seconds: open your web address on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Savage,\n\nI spent some time on your Wonder Smiles website and noticed it no longer loads the practice site. Every visit now lands on a plain page that says \"Account Suspended. This Account has been suspended.\"\n\nAnyone checking you on Google before booking sees that and will likely assume the clinic has closed.\n\nYou can check it in 10 seconds: open your web address on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:59:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Savage"
   },
   {
    "id": "au3-04",
@@ -57,10 +60,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Dr Ek, your Promotions link opens a 404 page",
-   "body_text": "I spent some time on your EK Dental Surgery website and noticed the \"Promotions\" link in the footer of every page opens \"ERROR 404 Page Not Found\".\n\nPeople clicking it want a deal, so a dead end loses ready-to-book patients. Also, the Initial Dental Consultation page shows a broken image box instead of a photo.\n\nYou can check it in 10 seconds: scroll to the footer on your homepage and click Promotions.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Ek,\n\nI spent some time on your EK Dental Surgery website and noticed the \"Promotions\" link in the footer of every page opens \"ERROR 404 Page Not Found\".\n\nPeople clicking it want a deal, so a dead end loses ready-to-book patients. Also, the Initial Dental Consultation page shows a broken image box instead of a photo.\n\nYou can check it in 10 seconds: scroll to the footer on your homepage and click Promotions.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:08:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Ek"
   },
   {
    "id": "au3-05",
@@ -72,10 +76,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Dr Yannopoulos, homepage children's link opens an error page",
-   "body_text": "I spent some time on your Brunswick Dental Group website and noticed the \"Children's Dentist In Brunswick\" card on the homepage opens \"The page can't be found.\"\n\nParents looking for a kids' dentist hit a dead end right after your homepage. The Orthodontics card has a similar fault: it just reloads the homepage.\n\nYou can check it in 10 seconds: scroll your homepage to the treatment cards and click Children's Dentist In Brunswick.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dr Yannopoulos,\n\nI spent some time on your Brunswick Dental Group website and noticed the \"Children's Dentist In Brunswick\" card on the homepage opens \"The page can't be found.\"\n\nParents looking for a kids' dentist hit a dead end right after your homepage. The Orthodontics card has a similar fault: it just reloads the homepage.\n\nYou can check it in 10 seconds: scroll your homepage to the treatment cards and click Children's Dentist In Brunswick.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:17:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dr Yannopoulos"
   },
   {
    "id": "au3-06",
@@ -87,10 +92,11 @@
    "country": "Australia",
    "city": "Mornington",
    "subject": "Gaia Skin Clinic team, your phone number won't dial",
-   "body_text": "I spent some time on your Gaia Skin Clinic website and noticed the phone number in the footer of every page doesn't dial: tapping it just jumps to the top of the page.\n\nPatients on a phone can't call you in one tap, so many will move on. \"Rosacea\" is also spelt \"Rosecea\" in the menu.\n\nYou can check it in 10 seconds: tap the number at the bottom of your homepage on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Gaia Skin Clinic team,\n\nI spent some time on your Gaia Skin Clinic website and noticed the phone number in the footer of every page doesn't dial: tapping it just jumps to the top of the page.\n\nPatients on a phone can't call you in one tap, so many will move on. \"Rosacea\" is also spelt \"Rosecea\" in the menu.\n\nYou can check it in 10 seconds: tap the number at the bottom of your homepage on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:26:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Gaia Skin Clinic team"
   },
   {
    "id": "au3-07",
@@ -102,10 +108,11 @@
    "country": "Australia",
    "city": "Melbourne",
    "subject": "Skin Boutique team, template text left in your reviews",
-   "body_text": "I spent some time on your Skin Boutique website and noticed one of the reviews on the homepage reads \"Add customer reviews and testimonials to showcase your store's happy customers.\" signed \"Author's name\".\n\nPlaceholder text between real reviews makes visitors doubt the genuine ones. Your About Us page still says five locations, while the homepage says eight.\n\nYou can check it in 10 seconds: scroll your homepage to the reviews and read the second one.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Skin Boutique team,\n\nI spent some time on your Skin Boutique website and noticed one of the reviews on the homepage reads \"Add customer reviews and testimonials to showcase your store's happy customers.\" signed \"Author's name\".\n\nPlaceholder text between real reviews makes visitors doubt the genuine ones. Your About Us page still says five locations, while the homepage says eight.\n\nYou can check it in 10 seconds: scroll your homepage to the reviews and read the second one.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:35:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "The Skin Boutique team"
   },
   {
    "id": "au3-08",

@@ -72,10 +72,11 @@
    "country": "Saudi Arabia",
    "city": "Riyadh",
    "subject": "Divinia Clinic team, your Book Now button leads nowhere",
-   "body_text": "I spent some time on your Divinia Clinic website and noticed every \"Book Now\" and \"Book an Appointment\" button opens an error page saying the \"endpoint is offline\" instead of a booking form.\n\nThat is how new patients book, so most stop there. The \"Contact Us\" WhatsApp button also has no Saudi country code, so it won't open a chat.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Divinia Clinic team,\n\nI spent some time on your Divinia Clinic website and noticed every \"Book Now\" and \"Book an Appointment\" button opens an error page saying the \"endpoint is offline\" instead of a booking form.\n\nThat is how new patients book, so most stop there. The \"Contact Us\" WhatsApp button also has no Saudi country code, so it won't open a chat.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:36:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Divinia Clinic team"
   },
   {
    "id": "me2-06",
@@ -102,10 +103,11 @@
    "country": "Saudi Arabia",
    "city": "Riyadh",
    "subject": "Fahad, your booking form's terms link goes elsewhere",
-   "body_text": "I spent some time on your Skin Vision website and noticed the \"terms and conditions\" link on your booking form goes to an unrelated placeholder website, not your own terms.\n\nPatients who check it land on someone else's site right as they book. Your homepage also plays a six-scene intro before any service or phone number appears.\n\nYou can check it in 10 seconds: tap \"terms and conditions\" under your booking form.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Fahad,\n\nI spent some time on your Skin Vision website and noticed the \"terms and conditions\" link on your booking form goes to an unrelated placeholder website, not your own terms.\n\nPatients who check it land on someone else's site right as they book. Your homepage also plays a six-scene intro before any service or phone number appears.\n\nYou can check it in 10 seconds: tap \"terms and conditions\" under your booking form.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:46:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Fahad"
   },
   {
    "id": "me2-08",
@@ -132,10 +134,11 @@
    "country": "Saudi Arabia",
    "city": "Riyadh",
    "subject": "Dora Clinic team, your booking buttons have no app link",
-   "body_text": "I spent some time on your Dora Clinic website and noticed every \"Book your appointment\" button scrolls to a section saying \"Book from the app\", but there is no App Store or Google Play link on the page.\n\nA patient ready to book has nowhere to tap. Your five branches also show no phone number or street address.\n\nYou can check it in 10 seconds: tap \"Book your appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "body_text": "Hi Dora Clinic team,\n\nI spent some time on your Dora Clinic website and noticed every \"Book your appointment\" button scrolls to a section saying \"Book from the app\", but there is no App Store or Google Play link on the page.\n\nA patient ready to book has nowhere to tap. Your five branches also show no phone number or street address.\n\nYou can check it in 10 seconds: tap \"Book your appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:56:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "queued",
+   "greeting": "Dora Clinic team"
   },
   {
    "id": "me2-10",
