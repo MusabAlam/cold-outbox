@@ -117,7 +117,9 @@
    "body_text": "I spent some time on your Victoria Clinic website and noticed the homepage says \"we work from 11am till 10pm\", but the opening hours on the same page close at 7pm or 8pm every day.\n\nEvening patients may ring or turn up after you've closed. The About page also spells your name \"Dr. Mara\".\n\nYou can check it in 10 seconds: compare the \"Late appointments\" box with the \"Visit us\" hours.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T08:38:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276572609.2100.14446007795262933729@musabalam.com>"
   },
   {
    "id": "uk1-08",
@@ -132,7 +134,9 @@
    "body_text": "I spent some time on your Poundswick Lane Dental Practice website and noticed the blue \"Telephone: 0161 499 3141\" button can't be tapped on a phone, and the page shows a shrunken desktop layout.\n\nMost people look for a dentist on their phone, and many give up when they must zoom in and type the number.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap that button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T08:49:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276580993.2100.11991886461066876705@musabalam.com>"
   }
  ],
  "approval_code": "C5I4R",

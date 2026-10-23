@@ -14,7 +14,9 @@
    "body_text": "Hi Tammy,\n\nI spent some time on your Bamboo Nails & Spa website and noticed the \"BOOK NOW\" button on the homepage just reopens your homepage in a new tab, with no booking form.\n\nSomeone ready to book from their phone hits a dead end. Your footer also still shows template text: \"Nail Salon 111\", \"Nail Salon 222\", \"Nail Salon 333\".\n\nYou can check it in 10 seconds: open your website on your phone and tap \"BOOK NOW\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T13:38:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276589063.2100.17064189016302277340@musabalam.com>"
   },
   {
    "id": "us1-02",
@@ -28,7 +30,9 @@
    "body_text": "Hi Olive Nails & Spa team,\n\nI spent some time on your Olive Nails & Spa website and noticed it no longer loads: the address now opens a GoDaddy page saying the domain \"is parked free\".\n\nAnyone tapping through from Google sees no prices, hours or phone number, so many book the next salon. It worked in March, so this may be a quick fix.\n\nYou can check it in 10 seconds: type your website address into any browser.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T13:47:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276598897.2100.7800800828199305464@musabalam.com>"
   },
   {
    "id": "us1-03",
@@ -42,7 +46,9 @@
    "body_text": "Hi T Nails & Spa team,\n\nI spent some time on your T Nails & Spa website and noticed the address now forwards to an Indonesian slot-gambling page titled \"TOKYO88 - Link Situs Slot\". Nothing about your salon appears.\n\nSomeone checking your prices or hours lands on a gambling page instead, which makes the salon look closed or unsafe.\n\nYou can check it in 10 seconds: type your website address into your phone's browser.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T13:56:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276607031.2100.9635174111574213671@musabalam.com>"
   },
   {
    "id": "us1-04",

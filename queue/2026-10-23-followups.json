@@ -169,7 +169,9 @@
    "body_text": "Hi there,\n\nI checked again today, and your homepage still has no main headline telling Google you're a med spa in Spartanburg.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T12:35:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T14:27:25.381819+00:00",
+   "message_id": "<179276564827.2100.17228562794526923414@musabalam.com>"
   }
  ],
  "approval_code": "X89NV",
