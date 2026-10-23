@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-23-us-austin-phoenix",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "id": "us1-01",
@@ -74,5 +74,6 @@
   }
  ],
  "approval_code": "2OGUR",
- "digest_sent": "2026-10-23T00:30:10.482150+00:00"
+ "digest_sent": "2026-10-23T00:30:10.482150+00:00",
+ "approved_at": "2026-10-23T05:23:43.344403+00:00"
 }
