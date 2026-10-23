@@ -12,5 +12,47 @@
   "subject": "Outbox test 2: bigger photo",
   "batch": "2026-10-22-selftest-2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:38:01.994099+00:00",
+  "to": "info@avaloncaredentalpractice.co.uk",
+  "subject": "Nicole, the email link on your site bounces",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:39:36.340062+00:00",
+  "to": "reception@vallancedentalcentre.com",
+  "subject": "Kelsie, a homepage Contact Us button does nothing",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:40:59.680397+00:00",
+  "to": "info@manchesterdental.co.uk",
+  "subject": "Nafees, chiropody listed on your dental homepage",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:42:43.021188+00:00",
+  "to": "info@exceldental.co.uk",
+  "subject": "Moiz, your Gallery page shows an error",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:44:05.361769+00:00",
+  "to": "info@claritydentalclinic.co.uk",
+  "subject": "Suleman, your website shows a security warning",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T09:45:35.704418+00:00",
+  "to": "admin@smilecare.co.uk",
+  "subject": "Broom Lane Dental Care, your website is offline",
+  "batch": "2026-10-23-uk-dentists",
+  "status": "sent"
  }
 ]

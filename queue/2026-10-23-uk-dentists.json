@@ -15,7 +15,9 @@
    "body_text": "I spent some time on your Avalon Care Dental Practice website and noticed the email link on every page shows info@avaloncaredentalpractice.co.uk but actually opens an email to info@avalondentalcarepractice.co.uk, a domain that doesn't exist.\n\nPatients who email you that way get a bounce and may not try again.\n\nYou can check it in 10 seconds: click the email address on your Contact Us page and read the \"To\" line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T07:32:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274828105.2106.17140049378561797556@musabalam.com>"
   },
   {
    "id": "uk1-02",
@@ -30,7 +32,9 @@
    "body_text": "I spent some time on your Vallance Dental Centre website and noticed the \"Contact Us\" button on the \"Hygienist Appointments Open Now!\" homepage slide goes nowhere. It just jumps back to the top.\n\nAnyone ready to book a hygiene visit hits a dead end. The slider also still shows \"Fresh Summer, Fresh Smile!\" in late October.\n\nYou can check it in 10 seconds: wait for the hygienist slide on your homepage and press Contact Us.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T07:43:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274837599.2106.6458513405739412753@musabalam.com>"
   },
   {
    "id": "uk1-03",
@@ -45,7 +49,9 @@
    "body_text": "I spent some time on your Manchester Dental website and noticed your homepage lists \"chiropody\" (foot care) among your dental services, and your online booking link is spelt \"Make An Appoinment\".\n\nSlips like these make implant patients wonder about attention to detail before they spend thousands.\n\nYou can check it in 10 seconds: open your homepage, press Ctrl+F and search for \"chiropody\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T07:54:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274845934.2106.16188389801076847448@musabalam.com>"
   },
   {
    "id": "uk1-04",
@@ -60,7 +66,9 @@
    "body_text": "I spent some time on your Excel Dental website and noticed the Gallery link in the top menu opens a page saying only \"There has been a critical error on this website.\" Brooklyn Court's Gallery does the same.\n\nPatients considering implants or veneers look there for results before calling. The Brooklyn Court homepage also says \"Welcome to Booklyn Court Dental\".\n\nYou can check it in 10 seconds: open either site and click Gallery.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T08:05:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274856268.2106.4475861256895114091@musabalam.com>"
   },
   {
    "id": "uk1-05",
@@ -75,7 +83,9 @@
    "body_text": "I spent some time on your Clarity Dental Clinic website and noticed its secure version opens a full-page \"Your connection is not private\" warning in Chrome, because the security certificate belongs to another company's domain.\n\nMost patients close the tab at that warning instead of clicking through. Your appointment form also says \"Recieve Reply by Mail\".\n\nYou can check it in 10 seconds: open your site in Chrome with https in front of the address.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T08:16:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274864502.2106.1808693778032685776@musabalam.com>"
   },
   {
    "id": "uk1-06",
@@ -90,7 +100,9 @@
    "body_text": "I spent some time on your Broom Lane Dental Care website and noticed it only shows a hosting company page saying \"The site is currently not available due to an ongoing maintenance.\" There's no phone number, address or opening hours on it.\n\nPatients searching for a dentist in Levenshulme who land there will simply book with the next practice.\n\nYou can check it in 10 seconds: type your website address into any browser.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T08:27:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T09:37:58.405457+00:00",
+   "message_id": "<179274873536.2106.12088238945127113572@musabalam.com>"
   },
   {
    "id": "uk1-07",
