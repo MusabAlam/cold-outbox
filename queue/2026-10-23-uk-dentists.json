@@ -122,5 +122,7 @@
    "local_send_hour_utc": 7,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "C5I4R",
+ "digest_sent": "2026-10-23T00:21:50.395678+00:00"
 }
