@@ -58,5 +58,7 @@
    "local_send_hour_utc": 8,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "8O9YP",
+ "digest_sent": "2026-10-23T04:57:28.141094+00:00"
 }
