@@ -1,0 +1,62 @@
+{
+ "batch_id": "2026-10-26-uk-wave2",
+ "approval": "pending",
+ "items": [
+  {
+   "id": "uk2-01",
+   "business": "Hunan",
+   "to": "hannihayes98@gmail.com",
+   "region": "eu",
+   "kind": "first",
+   "niche": "Restaurant",
+   "country": "UK",
+   "subject": "Hunan team, your Reservations page says you open at 11.30pm",
+   "body_text": "Hi Hunan team,\n\nI spent some time on your Hunan Restaurant website and noticed the Reservations page says you are open \"Tuesday - Sunday 11.30pm -21.30pm\", and the homepage lists Friday-Saturday as opening at \"12.00 am\".\n\nSomeone planning lunch could read that as closed until late at night and book somewhere else.\n\nYou can check it in 10 seconds: open Reservations from the menu and read the first line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-26T08:34:00Z",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "uk2-02",
+   "business": "Total Chi Yoga",
+   "to": "hello@totalchi.com",
+   "region": "eu",
+   "kind": "first",
+   "niche": "Yoga / Pilates studio",
+   "country": "UK",
+   "subject": "Total Chi team, September promo still on your prices page",
+   "body_text": "Hi Total Chi team,\n\nI spent some time on your Total Chi website and noticed the Group Classes prices page still shows \"SEPTEMBER PROMO: £49.50 for your 1st year\" now we're in late October.\n\nAn out-of-date offer makes new clients wonder whether the other prices are current. The yoga card also reads \"10 Classes (£180)\", which looks like £180 per class rather than £18.\n\nYou can check it in 10 seconds: open Prices, then Group Classes.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-26T08:46:00Z",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "uk2-03",
+   "business": "Hart's Bakery",
+   "to": "orders@hartsbakery.co.uk",
+   "region": "eu",
+   "kind": "first",
+   "niche": "Bakery",
+   "country": "UK",
+   "subject": "Hart's Bakery team, a security warning on your website",
+   "body_text": "Hi Hart's Bakery team,\n\nI spent some time on your Hart's Bakery website and noticed the secure (https) version shows a \"Your connection is not private\" warning, because its security certificate belongs to a different website.\n\nMany browsers and links now open the secure version by default, and most people back out at that warning. The normal version shows \"Not secure\" too.\n\nYou can check it in 10 seconds: type https:// before your web address in Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-26T08:58:00Z",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "uk2-04",
+   "business": "Thinktank Marketing",
+   "to": "stuart@ttmarketing.co.uk",
+   "region": "eu",
+   "kind": "first",
+   "niche": "Marketing agency",
+   "country": "UK",
+   "subject": "Thinktank team, your contact link opens a gambling page",
+   "body_text": "Hi Thinktank team,\n\nOne designer to another: I spent some time on your Thinktank website and noticed the \"contact\" link opens an Indonesian slots and lottery page titled \"DENTOTO\" instead of your contact page.\n\nFor a prospect vetting an agency, that click ends the conversation, and it usually points to a hack. Your about, services, clients and news pages also return \"404 Page Not Found\".\n\nYou can check it in 10 seconds: open your homepage and tap \"contact\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-26T09:10:00Z",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  }
+ ]
+}
