@@ -1,0 +1,76 @@
+{
+ "batch_id": "2026-10-23-us-austin-phoenix",
+ "approval": "pending",
+ "items": [
+  {
+   "id": "us1-01",
+   "business": "Bamboo Nails & Spa",
+   "to": "bamboonailsrr@gmail.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "nail salon / spa",
+   "country": "US",
+   "subject": "Tammy, your Book Now button books nothing",
+   "body_text": "Hi Tammy,\n\nI spent some time on your Bamboo Nails & Spa website and noticed the \"BOOK NOW\" button on the homepage just reopens your homepage in a new tab, with no booking form.\n\nSomeone ready to book from their phone hits a dead end. Your footer also still shows template text: \"Nail Salon 111\", \"Nail Salon 222\", \"Nail Salon 333\".\n\nYou can check it in 10 seconds: open your website on your phone and tap \"BOOK NOW\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T13:38:00Z",
+   "local_send_hour_utc": 13,
+   "status": "queued"
+  },
+  {
+   "id": "us1-02",
+   "business": "Olive Nails & Spa",
+   "to": "ngocmy78660@yahoo.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "nail salon / spa",
+   "country": "US",
+   "subject": "Olive Nails & Spa, your website now shows a parking page",
+   "body_text": "Hi Olive Nails & Spa team,\n\nI spent some time on your Olive Nails & Spa website and noticed it no longer loads: the address now opens a GoDaddy page saying the domain \"is parked free\".\n\nAnyone tapping through from Google sees no prices, hours or phone number, so many book the next salon. It worked in March, so this may be a quick fix.\n\nYou can check it in 10 seconds: type your website address into any browser.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T13:47:00Z",
+   "local_send_hour_utc": 13,
+   "status": "queued"
+  },
+  {
+   "id": "us1-03",
+   "business": "T Nails & Spa",
+   "to": "mono_yumi1911@yahoo.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "nail salon / spa",
+   "country": "US",
+   "subject": "T Nails & Spa, your web address opens a gambling site",
+   "body_text": "Hi T Nails & Spa team,\n\nI spent some time on your T Nails & Spa website and noticed the address now forwards to an Indonesian slot-gambling page titled \"TOKYO88 - Link Situs Slot\". Nothing about your salon appears.\n\nSomeone checking your prices or hours lands on a gambling page instead, which makes the salon look closed or unsafe.\n\nYou can check it in 10 seconds: type your website address into your phone's browser.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T13:56:00Z",
+   "local_send_hour_utc": 13,
+   "status": "queued"
+  },
+  {
+   "id": "us1-04",
+   "business": "JC Family Dental",
+   "to": "jcfamilydentalaz@gmail.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "dental clinic",
+   "country": "US",
+   "subject": "Dr. Chung, your \"Call us today\" button does nothing",
+   "body_text": "Hi Dr. Chung,\n\nI spent some time on your JC Family Dental website and noticed the red \"Call us today at (602) 375-8646\" button on the homepage does nothing when tapped.\n\nMost patients search on their phone, and when that button doesn't call, some just try the next office. Your Blog page also still shows the builder's sample post.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap the red button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T15:38:00Z",
+   "local_send_hour_utc": 15,
+   "status": "queued"
+  },
+  {
+   "id": "us1-05",
+   "business": "Arizona Dental",
+   "to": "info@arizonadental.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "dental clinic",
+   "country": "US",
+   "subject": "Dr. Gerard, two different sets of hours on your site",
+   "body_text": "Hi Dr. Gerard,\n\nI spent some time on your Arizona Dental website and noticed the Contact page lists both offices as open \"Mon-Sat: 7am-7pm\", while the hours box lower down says Friday 8am-2pm and Saturday closed.\n\nPatients can't tell which is right, and some will turn up to a locked door or book elsewhere.\n\nYou can check it in 10 seconds: open your Contact page and compare the hours under each address with the ones at the bottom.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-23T15:47:00Z",
+   "local_send_hour_utc": 15,
+   "status": "queued"
+  }
+ ]
+}
