@@ -82,5 +82,7 @@
    "local_send_hour_utc": 10,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "KZS4E",
+ "digest_sent": "2026-10-23T22:58:28.918702+00:00"
 }
