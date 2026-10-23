@@ -1,0 +1,52 @@
+{
+ "note": "The daily research routine works through these in order, one region per run, rotating niches and cities. It records what it did in 'done' so it never repeats a niche+city pair within 30 days.",
+ "per_run_target_emails": 10,
+ "regions": {
+  "us": {
+   "send_window_local": "08:30-10:00", "workdays": "Mon-Fri",
+   "cities": [["Austin, TX", "America/Chicago"], ["San Antonio, TX", "America/Chicago"], ["Phoenix, AZ", "America/Phoenix"], ["Scottsdale, AZ", "America/Phoenix"], ["Denver, CO", "America/Denver"], ["Tampa, FL", "America/New_York"], ["Charlotte, NC", "America/New_York"], ["Nashville, TN", "America/Chicago"], ["Las Vegas, NV", "America/Los_Angeles"], ["Sacramento, CA", "America/Los_Angeles"], ["Columbus, OH", "America/New_York"], ["Kansas City, MO", "America/Chicago"]],
+   "niches": ["medspa", "dentist", "chiropractor", "realestate", "gym", "restaurant", "salon", "vet", "lawyer", "wedding photographer", "bakery"]
+  },
+  "eu": {
+   "send_window_local": "08:30-10:00", "workdays": "Mon-Fri",
+   "cities": [["Manchester, UK", "Europe/London"], ["Leeds, UK", "Europe/London"], ["Birmingham, UK", "Europe/London"], ["Bristol, UK", "Europe/London"], ["Glasgow, UK", "Europe/London"], ["Liverpool, UK", "Europe/London"], ["Dublin, Ireland", "Europe/Dublin"], ["Cork, Ireland", "Europe/Dublin"], ["Amsterdam, Netherlands", "Europe/Amsterdam"]],
+   "niches": ["dentist", "medspa", "chiropractor", "gym", "realestate", "restaurant", "bakery", "salon", "marketing agency"],
+   "never": ["Germany", "Austria"]
+  },
+  "me": {
+   "send_window_local": "08:30-10:00",
+   "workdays_by_country": {"UAE": "Mon-Fri", "Qatar": "Sun-Thu", "Saudi Arabia": "Sun-Thu", "Kuwait": "Sun-Thu", "Bahrain": "Sun-Thu", "Oman": "Sun-Thu"},
+   "cities": [["Dubai, UAE", "Asia/Dubai"], ["Abu Dhabi, UAE", "Asia/Dubai"], ["Sharjah, UAE", "Asia/Dubai"], ["Doha, Qatar", "Asia/Qatar"], ["Riyadh, Saudi Arabia", "Asia/Riyadh"], ["Jeddah, Saudi Arabia", "Asia/Riyadh"], ["Kuwait City, Kuwait", "Asia/Kuwait"], ["Manama, Bahrain", "Asia/Bahrain"], ["Muscat, Oman", "Asia/Muscat"]],
+   "niches": ["dentist", "medspa", "realestate", "salon", "interior design company", "gym", "chiropractor"]
+  },
+  "au": {
+   "send_window_local": "08:30-10:00", "workdays": "Mon-Fri",
+   "cities": [["Brisbane, Australia", "Australia/Brisbane"], ["Perth, Australia", "Australia/Perth"], ["Gold Coast, Australia", "Australia/Brisbane"], ["Adelaide, Australia", "Australia/Adelaide"], ["Melbourne, Australia", "Australia/Melbourne"], ["Sydney, Australia", "Australia/Sydney"], ["Canberra, Australia", "Australia/Sydney"], ["Hobart, Australia", "Australia/Hobart"]],
+   "niches": ["dentist", "chiropractor", "medspa", "realestate", "gym", "bakery", "architect", "salon"]
+  }
+ },
+ "region_order": ["au", "me", "eu", "us"],
+ "done": [
+  {"region": "us", "niche": "medspa", "city": "Austin, TX", "date": "2026-10-23"},
+  {"region": "us", "niche": "dentist", "city": "Phoenix, AZ", "date": "2026-10-23"},
+  {"region": "us", "niche": "realestate", "city": "Austin, TX", "date": "2026-10-23"},
+  {"region": "us", "niche": "gym", "city": "Phoenix, AZ", "date": "2026-10-23"},
+  {"region": "us", "niche": "restaurant", "city": "San Antonio, TX", "date": "2026-10-23"},
+  {"region": "eu", "niche": "dentist", "city": "Manchester, UK", "date": "2026-10-23"},
+  {"region": "eu", "niche": "restaurant", "city": "Manchester, UK", "date": "2026-10-23"},
+  {"region": "eu", "niche": "gym", "city": "Leeds, UK", "date": "2026-10-23"},
+  {"region": "eu", "niche": "bakery", "city": "Bristol, UK", "date": "2026-10-23"},
+  {"region": "eu", "niche": "marketing agency", "city": "Manchester, UK", "date": "2026-10-23"},
+  {"region": "me", "niche": "medspa", "city": "Dubai, UAE", "date": "2026-10-23"},
+  {"region": "me", "niche": "realestate", "city": "Dubai, UAE", "date": "2026-10-23"},
+  {"region": "me", "niche": "dentist", "city": "Doha, Qatar", "date": "2026-10-23"},
+  {"region": "me", "niche": "restaurant", "city": "Dubai, UAE", "date": "2026-10-23"},
+  {"region": "me", "niche": "gym", "city": "Dubai, UAE", "date": "2026-10-23"},
+  {"region": "au", "niche": "dentist", "city": "Brisbane, Australia", "date": "2026-10-23"},
+  {"region": "au", "niche": "dentist", "city": "Perth, Australia", "date": "2026-10-23"},
+  {"region": "au", "niche": "chiropractor", "city": "Gold Coast, Australia", "date": "2026-10-23"},
+  {"region": "au", "niche": "realestate", "city": "Brisbane, Australia", "date": "2026-10-23"},
+  {"region": "au", "niche": "gym", "city": "Perth, Australia", "date": "2026-10-23"}
+ ],
+ "last_region": "us"
+}

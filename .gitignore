@@ -2,3 +2,5 @@ preview/
 drafts/
 __pycache__/
 *.pyc
+lead-engine/output/
+lead-engine/cache/
