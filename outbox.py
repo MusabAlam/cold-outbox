@@ -127,9 +127,8 @@ def signature_text(region):
 def render(item):
     body = item["body_text"].strip()
     if not body.startswith("Hi "):  # safety net: never send an email without a greeting
-        body = f"Hi {item.get('greeting') or (item.get('business', '').strip() + ' team')},
-
-" + body
+        name = item.get("greeting") or (item.get("business", "").strip() + " team")
+        body = "Hi " + name + ",\n\n" + body
     region = item.get("region", "us")
     footer = f'{CFG["address"]}. Not useful? Reply "no thanks" and I won\'t write again.'
     plain = f"{body}\n\n{signature_text(region)}\n\n{footer}\n"
