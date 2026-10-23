@@ -180,5 +180,26 @@
   "subject": "Dr. Chung, your \"Call us today\" button does nothing",
   "batch": "2026-10-23-us-austin-phoenix",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-23T20:05:53.482963+00:00",
+  "to": "info@arizonadental.com",
+  "subject": "Dr. Gerard, two different sets of hours on your site",
+  "batch": "2026-10-23-us-austin-phoenix",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T20:07:34.755266+00:00",
+  "to": "info@crossfitfairoaksranch.com",
+  "subject": "CrossFit Fair Oaks Ranch, a security warning on your website",
+  "batch": "2026-10-23-us-wave2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-23T20:09:19.024872+00:00",
+  "to": "info@johnthegreek.com",
+  "subject": "John, your website shrinks to tiny text on phones",
+  "batch": "2026-10-23-us-wave2",
+  "status": "sent"
  }
 ]

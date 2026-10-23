@@ -78,7 +78,9 @@
    "body_text": "Hi Dr. Gerard,\n\nI spent some time on your Arizona Dental website and noticed the Contact page lists both offices as open \"Mon-Sat: 7am-7pm\", while the hours box lower down says Friday 8am-2pm and Saturday closed.\n\nPatients can't tell which is right, and some will turn up to a locked door or book elsewhere.\n\nYou can check it in 10 seconds: open your Contact page and compare the hours under each address with the ones at the bottom.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T15:47:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T20:05:50.075295+00:00",
+   "message_id": "<179278595275.2069.12409367519673818381@musabalam.com>"
   }
  ],
  "approval_code": "2OGUR",
