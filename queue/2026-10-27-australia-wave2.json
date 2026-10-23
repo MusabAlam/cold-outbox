@@ -44,5 +44,7 @@
    "local_send_hour_utc": 0,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "XROPG",
+ "digest_sent": "2026-10-23T05:06:21.339966+00:00"
 }
