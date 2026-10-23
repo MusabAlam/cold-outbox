@@ -100,5 +100,7 @@
    "local_send_hour_utc": 0,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "01D47",
+ "digest_sent": "2026-10-23T03:49:59.184271+00:00"
 }
