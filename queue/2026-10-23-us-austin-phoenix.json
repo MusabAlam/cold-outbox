@@ -72,5 +72,7 @@
    "local_send_hour_utc": 15,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "2OGUR",
+ "digest_sent": "2026-10-23T00:30:10.482150+00:00"
 }
