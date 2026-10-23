@@ -210,7 +210,7 @@ def process_inbox(conn, s, all_batches, sup, inbox_state, events):
         typ, d = conn.uid("FETCH", str(uid), "(BODY.PEEK[])")
         msg = email.message_from_bytes(d[0][1])
         frm = email.utils.parseaddr(msg.get("From", ""))[1].lower()
-        subj = hdr(msg.get("Subject"))
+        subj = re.sub(r"\s+", " ", hdr(msg.get("Subject")))  # long subjects arrive folded across lines
         text = body_text(msg)
         auto = (msg.get("Auto-Submitted", "no").lower() != "no") or bool(re.search(r"out of (the )?office|automatic reply|auto.?reply", subj, re.I))
         # 1) approvals from the phone
