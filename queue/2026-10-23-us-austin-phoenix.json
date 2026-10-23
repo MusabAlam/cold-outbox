@@ -62,7 +62,9 @@
    "body_text": "Hi Dr. Chung,\n\nI spent some time on your JC Family Dental website and noticed the red \"Call us today at (602) 375-8646\" button on the homepage does nothing when tapped.\n\nMost patients search on their phone, and when that button doesn't call, some just try the next office. Your Blog page also still shows the builder's sample post.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap the red button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-23T15:38:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-23T19:56:06.675727+00:00",
+   "message_id": "<179278583486.2070.17508946003299978403@musabalam.com>"
   },
   {
    "id": "us1-05",
