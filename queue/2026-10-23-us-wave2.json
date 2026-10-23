@@ -30,5 +30,7 @@
    "local_send_hour_utc": 14,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "81KXJ",
+ "digest_sent": "2026-10-23T05:05:58.014823+00:00"
 }
