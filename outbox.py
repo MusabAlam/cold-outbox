@@ -340,7 +340,7 @@ def send_due(s, conn, all_batches, sup, sent_log, events, dry):
                 events.append(f"SENT: {it.get('business','')} <{it['to']}> {it['subject']}")
                 budget -= 1
                 save_batch(p, b)
-                time.sleep(CFG["gap_seconds"] + random.randint(0, 30))
+                time.sleep(CFG["gap_seconds"] + random.randint(0, 10))
             except Exception as e:
                 it["status"] = "error"; it["error"] = str(e)[:200]
                 events.append(f"ERROR sending to {it['to']}: {e}")

@@ -6,21 +6,26 @@
   "imap_host": "imap.secureserver.net",
   "imap_port": 993,
   "sent_folder": "Sent",
-
   "approver": "musabalam22@gmail.com",
   "notify_to": "musabalam22@gmail.com",
-
-  "daily_cap": 40,
-  "max_per_run": 6,
-  "gap_seconds": 75,
+  "daily_cap": 110,
+  "max_per_run": 14,
+  "gap_seconds": 20,
   "pause_if_bounces_in_last_50": 3,
   "summary_hour_utc": 17,
-
   "address": "Plot 322, Street 16, Clifton, Karachi, Pakistan",
   "website": "musabalam.com",
   "linkedin": "linkedin.com/in/musabalam",
   "whatsapp": "+92 331 1367244",
-
   "followup_close_days": 5,
-  "opt_out_words": ["unsubscribe", "no thanks", "not interested", "remove me", "stop emailing", "take me off", "do not contact", "don't contact"]
+  "opt_out_words": [
+    "unsubscribe",
+    "no thanks",
+    "not interested",
+    "remove me",
+    "stop emailing",
+    "take me off",
+    "do not contact",
+    "don't contact"
+  ]
 }
