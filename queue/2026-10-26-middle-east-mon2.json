@@ -167,5 +167,7 @@
    "local_send_hour_utc": 6,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "1VXIN",
+ "digest_sent": "2026-10-23T22:08:14.738894+00:00"
 }
