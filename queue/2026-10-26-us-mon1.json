@@ -77,5 +77,7 @@
    "local_send_hour_utc": 13,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "6TQDH",
+ "digest_sent": "2026-10-23T22:32:38.547666+00:00"
 }
