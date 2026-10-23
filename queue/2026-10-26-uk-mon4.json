@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-26-uk-mon4",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "id": "uk4-01",
@@ -84,5 +84,6 @@
   }
  ],
  "approval_code": "KZS4E",
- "digest_sent": "2026-10-23T22:58:28.918702+00:00"
+ "digest_sent": "2026-10-23T22:58:28.918702+00:00",
+ "approved_at": "2026-10-23T23:00:34.117628+00:00"
 }
