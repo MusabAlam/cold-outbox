@@ -1,0 +1,48 @@
+{
+ "batch_id": "2026-10-27-australia-wave2",
+ "approval": "pending",
+ "items": [
+  {
+   "id": "au2-01",
+   "business": "Bay & District Realty",
+   "to": "bayanddistrict@outlook.com",
+   "region": "au",
+   "kind": "first",
+   "niche": "Real estate agency",
+   "country": "Australia",
+   "subject": "Marie, your appraisal form has no fields",
+   "body_text": "Hi Marie,\n\nI spent some time on your Bay & District Realty website and noticed the \"Request Appraisal\" button opens a box with only \"Send\" and \"Cancel\" and no fields to fill in.\n\nSellers wanting a valuation will likely ring the next agent instead. Your \"Contact Us\" form has the same problem.\n\nYou can check it in 10 seconds: open your homepage and click \"Request Appraisal\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-26T22:36:00Z",
+   "local_send_hour_utc": 22,
+   "status": "queued"
+  },
+  {
+   "id": "au2-02",
+   "business": "Circuit Ten",
+   "to": "wembley@circuitten.com",
+   "region": "au",
+   "kind": "first",
+   "niche": "Gym / fitness studio",
+   "country": "Australia",
+   "subject": "Circuit Ten, your phone link dials a different number",
+   "body_text": "Hi Circuit Ten team,\n\nI spent some time on your Circuit Ten website and noticed the footer shows \"Phone : 0403 536 327\", but tapping it dials 0430 052 161, a different number, on every page.\n\nCallers asking about a free trial may reach the wrong person. Also, the four homepage class tiles only jump back to the top.\n\nYou can check it in 10 seconds: on your phone, tap the number in the footer.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-27T00:45:00Z",
+   "local_send_hour_utc": 0,
+   "status": "queued"
+  },
+  {
+   "id": "au2-03",
+   "business": "Loop Yoga",
+   "to": "info@loopthestudio.com.au",
+   "region": "au",
+   "kind": "first",
+   "niche": "Yoga / Pilates studio",
+   "country": "Australia",
+   "subject": "Serena, your Coaching page shows a 404",
+   "body_text": "Hi Serena and Lisa,\n\nI spent some time on your Loop Yoga website and noticed \"Coaching\" in the main menu leads to a page that says \"OOPS! 404 - PAGE NOT FOUND\".\n\nAnyone interested in one-on-one coaching hits a dead end and may not look for another way to ask.\n\nYou can check it in 10 seconds: open your homepage and click \"Coaching\" in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
+   "send_at": "2026-10-27T00:54:00Z",
+   "local_send_hour_utc": 0,
+   "status": "queued"
+  }
+ ]
+}
