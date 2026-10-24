@@ -242,5 +242,7 @@
    "local_send_hour_utc": 8,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "V6BVU",
+ "digest_sent": "2026-10-24T08:13:23.100087+00:00"
 }
