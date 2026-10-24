@@ -8,7 +8,7 @@
   "sent_folder": "Sent",
   "approver": "musabalam22@gmail.com",
   "notify_to": "musabalam22@gmail.com",
-  "daily_cap": 110,
+  "daily_cap": 140,
   "max_per_run": 14,
   "gap_seconds": 20,
   "pause_if_bounces_in_last_50": 3,
