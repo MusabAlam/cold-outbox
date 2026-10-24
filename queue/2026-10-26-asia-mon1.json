@@ -258,5 +258,7 @@
    "local_send_hour_utc": 2,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "GJYVI",
+ "digest_sent": "2026-10-24T07:37:57.992421+00:00"
 }
