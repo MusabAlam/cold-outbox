@@ -354,5 +354,7 @@
    "local_send_hour_utc": 16,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "G8O38",
+ "digest_sent": "2026-10-24T08:58:26.016811+00:00"
 }
