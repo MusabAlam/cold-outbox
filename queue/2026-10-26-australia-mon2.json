@@ -69,8 +69,10 @@
    "body_text": "Hi Dr Ek,\n\nI spent some time on your EK Dental Surgery website and noticed the \"Promotions\" link in the footer of every page opens \"ERROR 404 Page Not Found\".\n\nPeople clicking it want a deal, so a dead end loses ready-to-book patients. Also, the Initial Dental Consultation page shows a broken image box instead of a photo.\n\nYou can check it in 10 seconds: scroll to the footer on your homepage and click Promotions.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:08:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "greeting": "Dr Ek"
+   "status": "sent",
+   "greeting": "Dr Ek",
+   "sent_at": "2026-10-25T22:30:29.620783+00:00",
+   "message_id": "<179296743325.1952.11184940121827929577@musabalam.com>"
   },
   {
    "id": "au3-05",
@@ -85,8 +87,10 @@
    "body_text": "Hi Dr Yannopoulos,\n\nI spent some time on your Brunswick Dental Group website and noticed the \"Children's Dentist In Brunswick\" card on the homepage opens \"The page can't be found.\"\n\nParents looking for a kids' dentist hit a dead end right after your homepage. The Orthodontics card has a similar fault: it just reloads the homepage.\n\nYou can check it in 10 seconds: scroll your homepage to the treatment cards and click Children's Dentist In Brunswick.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:17:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "greeting": "Dr Yannopoulos"
+   "status": "sent",
+   "greeting": "Dr Yannopoulos",
+   "sent_at": "2026-10-25T22:30:29.620783+00:00",
+   "message_id": "<179296745530.1952.3197264657096697228@musabalam.com>"
   },
   {
    "id": "au3-06",
@@ -101,8 +105,10 @@
    "body_text": "Hi Gaia Skin Clinic team,\n\nI spent some time on your Gaia Skin Clinic website and noticed the phone number in the footer of every page doesn't dial: tapping it just jumps to the top of the page.\n\nPatients on a phone can't call you in one tap, so many will move on. \"Rosacea\" is also spelt \"Rosecea\" in the menu.\n\nYou can check it in 10 seconds: tap the number at the bottom of your homepage on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:26:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "greeting": "Gaia Skin Clinic team"
+   "status": "sent",
+   "greeting": "Gaia Skin Clinic team",
+   "sent_at": "2026-10-25T22:30:29.620783+00:00",
+   "message_id": "<179296748671.1952.13187951646472663342@musabalam.com>"
   },
   {
    "id": "au3-07",
