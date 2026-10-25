@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-27-us-2",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "business": "Salama Chiropractic Center",
@@ -116,5 +116,6 @@
   }
  ],
  "approval_code": "LP4RX",
- "digest_sent": "2026-10-25T20:01:45.023158+00:00"
+ "digest_sent": "2026-10-25T20:01:45.023158+00:00",
+ "approved_at": "2026-10-25T20:06:45.093859+00:00"
 }
