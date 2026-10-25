@@ -201,5 +201,26 @@
   "subject": "John, your website shrinks to tiny text on phones",
   "batch": "2026-10-23-us-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-25T06:00:35.315167+00:00",
+  "to": "info@albidaadental.com",
+  "subject": "Albidaa Dental team, your \"Call Now\" number can't be tapped",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T06:01:06.136569+00:00",
+  "to": "info@boulevardclinic.qa",
+  "subject": "Boulevard Clinic, your contact page dials a wrong number",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T06:01:28.967052+00:00",
+  "to": "info@newempiredentalcenter.com",
+  "subject": "New Empire Dental, your Call button dials a US number",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
  }
 ]

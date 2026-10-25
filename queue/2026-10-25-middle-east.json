@@ -14,7 +14,9 @@
    "body_text": "Hi Albidaa Dental team,\n\nI spent some time on your Albidaa Dental website and noticed the \"Call Now\" number, (+974) 4476 2000, is plain text on every page, so tapping it on a phone does nothing.\n\nMost patients search on their phone, and when the number won't dial, many call the next clinic. Phones can swipe the homepage sideways into blank space.\n\nYou can check it in 10 seconds: open your website on your phone and tap that number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T05:32:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T06:00:31.990991+00:00",
+   "message_id": "<179290803435.2030.8494604240270691397@musabalam.com>"
   },
   {
    "id": "me1-02",
@@ -28,7 +30,9 @@
    "body_text": "Hi Boulevard Clinic team,\n\nI spent some time on your Boulevard Clinic website and noticed the General Query number on the \"Talk to Us\" page shows +974 40 32 32 32 but dials +974 0323232, a digit short.\n\nAnyone tapping it gets a call that can't connect. The page also lists your main number as \"+974 40 32 32 32 32\".\n\nYou can check it in 10 seconds: open Talk to Us on your phone and tap that number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T05:42:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T06:00:31.990991+00:00",
+   "message_id": "<179290806531.2030.8496686965807216441@musabalam.com>"
   },
   {
    "id": "me1-03",
@@ -42,7 +46,9 @@
    "body_text": "Hi New Empire Dental Center team,\n\nI spent some time on your New Empire Dental Center website and noticed that on the Request an Appointment page, the \"Call +974 3300 3922\" button actually dials +1 541-754-3010, a US placeholder number from the website template.\n\nA patient ready to book ends up calling a stranger abroad instead of your reception.\n\nYou can check it in 10 seconds: open that page on your phone and tap the button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T05:52:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T06:00:31.990991+00:00",
+   "message_id": "<179290808813.2030.4813569382449085819@musabalam.com>"
   },
   {
    "id": "me1-04",
