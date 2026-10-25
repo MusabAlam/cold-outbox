@@ -14,7 +14,9 @@
    "body_text": "Hi Theo,\n\nI spent some time on your Summit Physiotherapy website and noticed every \"Book Now\" button opens a popup saying \"Please call us on 99661347\", and the link has no 02, which a mobile needs to reach a landline.\n\nPeople ready to book hit a dead end, while your Cliniko booking is linked only from the Contact page.\n\nYou can check it in 10 seconds: tap Book Now on your phone, then tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:32:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T22:00:31.685676+00:00",
+   "message_id": "<179296570981.1948.13723810912780369795@musabalam.com>"
   },
   {
    "id": "au1-05",

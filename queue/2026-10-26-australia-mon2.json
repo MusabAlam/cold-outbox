@@ -15,8 +15,10 @@
    "body_text": "Hi Yarraville Dental team,\n\nI spent some time on your Yarraville Dental website and noticed the \"Emergency Dentist\" card on the homepage describes kids' care instead: \"Our kid-friendly dentists make every visit easy and stress-free\".\n\nSomeone in pain may read that and call another clinic. Also, the 0400 509 492 number in the homepage contact block rings the landline.\n\nYou can check it in 10 seconds: scroll your homepage to the Emergency Dentist card.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:41:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "greeting": "Yarraville Dental team"
+   "status": "sent",
+   "greeting": "Yarraville Dental team",
+   "sent_at": "2026-10-25T22:00:31.685676+00:00",
+   "message_id": "<179296563636.1948.15830021886388578967@musabalam.com>"
   },
   {
    "id": "au3-02",
@@ -31,8 +33,10 @@
    "body_text": "Hi Dr Lee,\n\nI spent some time on your Smilee Dental website and noticed Chrome shows \"Not secure\" next to the address on every page, including the contact form where patients type their details.\n\nMany people leave a health site when they see that warning. Also, the Meet our Dentist page lists you as \"Principle Dentist\".\n\nYou can check it in 10 seconds: type your web address into Chrome and look left of it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:50:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "greeting": "Dr Lee"
+   "status": "sent",
+   "greeting": "Dr Lee",
+   "sent_at": "2026-10-25T22:00:31.685676+00:00",
+   "message_id": "<179296565855.1948.18264226483421397126@musabalam.com>"
   },
   {
    "id": "au3-03",
@@ -47,8 +51,10 @@
    "body_text": "Hi Dr Savage,\n\nI spent some time on your Wonder Smiles website and noticed it no longer loads the practice site. Every visit now lands on a plain page that says \"Account Suspended. This Account has been suspended.\"\n\nAnyone checking you on Google before booking sees that and will likely assume the clinic has closed.\n\nYou can check it in 10 seconds: open your web address on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T21:59:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "greeting": "Dr Savage"
+   "status": "sent",
+   "greeting": "Dr Savage",
+   "sent_at": "2026-10-25T22:00:31.685676+00:00",
+   "message_id": "<179296568447.1948.5255573248731525344@musabalam.com>"
   },
   {
    "id": "au3-04",
