@@ -62,7 +62,9 @@
    "body_text": "Hi Todd,\n\nI spent some time on your Family Dental Clinic website and noticed links to six gambling sites hidden in the footer of every page. That usually means the site was hacked.\n\nGoogle can flag or demote hacked sites, so fewer patients find you. Your Services section shows \"Lorem Ipsum is simply dummy text\" under each treatment.\n\nYou can check it in 10 seconds: open your homepage on a computer, press Ctrl+U and search for \"casino\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T06:02:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T06:21:07.434491+00:00",
+   "message_id": "<179290927107.2068.14708988296771161982@musabalam.com>"
   },
   {
    "id": "me1-05",
