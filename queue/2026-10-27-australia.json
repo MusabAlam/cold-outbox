@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-27-australia",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "business": "Waverton Dental",
@@ -212,5 +212,6 @@
   }
  ],
  "approval_code": "773JO",
- "digest_sent": "2026-10-25T15:49:36.739398+00:00"
+ "digest_sent": "2026-10-25T15:49:36.739398+00:00",
+ "approved_at": "2026-10-25T16:00:30.103800+00:00"
 }
