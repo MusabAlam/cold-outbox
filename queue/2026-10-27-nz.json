@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-27-nz",
- "approval": "pending",
+ "approval": "approved",
  "items": [
   {
    "business": "Family Dentist Pakuranga",
@@ -116,5 +116,6 @@
   }
  ],
  "approval_code": "ZMRLL",
- "digest_sent": "2026-10-25T14:43:18.276159+00:00"
+ "digest_sent": "2026-10-25T14:43:18.276159+00:00",
+ "approved_at": "2026-10-25T15:08:35.244655+00:00"
 }
