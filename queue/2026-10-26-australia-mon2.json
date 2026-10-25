@@ -123,8 +123,10 @@
    "body_text": "Hi Skin Boutique team,\n\nI spent some time on your Skin Boutique website and noticed one of the reviews on the homepage reads \"Add customer reviews and testimonials to showcase your store's happy customers.\" signed \"Author's name\".\n\nPlaceholder text between real reviews makes visitors doubt the genuine ones. Your About Us page still says five locations, while the homepage says eight.\n\nYou can check it in 10 seconds: scroll your homepage to the reviews and read the second one.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:35:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "greeting": "The Skin Boutique team"
+   "status": "sent",
+   "greeting": "The Skin Boutique team",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296923810.2281.1145414074899074929@musabalam.com>"
   },
   {
    "id": "au3-08",
@@ -139,7 +141,9 @@
    "body_text": "Hi Feelfit team,\n\nI spent some time on your Feelfit Physiotherapy website and noticed your Contact page names two different corners: Brookfield Rd and Gympie Rd on a computer, but \"Stafford road and Gympie road\" on a phone.\n\nPatients checking directions on their phone could head to the wrong corner.\n\nYou can check it in 10 seconds: open the Contact Us page on your phone and look for \"Stafford road\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:43:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296926938.2281.7187783769116879740@musabalam.com>"
   },
   {
    "id": "au3-09",
@@ -154,7 +158,9 @@
    "body_text": "Hi Saba,\n\nI spent some time on your Circle of Life Physio website and noticed the \"Bookings\" link in the phone menu opens an \"Account sign in\" page asking visitors to create an account, not your Cliniko booking page.\n\nMost patients give up at a login screen. The homepage \"Learn More\" button also dials \"+61+61466366071\", which won't connect.\n\nYou can check it in 10 seconds: open the menu on your phone and tap Bookings.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:52:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296930044.2281.17692847493573890302@musabalam.com>"
   },
   {
    "id": "au3-10",

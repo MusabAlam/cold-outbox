@@ -30,7 +30,9 @@
    "body_text": "Hi Advanced Vestibular Clinics team,\n\nI spent some time on your Advanced Vestibular Clinics website and noticed the North Lakes clinic on the Contact page shows (07) 2111 9300, but tapping it dials (07) 5593 1225, the Bond Physiotherapy number in Robina.\n\nBrisbane patients who tap to call reach the wrong clinic, and many will just hang up.\n\nYou can check it in 10 seconds: open the Contact page on your phone and tap the North Lakes number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:40:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296932353.2281.8872014807272873870@musabalam.com>"
   },
   {
    "id": "au1-06",
@@ -44,7 +46,9 @@
    "body_text": "Hi Surfers Paradise Chiropractic team,\n\nI spent some time on your Surfers Paradise Chiropractic website and noticed that on a phone the homepage is 608 pixels wide on a 390 pixel screen, so it slides sideways. The long clinic name in the Google reviews box causes it.\n\nA wobbling page feels broken, right where people read reviews. Your footer social icons also go nowhere.\n\nYou can check it in 10 seconds: open it on your phone and swipe left.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:48:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296935299.2281.15662934632008017115@musabalam.com>"
   },
   {
    "id": "au1-07",
@@ -58,7 +62,9 @@
    "body_text": "Hi Dr Rashleigh,\n\nI spent some time on your Gold Coast Health & Chiropractic Group website and noticed the big \"Book An Appointment\" button on the About page, under your introduction, has an empty link, so clicking it just reloads the page.\n\nThat's when a new patient decides to book, and nothing happens. The Contact page phone number also isn't tappable.\n\nYou can check it in 10 seconds: open the About page and click Book An Appointment.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T22:56:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:00:34.653212+00:00",
+   "message_id": "<179296937548.2281.1188252392561840615@musabalam.com>"
   },
   {
    "id": "au1-01",

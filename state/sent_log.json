@@ -278,5 +278,47 @@
   "subject": "Gaia Skin Clinic team, your phone number won't dial",
   "batch": "2026-10-26-australia-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:00:39.214528+00:00",
+  "to": "info@theskinboutique.com.au",
+  "subject": "Skin Boutique team, template text left in your reviews",
+  "batch": "2026-10-26-australia-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:01:10.446857+00:00",
+  "to": "reception@feelfit.com.au",
+  "subject": "Feelfit team, your Contact page gives two different corners",
+  "batch": "2026-10-26-australia-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:01:41.530504+00:00",
+  "to": "saba@circleoflifephysio.com",
+  "subject": "Saba, your Bookings link opens a sign-in page",
+  "batch": "2026-10-26-australia-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:02:04.994220+00:00",
+  "to": "admin@avcphysio.com.au",
+  "subject": "Advanced Vestibular Clinics, North Lakes number dials Robina",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:02:34.478305+00:00",
+  "to": "spchealthandwellness@gmail.com",
+  "subject": "Surfers Paradise Chiropractic, homepage slides sideways on phones",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:02:56.542950+00:00",
+  "to": "admin@southportchiropractor.com.au",
+  "subject": "Dr Rashleigh, the booking button on your About page reloads it",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
  }
 ]
