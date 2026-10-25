@@ -175,7 +175,9 @@
    "body_text": "Hi Melinda,\n\nI spent some time on your Enable Health Clinic website and noticed a \"Sign up for our newsletter\" popup fills the whole phone screen within seconds, before visitors see what you do.\n\nMany people just close the tab. The title Google shows also says \"Exercise Physiologist and Physiotherapy\", yet your Our team page lists no physiotherapist.\n\nYou can check it in 10 seconds: open your homepage on your phone and wait.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T23:01:00Z",
    "local_send_hour_utc": 23,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:22:53.514919+00:00",
+   "message_id": "<179297057605.2051.5956077298375304153@musabalam.com>"
   },
   {
    "id": "au3-11",
@@ -190,7 +192,9 @@
    "body_text": "Hi Tom,\n\nI spent some time on your TPS Health website and noticed your Contact page lists four clinics, but the enquiry form's \"Select Location\" menu leaves out Cleveland.\n\nCleveland patients have to pick the wrong clinic or give up. The page also says calls go to \"one of three clinics\".\n\nYou can check it in 10 seconds: open the Contact page and click the Select Location menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-25T23:10:00Z",
    "local_send_hour_utc": 23,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-25T23:22:53.514919+00:00",
+   "message_id": "<179297060094.2051.18164236676104368614@musabalam.com>"
   }
  ],
  "approval_code": "3WDV2",

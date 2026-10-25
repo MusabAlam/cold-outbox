@@ -320,5 +320,19 @@
   "subject": "Dr Rashleigh, the booking button on your About page reloads it",
   "batch": "2026-10-26-australia",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:22:56.941516+00:00",
+  "to": "info@enablehealthclinic.com.au",
+  "subject": "Melinda, a newsletter popup covers your homepage on phones",
+  "batch": "2026-10-26-australia-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-25T23:23:21.773552+00:00",
+  "to": "morningside@tpshealth.com.au",
+  "subject": "Tom, Cleveland is missing from your contact form",
+  "batch": "2026-10-26-australia-mon2",
+  "status": "sent"
  }
 ]
