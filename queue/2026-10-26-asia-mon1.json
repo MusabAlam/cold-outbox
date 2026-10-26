@@ -178,7 +178,7 @@
    "body_text": "Hi Dr Tey,\n\nI spent some time on your Malaysia Smile website and noticed none of your phone numbers can be tapped to call, including \"Call Us Now! 603.6148.5208\" on the homepage. There is no WhatsApp button either.\n\nPhone visitors must copy the number by hand, and some will ring the next clinic instead. Your footer also still says 2016.\n\nYou can check it in 10 seconds: open your homepage on a phone and tap that number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T01:26:00Z",
    "local_send_hour_utc": 1,
-   "status": "sent",
+   "status": "bounced",
    "sent_at": "2026-10-26T01:30:29.177013+00:00",
    "message_id": "<179297823280.2032.7179603460884768076@musabalam.com>"
   },
