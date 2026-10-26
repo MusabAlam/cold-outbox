@@ -78,7 +78,7 @@
    "body_text": "Hi Dr El-Hakim,\n\nI spent some time on your Lynwood Dental Centre website and noticed the \"Call Now! (08) 9451 1749\" button at the top of every page links to \"#\", so tapping it does nothing.\n\nPatients who can't call from their phone usually ring the next practice. On phones the site also shows as a shrunken desktop page.\n\nYou can check it in 10 seconds: tap \"Call Now\" on your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:40:00Z",
    "local_send_hour_utc": 0,
-   "status": "sent",
+   "status": "bounced",
    "sent_at": "2026-10-26T01:00:32.305067+00:00",
    "message_id": "<179297656563.2054.7416337010157279261@musabalam.com>"
   },

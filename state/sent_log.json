@@ -390,5 +390,33 @@
   "subject": "Dr Kaur, a security warning without the \"www\"",
   "batch": "2026-10-26-australia",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:24:06.862509+00:00",
+  "to": "bayclinicsg@gmail.com",
+  "subject": "Dr Tan, your homepage Instagram feed stops at November 2024",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:24:33.444011+00:00",
+  "to": "hellodental13@gmail.com",
+  "subject": "Dr Lee, branch opening hours contradict each other",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:25:00.258218+00:00",
+  "to": "enquiry@dentalist.com.my",
+  "subject": "Dentalist team, \"24 Hours\" in your Google title, open 9 to 6",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:25:28.845089+00:00",
+  "to": "dentist@malaysiadentist.com",
+  "subject": "Dr Firdaus, Covid notice still on your homepage",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
  }
 ]
