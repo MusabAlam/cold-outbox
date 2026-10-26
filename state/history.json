@@ -125,5 +125,6 @@
  "[2026-10-26 01:24Z] SENT: Bangsar Dental Specialist Center (MalaysiaDentist.com) <dentist@malaysiadentist.com> Dr Firdaus, Covid notice still on your homepage",
  "[2026-10-26 01:30Z] SENT: Klinik Pergigian Malaysia Smile (Tey & Khaw Dental Clinic) <care@malaysiasmile.com> Dr Tey, none of your phone numbers can be tapped",
  "[2026-10-26 02:00Z] BOUNCE: care@malaysiasmile.com (Klinik Pergigian Malaysia Smile (Tey & Khaw Dental Clinic))",
- "[2026-10-26 02:00Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json."
+ "[2026-10-26 02:00Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json.",
+ "[2026-10-26 02:30Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json."
 ]
