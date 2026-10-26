@@ -15,8 +15,10 @@
    "body_text": "Hi Dr Lee,\n\nI spent some time on your Chiropractix website and noticed the $99 offer reads two ways. The top banner says \"First 2 Chiropractic Visits $99 Each\", but the Specials page offers a single \"$99 Initial Chiropractic Consultation\".\n\nA patient expecting a second $99 visit who is charged full price means an awkward front-desk conversation.\n\nYou can check it in 10 seconds: read the top banner on the homepage, then click Specials.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:32:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-01"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-01",
+   "sent_at": "2026-10-26T23:00:34.872521+00:00",
+   "message_id": "<179305563753.2072.6479396497803257370@musabalam.com>"
   },
   {
    "business": "Ludus Sports Performance",

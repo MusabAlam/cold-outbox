@@ -14,7 +14,9 @@
    "body_text": "Hi Marie,\n\nI spent some time on your Bay & District Realty website and noticed the \"Request Appraisal\" button opens a box with only \"Send\" and \"Cancel\" and no fields to fill in.\n\nSellers wanting a valuation will likely ring the next agent instead. Your \"Contact Us\" form has the same problem.\n\nYou can check it in 10 seconds: open your homepage and click \"Request Appraisal\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:36:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T23:00:34.872521+00:00",
+   "message_id": "<179305566842.2072.6465505918151838481@musabalam.com>"
   },
   {
    "id": "au2-02",
