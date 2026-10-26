@@ -523,5 +523,40 @@
   "subject": "Discover Dental, no Book button on the first phone screen",
   "batch": "2026-10-27-nz",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:00:37.524419+00:00",
+  "to": "wavertondental@gmail.com",
+  "subject": "Dr Tang, your footer menu links go nowhere",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:01:08.511998+00:00",
+  "to": "evanstdentureclinic@outlook.com",
+  "subject": "Rudy, your hours say \"no closing time\"",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:01:30.914542+00:00",
+  "to": "info@todaysdentaledgecliff.com",
+  "subject": "Dr Ramzy, Book Now opens a six-field form",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:01:54.283162+00:00",
+  "to": "info@millparkphysio.com.au",
+  "subject": "Dr Pizzari, a leftover \"Button\" box on your homepage",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:02:15.245634+00:00",
+  "to": "info@mhealth.com.au",
+  "subject": "Steve, your Contact page phone link dials the wrong number",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
  }
 ]

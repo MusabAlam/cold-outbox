@@ -15,8 +15,10 @@
    "body_text": "Hi Dr Tang,\n\nI spent some time on your Waverton Dental website and noticed the footer menu still has template links (\"Features\", \"Pricing\", \"Testimonials\") that go nowhere.\n\nPatients looking for prices or reviews hit a dead end. The browser tab also just says \"Home\", so the title Google shows doesn't mention Waverton or dentist.\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage, click \"Pricing\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T21:33:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "id": "2026-10-27-australia-01"
+   "status": "sent",
+   "id": "2026-10-27-australia-01",
+   "sent_at": "2026-10-26T22:00:32.996388+00:00",
+   "message_id": "<179305203645.2063.11077607672607484954@musabalam.com>"
   },
   {
    "business": "Evan Street Denture Clinic",
@@ -31,8 +33,10 @@
    "body_text": "Hi Rudy,\n\nI spent some time on your Evan Street Denture Clinic website and noticed your Contact page lists weekday hours as 8:00am with \"no closing time\".\n\nIt is also the page description written for Google, so someone with a broken denture can't tell when to come in. The homepage feature boxes also look clickable but go nowhere.\n\nYou can check it in 10 seconds: open your Contact Us page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T21:40:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "id": "2026-10-27-australia-02"
+   "status": "sent",
+   "id": "2026-10-27-australia-02",
+   "sent_at": "2026-10-26T22:00:32.996388+00:00",
+   "message_id": "<179305206752.2063.8442278599617825101@musabalam.com>"
   },
   {
    "business": "Today's Dental",
@@ -47,8 +51,10 @@
    "body_text": "Hi Dr Ramzy,\n\nI spent some time on your Today's Dental website and noticed the homepage promises \"simple online booking\", but \"Book Now\" opens a form with six required fields, including date of birth.\n\nMany new patients give up before picking a time. Your \"Write a Review\" link also goes nowhere.\n\nYou can check it in 10 seconds: click \"Book Now\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T21:47:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "id": "2026-10-27-australia-03"
+   "status": "sent",
+   "id": "2026-10-27-australia-03",
+   "sent_at": "2026-10-26T22:00:32.996388+00:00",
+   "message_id": "<179305208951.2063.421283409073807337@musabalam.com>"
   },
   {
    "business": "Mill Park Physiotherapy",
@@ -63,8 +69,10 @@
    "body_text": "Hi Dr Pizzari,\n\nI spent some time on your Mill Park Physiotherapy website and noticed an empty box labelled \"Button\" just under the Book Now button on the homepage.\n\nLeftovers like that make a clinic look unfinished to new patients. The Facebook icon also goes to Wix's own Facebook page, not yours.\n\nYou can check it in 10 seconds: scroll just past Book Now on your homepage, then tap the Facebook icon.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T21:52:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "id": "2026-10-27-australia-04"
+   "status": "sent",
+   "id": "2026-10-27-australia-04",
+   "sent_at": "2026-10-26T22:00:32.996388+00:00",
+   "message_id": "<179305211291.2063.15450954544793100291@musabalam.com>"
   },
   {
    "business": "mhealth",
@@ -79,8 +87,10 @@
    "body_text": "Hi Steve,\n\nI spent some time on your mhealth website and noticed the \"(03) 8585 2222\" number under Quick Contact on the Contact page actually dials (03) 6565 2222.\n\nPatients who tap it on their phone won't reach the clinic, and most won't try a second time.\n\nYou can check it in 10 seconds: open the Contact page on your phone, tap the number under Quick Contact and look at what it dials.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T21:57:00Z",
    "local_send_hour_utc": 21,
-   "status": "queued",
-   "id": "2026-10-27-australia-05"
+   "status": "sent",
+   "id": "2026-10-27-australia-05",
+   "sent_at": "2026-10-26T22:00:32.996388+00:00",
+   "message_id": "<179305213428.2063.7309878886264933941@musabalam.com>"
   },
   {
    "business": "Adelaide Dental by Design",
