@@ -418,5 +418,12 @@
   "subject": "Dr Firdaus, Covid notice still on your homepage",
   "batch": "2026-10-26-asia-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:30:33.735262+00:00",
+  "to": "care@malaysiasmile.com",
+  "subject": "Dr Tey, none of your phone numbers can be tapped",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
  }
 ]
