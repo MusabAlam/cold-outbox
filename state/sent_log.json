@@ -558,5 +558,61 @@
   "subject": "Steve, your Contact page phone link dials the wrong number",
   "batch": "2026-10-27-australia",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:30:37.397192+00:00",
+  "to": "admin@adelaidedentalbydesign.com.au",
+  "subject": "Dr Bills, Call Us button dials the wrong number",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:30:59.105120+00:00",
+  "to": "admin@physiofirst.net.au",
+  "subject": "Peter, your homepage call button is missing the 03",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:31:19.821727+00:00",
+  "to": "reception.msdg@gmail.com",
+  "subject": "Dr Lam, Glandore number dials Dernancourt",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:31:43.549254+00:00",
+  "to": "pakenham@physioworksvic.com.au",
+  "subject": "David, your phone number can't be tapped on mobile",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:32:12.261110+00:00",
+  "to": "reception@walshdental.com.au",
+  "subject": "Dr Kirushanthan, homepage email button bounces",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:32:35.953743+00:00",
+  "to": "info@tsic.com.au",
+  "subject": "The Sports Injury Clinic, your Pilates page call link won't connect",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:32:59.678383+00:00",
+  "to": "adelaide@gentledentistryadelaide.com.au",
+  "subject": "Dr Hoe, your clinic name is misspelt on every page",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T22:33:21.385765+00:00",
+  "to": "gpd.adelaide@outlook.com",
+  "subject": "Dr Papageorgiou, Call Us button number format",
+  "batch": "2026-10-27-australia",
+  "status": "sent"
  }
 ]

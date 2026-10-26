@@ -105,8 +105,10 @@
    "body_text": "Hi Dr Bills,\n\nI spent some time on your Adelaide Dental by Design website and noticed the \"Call Us\" button on the Book an Appointment page dials 8223 6166, while the page itself lists 8223 6116.\n\nPatients ready to book may reach the wrong line. The \"Contact Us\" link in the homepage footer also does nothing when clicked.\n\nYou can check it in 10 seconds: open Book an Appointment on your phone and tap \"Call Us\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:01:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-06"
+   "status": "sent",
+   "id": "2026-10-27-australia-06",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305383664.2067.14367647029889643248@musabalam.com>"
   },
   {
    "business": "Physio First",
@@ -121,8 +123,10 @@
    "body_text": "Hi Peter,\n\nI spent some time on your Physio First website and noticed the \"Need help? Call our friendly team on (03) 8402 9003\" button on the homepage dials 8402 9003, without the 03.\n\nFrom a mobile, a Melbourne number without the area code usually won't connect, so patients can't get through.\n\nYou can check it in 10 seconds: open your homepage on your phone, scroll to \"Need help?\" and tap the button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:03:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-07"
+   "status": "sent",
+   "id": "2026-10-27-australia-07",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305385839.2067.1945015899262276611@musabalam.com>"
   },
   {
    "business": "Adelaide Family Dental",
@@ -137,8 +141,10 @@
    "body_text": "Hi Dr Lam,\n\nI spent some time on your Adelaide Family Dental website and noticed the \"Glandore: (08) 8293 1330\" number in the homepage header actually dials (08) 8365 2400, the Dernancourt clinic.\n\nGlandore patients who tap it call the wrong practice, and some will just try another dentist.\n\nYou can check it in 10 seconds: tap the Glandore number on your phone and see what it dials.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:08:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-08"
+   "status": "sent",
+   "id": "2026-10-27-australia-08",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305387910.2067.2564788250013880609@musabalam.com>"
   },
   {
    "business": "Physioworks Pakenham",
@@ -153,8 +159,10 @@
    "body_text": "Hi David,\n\nI spent some time on your Physioworks Pakenham website and noticed the big \"03 5941 5499\" at the top of the homepage can't be tapped to call. There is no tap-to-call link anywhere on the page.\n\nMost people looking for a physio are on their phone and won't copy a number by hand.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:11:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-09"
+   "status": "sent",
+   "id": "2026-10-27-australia-09",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305390282.2067.12407390579960925775@musabalam.com>"
   },
   {
    "business": "Walsh Dental",
@@ -169,8 +177,10 @@
    "body_text": "Hi Dr Kirushanthan,\n\nI spent some time on your Walsh Dental website and noticed the \"Email Reception\" button on the homepage goes to an old temporary hosting address (ending in hostingersite.com) that has no mail server, so those emails bounce.\n\nPatients who email that way never reach you. Your footer also lists Saturday hours as \"09.00 AM - 12.00 AM\".\n\nYou can check it in 10 seconds: tap \"Email Reception\" on the homepage and look at the \"To\" address.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:15:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-10"
+   "status": "sent",
+   "id": "2026-10-27-australia-10",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305393155.2067.12320488056712614165@musabalam.com>"
   },
   {
    "business": "The Sports Injury Clinic",
@@ -185,8 +195,10 @@
    "body_text": "Hi The Sports Injury Clinic team,\n\nI spent some time on your Sports Injury Clinic website and noticed the \"9783 9990\" number on the Pilates page dials 97839990, with no 03 in front.\n\nFrom a mobile that usually won't connect, so someone ready to book can't get through. The homepage also says \"temporarily unavailble\" under Dietitian and Nutrition.\n\nYou can check it in 10 seconds: open the Pilates page on your phone and tap the 9783 9990 number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:19:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-11"
+   "status": "sent",
+   "id": "2026-10-27-australia-11",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305395526.2067.12198329639713630524@musabalam.com>"
   },
   {
    "business": "Gentle Dentistry Adelaide",
@@ -201,8 +213,10 @@
    "body_text": "Hi Dr Hoe,\n\nI spent some time on your Gentle Dentistry Adelaide website and noticed the title Google shows for every page reads \"Gentle Dentisty Adelaide\", missing the \"r\" in Dentistry.\n\nIt's the first thing people see before they click, and a misspelt name makes a clinic look careless next to its competitors.\n\nYou can check it in 10 seconds: open your homepage and read the name on the browser tab.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:24:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-12"
+   "status": "sent",
+   "id": "2026-10-27-australia-12",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305397895.2067.13209402654932683738@musabalam.com>"
   },
   {
    "business": "Gawler Place Dental",
@@ -217,8 +231,10 @@
    "body_text": "Hi Dr Papageorgiou,\n\nI spent some time on your Gawler Place Dental website and noticed the \"CALL US\" button at the top dials +61 0882312606, with an extra 0 that many phones can't connect.\n\nPatients who get a failed call often ring the next dentist instead. The \"Smile Makeover\" tile also looks like a button but goes nowhere.\n\nYou can check it in 10 seconds: tap \"CALL US\" on your phone and look at the number it brings up.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T22:30:00Z",
    "local_send_hour_utc": 22,
-   "status": "queued",
-   "id": "2026-10-27-australia-13"
+   "status": "sent",
+   "id": "2026-10-27-australia-13",
+   "sent_at": "2026-10-26T22:30:34.486522+00:00",
+   "message_id": "<179305400068.2067.9515596822614965018@musabalam.com>"
   }
  ],
  "approval_code": "773JO",
