@@ -299,7 +299,9 @@ def sent_today(sent_log):
 
 
 def recent_bounces(sent_log, all_batches):
-    last = [r["to"] for r in sent_log[-50:]]
+    # bounces before bounces_reset_at (set when Musab clears a pause) no longer count
+    reset = CFG.get("bounces_reset_at", "")
+    last = [r["to"] for r in sent_log[-50:] if r["at"] > reset]
     bounced = {it["to"].lower() for _, b in all_batches for it in b["items"] if it.get("status") == "bounced"}
     return sum(1 for a in last if a.lower() in bounced)
 

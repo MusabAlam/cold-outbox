@@ -194,9 +194,10 @@
    "greeting": "Lara Clinic team",
    "subject": "Lara Clinic team, your WhatsApp buttons send the wrong message",
    "body_text": "Hi Lara Clinic team,\n\nI spent some time on your Lara Clinic website and noticed the \"BOOK VIA WHATSAPP\" button on 7 of your treatment pages opens a chat that says \"I need more info about Oxygeneo\".\n\nPatients ready to book must delete and retype it, and some just close the chat. A menu item also reads \"trreatment\".\n\nYou can check it in 10 seconds: open your Sculptra page on your phone and tap \"BOOK VIA WHATSAPP\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T01:32:00Z",
+   "send_at": "2026-10-28T01:32:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "as1-12",
@@ -210,9 +211,10 @@
    "greeting": "BeauLife Clinic team",
    "subject": "BeauLife Clinic team, template text left in your reviews",
    "body_text": "Hi BeauLife Clinic team,\n\nI spent some time on your BeauLife Clinic website and noticed the five Customer Reviews on your About Us page, from \"Mike Hardson\" and others, all say \"lorem ipsum is simply free text used by copytyping\".\n\nPatients checking reviews before booking see filler, not real feedback. Your homepage \"Book now\" button also does nothing on desktop.\n\nYou can check it in 10 seconds: open your About Us page and scroll to Customer Reviews.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T01:38:00Z",
+   "send_at": "2026-10-28T01:38:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "as1-13",
@@ -226,9 +228,10 @@
    "greeting": "W Clinic team",
    "subject": "W Clinic team, your Phone button dials an unlisted number",
    "body_text": "Hi W Clinic team,\n\nI spent some time on your W Clinic website and noticed the round \"Phone\" button on every page dials 016-366 5229, but your contact page lists 016-366 7229.\n\nCallers who notice may think they have the wrong clinic. The 016-366 7229 link on that page also lacks its \"+\", so it may not dial.\n\nYou can check it in 10 seconds: tap the round Phone button on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T01:44:00Z",
+   "send_at": "2026-10-28T01:44:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "as1-14",
@@ -242,9 +245,10 @@
    "greeting": "Dr Renee",
    "subject": "Dr Renee, your branch phone numbers can't be tapped",
    "body_text": "Hi Dr Renee,\n\nI spent some time on your RJ Clinic website and noticed the three branch phone numbers on your Book Now page are plain text, so tapping them does nothing.\n\nCallers must copy them by hand, and some won't bother. The booking time picker also offers 12:00 AM slots.\n\nYou can check it in 10 seconds: open Book Now on an Android phone and tap a number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T01:50:00Z",
+   "send_at": "2026-10-28T01:50:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "as1-15",
@@ -258,9 +262,10 @@
    "greeting": "Dr Ling",
    "subject": "Dr Ling, your WhatsApp link opens a different number",
    "body_text": "Hi Dr Ling,\n\nI spent some time on your GEM Clinic website and noticed the WhatsApp link at the top of every page shows +60122007035, but tapping it opens a chat with 012-200 4035, a different number.\n\nIf that line isn't watched, website enquiries go unanswered. The pre-filled message also starts \"H GEM CLINIC\" instead of \"Hi\".\n\nYou can check it in 10 seconds: click the number at the top of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T01:56:00Z",
+   "send_at": "2026-10-28T01:56:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "as1-16",
@@ -274,9 +279,10 @@
    "greeting": "TruCare Dental team",
    "subject": "TruCare Dental team, Kwun Tong address missing in English",
    "body_text": "Hi TruCare Dental team,\n\nI spent some time on your TruCare Dental website and noticed the Kwun Tong APM Clinic on the English contact page has an empty \"Address :\" line and no map, while the Chinese page shows the full address.\n\nEnglish-speaking patients have no way to find that clinic, so they are likely to book elsewhere.\n\nYou can check it in 10 seconds: switch to English, open Contact Us and scroll to the Kwun Tong APM card.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T02:02:00Z",
+   "send_at": "2026-10-28T02:02:00Z",
    "local_send_hour_utc": 2,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   }
  ],
  "approval_code": "GJYVI",

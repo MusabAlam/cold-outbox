@@ -18,6 +18,7 @@
   "linkedin": "linkedin.com/in/musabalam",
   "whatsapp": "+92 331 1367244",
   "followup_close_days": 5,
+  "bounces_reset_at": "2026-10-26T20:15:00+00:00",
   "opt_out_words": [
     "unsubscribe",
     "no thanks",

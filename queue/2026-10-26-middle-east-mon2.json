@@ -13,9 +13,10 @@
    "city": "Dubai",
    "subject": "Digital Implant Clinic team, your landline link dials a broken number",
    "body_text": "Hi Digital Implant Clinic team,\n\nI spent some time on your Digital Implant Clinic website and noticed the landline in your footer, (04) 328 0039, dials \"+04328 0039\" when tapped, which is not a valid number.\n\nPatients who tap it get a failed call instead of your reception. Your Arabic page also shows most text in English.\n\nYou can check it in 10 seconds: on a phone, scroll to your footer and tap (04) 328 0039.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T03:58:00Z",
+   "send_at": "2026-10-28T03:58:00Z",
    "local_send_hour_utc": 3,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-02",
@@ -28,9 +29,10 @@
    "city": "Dubai",
    "subject": "National Medical Center team, footer phone number won't connect",
    "body_text": "Hi National Medical Center team,\n\nI spent some time on your National Medical Center website and noticed the landline in your footer, 043453906, is set to dial \"+043453906\" when tapped, which is not a valid number.\n\nAnyone tapping it gets a failed call instead of your reception. The footer also reads \"Copyright behave 2024\".\n\nYou can check it in 10 seconds: on a phone, scroll to your footer and tap 043453906.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T04:07:00Z",
+   "send_at": "2026-10-28T04:07:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-03",
@@ -43,9 +45,10 @@
    "city": "Dubai",
    "subject": "Dr Sura, no phone or WhatsApp on your homepage",
    "body_text": "Hi Dr Sura,\n\nI spent some time on your Italian Dental Clinic website and noticed your homepage has no phone number and no WhatsApp button anywhere, only \"Book an appointment\".\n\nMost patients here want to call or WhatsApp first. Also, \"Call us Today\" on your service pages dials 054 441 8173, which isn't on your Contact page.\n\nYou can check it in 10 seconds: scroll your homepage on a phone and look for a number to tap.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T04:16:00Z",
+   "send_at": "2026-10-28T04:16:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-04",
@@ -58,9 +61,10 @@
    "city": "Dubai",
    "subject": "Starry Smile team, WhatsApp window covers your doctor pages",
    "body_text": "Hi Starry Smile team,\n\nI spent some time on your Starry Smile Dental Centre website and noticed that on a phone, Dr Mithun Shetty's profile page opens a \"Let's chat on WhatsApp\" window that covers most of the screen.\n\nPatients must close it before reading about the dentist. Your booking form also has 9 required fields, including gender and city.\n\nYou can check it in 10 seconds: open his profile on a phone and wait three seconds.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T04:25:00Z",
+   "send_at": "2026-10-28T04:25:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-05",
@@ -73,10 +77,11 @@
    "city": "Riyadh",
    "subject": "Divinia Clinic team, your Book Now button leads nowhere",
    "body_text": "Hi Divinia Clinic team,\n\nI spent some time on your Divinia Clinic website and noticed every \"Book Now\" and \"Book an Appointment\" button opens an error page saying the \"endpoint is offline\" instead of a booking form.\n\nThat is how new patients book, so most stop there. The \"Contact Us\" WhatsApp button also has no Saudi country code, so it won't open a chat.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T05:36:00Z",
+   "send_at": "2026-10-28T05:36:00Z",
    "local_send_hour_utc": 5,
    "status": "queued",
-   "greeting": "Divinia Clinic team"
+   "greeting": "Divinia Clinic team",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-06",
@@ -89,9 +94,10 @@
    "city": "Abu Dhabi",
    "subject": "Tariq, bathroom filters on your Agents page",
    "body_text": "Hi Tariq,\n\nI spent some time on your Nation Stars website and noticed the Agents page still has filters from a bathroom template: \"Department\" offers \"Floating baths\", \"Massage baths\" and \"Floor-standing bath\".\n\nBuyers comparing agencies notice this, and it makes the site look unfinished. The Buy, Rent and Sell boxes on the homepage also share one identical sentence.\n\nYou can check it in 10 seconds: open Agents in the top menu and tap the Department filter.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T05:42:00Z",
+   "send_at": "2026-10-28T05:42:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-07",
@@ -104,10 +110,11 @@
    "city": "Riyadh",
    "subject": "Fahad, your booking form's terms link goes elsewhere",
    "body_text": "Hi Fahad,\n\nI spent some time on your Skin Vision website and noticed the \"terms and conditions\" link on your booking form goes to an unrelated placeholder website, not your own terms.\n\nPatients who check it land on someone else's site right as they book. Your homepage also plays a six-scene intro before any service or phone number appears.\n\nYou can check it in 10 seconds: tap \"terms and conditions\" under your booking form.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T05:46:00Z",
+   "send_at": "2026-10-28T05:46:00Z",
    "local_send_hour_utc": 5,
    "status": "queued",
-   "greeting": "Fahad"
+   "greeting": "Fahad",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-08",
@@ -120,9 +127,10 @@
    "city": "Abu Dhabi",
    "subject": "El Mehdi, the WhatsApp chat button on your site fails",
    "body_text": "Hi El Mehdi,\n\nI spent some time on your NV Real Estate website and noticed the \"Chat with us on WhatsApp\" button under \"Property Advisory Team\" points to the words \"Nova Vision Real Estate\" instead of a phone number, so WhatsApp shows an error.\n\nMost buyers in Abu Dhabi prefer WhatsApp, so every tap on that button is a lost enquiry.\n\nYou can check it in 10 seconds: scroll your homepage to \"Property Advisory Team\" and tap it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T05:51:00Z",
+   "send_at": "2026-10-28T05:51:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-09",
@@ -135,10 +143,11 @@
    "city": "Riyadh",
    "subject": "Dora Clinic team, your booking buttons have no app link",
    "body_text": "Hi Dora Clinic team,\n\nI spent some time on your Dora Clinic website and noticed every \"Book your appointment\" button scrolls to a section saying \"Book from the app\", but there is no App Store or Google Play link on the page.\n\nA patient ready to book has nowhere to tap. Your five branches also show no phone number or street address.\n\nYou can check it in 10 seconds: tap \"Book your appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T05:56:00Z",
+   "send_at": "2026-10-28T05:56:00Z",
    "local_send_hour_utc": 5,
    "status": "queued",
-   "greeting": "Dora Clinic team"
+   "greeting": "Dora Clinic team",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-10",
@@ -151,9 +160,10 @@
    "city": "Abu Dhabi",
    "subject": "Abdul Munam, listing WhatsApp buttons go to a placeholder number",
    "body_text": "Hi Abdul Munam,\n\nI spent some time on your HomeSeekers website and noticed every WhatsApp button on the property cards opens a chat with 321 456 9874, a placeholder number, not your team.\n\nBuyers who tap it never reach you. The \"Call\" button at the top also shows +971 2491 1731 but dials +971 234-567.\n\nYou can check it in 10 seconds: tap WhatsApp on any listing on your homepage and look at the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:00:00Z",
+   "send_at": "2026-10-28T06:00:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "me2-11",
@@ -166,9 +176,10 @@
    "city": "Abu Dhabi",
    "subject": "REN Real Estate, New York demo text on your contact page",
    "body_text": "Hi REN Real Estate team,\n\nI spent some time on your REN Real Estate website and noticed the Contact Us page of your listings site still shows theme demo text: \"property for sale in New York area or property for rent, WP Residence makes searching easy\".\n\nBuyers reading about New York start to doubt the agency. Your footer social icons open generic home pages, not your profiles.\n\nYou can check it in 10 seconds: click View Listings, then Contact Us.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:09:00Z",
+   "send_at": "2026-10-28T06:09:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   }
  ],
  "approval_code": "1VXIN",

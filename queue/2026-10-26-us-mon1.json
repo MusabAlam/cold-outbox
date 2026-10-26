@@ -13,9 +13,10 @@
    "city": "Charlotte",
    "subject": "Dr. Farmer, homepage call link is one digit short",
    "body_text": "Hi Dr. Farmer,\n\nI spent some time on your Plaza Midwood Dentistry website and noticed the 704.837.8480 number on the homepage is linked to dial 1-704-837-848, one digit short.\n\nAnyone tapping it on a phone gets a failed call instead of your front desk.\n\nYou can check it in 10 seconds: on your phone, tap the number under \"CALL NOW TO SEE YOUR TEETH WHITENING OPTIONS\" on the homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T12:36:00Z",
+   "send_at": "2026-10-28T12:36:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "us3-02",
@@ -28,9 +29,10 @@
    "city": "Charlotte",
    "subject": "Dr. Warrier, Contact page phone dials the wrong number",
    "body_text": "Hi Dr. Warrier,\n\nI spent some time on your Warrier Family Dentistry website and noticed the phone number on your Contact page shows 704-544-5500 but dials 704-315-2282 when tapped.\n\nCallers reach a different line instead of your front desk. Your About Us page also shows a visible error under Patient Testimonials: \"Incorrect Google API key!\"\n\nYou can check it in 10 seconds: open the Contact page on your phone and tap the number under \"Call Us\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T12:45:00Z",
+   "send_at": "2026-10-28T12:45:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "us3-03",
@@ -43,9 +45,10 @@
    "city": "Charlotte",
    "subject": "Dr. Aten, your top banner still says \"Before 2026\"",
    "body_text": "Hi Dr. Aten and Dr. Garofalo,\n\nI spent some time on your Aten & Garofalo Dentistry website and noticed the banner on every page still says \"Use or Lose Your Insurance Benefits! Book An Appointment Before 2026\".\n\nThat deadline has passed, and it's the first thing new patients see. The \"Email Us Now\" link in the header opens Google Maps instead of an email.\n\nYou can check it in 10 seconds: open your homepage and read the top bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T12:54:00Z",
+   "send_at": "2026-10-28T12:54:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "us3-04",
@@ -58,9 +61,10 @@
    "city": "Concord",
    "subject": "Dr. Haynes, \"Pricing & Offers\" opens a chiropractor's site",
    "body_text": "Hi Dr. Haynes,\n\nI spent some time on your Modern Family Dental Care website and noticed the \"Pricing & Offers\" button on the Concord Mills page opens Carolina Chiropractic & Wellness, a chiropractor in Fort Mill.\n\nPatients looking for prices land on another business. The appointment form on that page also has a field labeled \"Untitled\".\n\nYou can check it in 10 seconds: open the Concord Mills page and click \"Pricing & Offers\" on the right.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:03:00Z",
+   "send_at": "2026-10-28T13:03:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "us3-05",
@@ -73,9 +77,10 @@
    "city": "Indian Trail",
    "subject": "Dr. Patel, your top banner still says \"Before 2026\"",
    "body_text": "Hi Dr. Patel,\n\nI spent some time on your Nexus Dental website and noticed the banner on every page still says \"Use or Lose Your Insurance Benefits! Book An Appointment Before 2026\".\n\nThat deadline has passed, and it's the first thing new patients see. The footer also still reads \"@2020\".\n\nYou can check it in 10 seconds: open your homepage and read the top bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:12:00Z",
+   "send_at": "2026-10-28T13:12:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   }
  ],
  "approval_code": "6TQDH",

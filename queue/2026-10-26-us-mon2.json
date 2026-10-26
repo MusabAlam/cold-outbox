@@ -14,10 +14,11 @@
    "greeting": "Dr. Kotwani",
    "subject": "Dr. Kotwani, Traditional Braces link loops to homepage",
    "body_text": "Hi Dr. Kotwani,\n\nI spent some time on your Capital City Dental website and noticed the \"Traditional Braces\" link in the services list on your homepage just reloads the homepage.\n\nParents looking for braces hit a dead end and may book elsewhere. Also, your \"Location\" menu link opens your web company's editor preview address.\n\nYou can check it in 10 seconds: click \"Traditional Braces\" in the services list on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:21:00Z",
+   "send_at": "2026-10-28T13:21:00Z",
    "local_send_hour_utc": 13,
    "status": "queued",
-   "id": "us4-01"
+   "id": "us4-01",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "TAO Wellness Med Spa",
@@ -31,10 +32,11 @@
    "greeting": "Amy",
    "subject": "Amy, homepage phone link dials a different number",
    "body_text": "Hi Amy,\n\nI spent some time on your TAO Wellness Med Spa website and noticed the homepage line \"calling us at (813) 348-1373\" is linked to dial (813) 344-1393, the number your site uses for texting.\n\nClients who tap it to book may reach the wrong line and give up.\n\nYou can check it in 10 seconds: on your phone, scroll to \"Begin Your Med Spa Journey\" on the homepage and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:30:00Z",
+   "send_at": "2026-10-28T13:30:00Z",
    "local_send_hour_utc": 13,
    "status": "queued",
-   "id": "us4-02"
+   "id": "us4-02",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Heightened Aesthetics",
@@ -48,10 +50,11 @@
    "greeting": "Stephanie",
    "subject": "Stephanie, footer Services link opens Page not found",
    "body_text": "Hi Stephanie,\n\nI spent some time on your Heightened Aesthetics website and noticed the \"Services\" link under Quick Links at the bottom of every page opens a \"Page not found\" error.\n\nSomeone scrolling down to find your treatments hits a dead end right before they'd book.\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage and click \"Services\" under Quick Links.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:39:00Z",
+   "send_at": "2026-10-28T13:39:00Z",
    "local_send_hour_utc": 13,
    "status": "queued",
-   "id": "us4-03"
+   "id": "us4-03",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "DermaMode Spa",
@@ -65,10 +68,11 @@
    "greeting": "DermaMode Spa team",
    "subject": "DermaMode Spa, footer phone link adds an extra 0",
    "body_text": "Hi DermaMode Spa team,\n\nI spent some time on your DermaMode Spa website and noticed the (813) 566-0226 number in the footer of every page is linked to dial 0-813-566-0226. On a US phone, that leading 0 usually makes the call fail or go to the operator.\n\nYou can check it in 10 seconds: on your phone, scroll to the footer and tap the phone number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T13:48:00Z",
+   "send_at": "2026-10-28T13:48:00Z",
    "local_send_hour_utc": 13,
    "status": "queued",
-   "id": "us4-04"
+   "id": "us4-04",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Paradise Dentistry",
@@ -82,10 +86,11 @@
    "greeting": "Dr. Soltani",
    "subject": "Dr. Soltani, your Meet the Team page is empty",
    "body_text": "Hi Dr. Soltani,\n\nI spent some time on your Paradise Dentistry website and noticed the Meet the Team page says \"read on below\", but nothing follows: no names, no photos.\n\nPatients check that page to see who will treat them, so an empty one feels unfinished. The homepage review slider also repeats the same review in every slide.\n\nYou can check it in 10 seconds: open Meet the Team under About Us and scroll down.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T14:36:00Z",
+   "send_at": "2026-10-28T14:36:00Z",
    "local_send_hour_utc": 14,
    "status": "queued",
-   "id": "us4-05"
+   "id": "us4-05",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Planet Dental",
@@ -99,10 +104,11 @@
    "greeting": "Dr. Nguyen",
    "subject": "Dr. Nguyen, phone number can't be tapped on mobile",
    "body_text": "Hi Dr. Nguyen,\n\nI spent some time on your Planet Dental website and noticed it shows as a shrunken desktop page on phones, and the (702) 656-9497 number isn't tappable on any page.\n\nPatients on a phone must zoom in and dial by hand, and \"Request an Appointment\" only opens a page asking them to call.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T15:36:00Z",
+   "send_at": "2026-10-28T15:36:00Z",
    "local_send_hour_utc": 15,
    "status": "queued",
-   "id": "us4-06"
+   "id": "us4-06",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Truman Orthodontics",
@@ -116,10 +122,11 @@
    "greeting": "Dr. Truman",
    "subject": "Dr. Truman, Contact page email link has a typo",
    "body_text": "Hi Dr. Truman,\n\nI spent some time on your Truman Orthodontics website and noticed the email link on your Contact page shows info@trumanorthodontics.com but actually opens a message to info@trumanorthodontics.com.com.\n\nAnyone who emails you from that page gets a bounce, and most won't try again.\n\nYou can check it in 10 seconds: open your Contact page, click the email address under the three office addresses, and look at the To line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T15:45:00Z",
+   "send_at": "2026-10-28T15:45:00Z",
    "local_send_hour_utc": 15,
    "status": "queued",
-   "id": "us4-07"
+   "id": "us4-07",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Drs. Chin & Pharar Dentistry",
@@ -133,10 +140,11 @@
    "greeting": "Dr. Chin and Dr. Pharar",
    "subject": "Drs. Chin and Pharar, menu text invisible on desktop",
    "body_text": "Hi Dr. Chin and Dr. Pharar,\n\nI spent some time on your Drs. Chin & Pharar Dentistry website and noticed the desktop menu is white text on a near-white header, so Services and Contact Us are nearly invisible, and so is the practice name in your logo.\n\nVisitors who can't find your contact page often leave instead of booking.\n\nYou can check it in 10 seconds: open your homepage on a laptop and look at the top bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T15:54:00Z",
+   "send_at": "2026-10-28T15:54:00Z",
    "local_send_hour_utc": 15,
    "status": "queued",
-   "id": "us4-08"
+   "id": "us4-08",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "business": "Harmony Dental",
@@ -150,10 +158,11 @@
    "greeting": "Dr. Burkett",
    "subject": "Dr. Burkett, homepage services button opens Bridges page",
    "body_text": "Hi Dr. Burkett,\n\nI spent some time on your Harmony Dental website and noticed the main homepage button, \"Explore Our Services\", opens the Bridges page instead of a list of your services.\n\nSomeone looking for cleanings or whitening lands on the wrong page, then has to dig through the menu.\n\nYou can check it in 10 seconds: open your homepage and click \"Explore Our Services\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T16:03:00Z",
+   "send_at": "2026-10-28T16:03:00Z",
    "local_send_hour_utc": 16,
    "status": "queued",
-   "id": "us4-09"
+   "id": "us4-09",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   }
  ],
  "approval_code": "NNSAA",

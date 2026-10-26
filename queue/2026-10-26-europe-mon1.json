@@ -14,9 +14,10 @@
    "greeting": "Dr Charalambous",
    "subject": "Dr Charalambous, your address link opens an error page",
    "body_text": "Hi Dr Charalambous,\n\nI spent some time on your Dr. Andreas Charalambous Dental Practice website and noticed the address at the top of the page links to a Google Maps placeholder (\"sampleaddress\") that opens an error page.\n\nPatients tapping it to find you get nowhere. On a phone the page also slides sideways.\n\nYou can check it in 10 seconds: tap the address at the very top of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:34:00Z",
+   "send_at": "2026-10-28T06:34:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-02",
@@ -30,9 +31,10 @@
    "greeting": "Dr Pashias",
    "subject": "Dr Pashias, the Cases link on every page is dead",
    "body_text": "Hi Dr Pashias,\n\nI spent some time on your Pashias Dental Clinic website and noticed the \"Cases\" link in the footer of every page points to an address that no longer exists, so it shows a \"site can't be reached\" error.\n\nBefore-and-after cases convince implant patients, and nobody can see them. Your homepage main heading also reads \"Welcome to Dental Clinic\".\n\nYou can check it in 10 seconds: click \"Cases\" at the bottom of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:42:00Z",
+   "send_at": "2026-10-28T06:42:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-03",
@@ -46,9 +48,10 @@
    "greeting": "Dr Papadimitriou",
    "subject": "Dr Papadimitriou, the map on your contact page is blank",
    "body_text": "Hi Dr Papadimitriou,\n\nI spent some time on your Stoma Dental Clinic website and noticed the \"Our location\" map on your contact page is blank; Google shows \"This page can't load Google Maps correctly\".\n\nPatients looking for directions see an empty box. The footer also still says \"Copyright 2021\".\n\nYou can check it in 10 seconds: open your contact page and look at the right-hand column.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:50:00Z",
+   "send_at": "2026-10-28T06:50:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-04",
@@ -62,9 +65,10 @@
    "greeting": "Dr Panayiotou",
    "subject": "Dr Panayiotou, your Get in touch button does nothing",
    "body_text": "Hi Dr Panayiotou,\n\nI spent some time on your Amalia P. Panayiotou Dental Center website and noticed the \"Get in touch\" button at the top of your homepage does nothing when clicked, on desktop or phone. It isn't linked to anything.\n\nIt is the first button new patients see, and when it fails many leave instead of looking for your contact page.\n\nYou can check it in 10 seconds: open your homepage and click \"Get in touch\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T06:58:00Z",
+   "send_at": "2026-10-28T06:58:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-05",
@@ -78,9 +82,10 @@
    "greeting": "Dr Hadjicharalambous",
    "subject": "Dr Hadjicharalambous, your doctor links open error pages",
    "body_text": "Hi Dr Hadjicharalambous,\n\nI spent some time on your Dental Pro Clinic website and noticed the two doctor names in the footer of every page, yours and Dr Ypsilanti's, both open a \"Page not found\" error.\n\nPatients who want to read about their dentist before booking hit a dead end. The booking form also lists you as \"A. Charalampous\".\n\nYou can check it in 10 seconds: scroll to the footer and click \"Dr. Kyriaki Ypsilanti\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:06:00Z",
+   "send_at": "2026-10-28T07:06:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-06",
@@ -94,9 +99,10 @@
    "greeting": "Dr Tsitsis",
    "subject": "Dr Tsitsis, your opening hours list Tuesday twice",
    "body_text": "Hi Dr Tsitsis,\n\nI spent some time on your Dr Stephanos Tsitsis website and noticed the opening hours on your Contact Info page list Tuesday twice and leave out Monday.\n\nPatients planning a Monday visit can't tell whether you are open, and some will ring another clinic. Your Price List page also shows 24 stray \"Â\" symbols.\n\nYou can check it in 10 seconds: open Contact Info and read the first two lines under Working Hours.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:14:00Z",
+   "send_at": "2026-10-28T07:14:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-07",
@@ -110,9 +116,10 @@
    "greeting": "Tandartspraktijk Gouw team",
    "subject": "Tandartspraktijk Gouw, registration form link goes nowhere",
    "body_text": "Hi Tandartspraktijk Gouw team,\n\nI spent some time on your Tandartspraktijk Gouw website and noticed the homepage asks new patients to \"Vul ons inschrijfformulier in\" (fill in our registration form), but that link goes nowhere, and the \"Inschrijven\" button only opens the general contact form.\n\nYou advertise no waiting list, so every new patient who gives up there is a lost registration.\n\nYou can check it in 10 seconds: scroll to \"Inschrijven?\" on the homepage and click \"inschrijfformulier\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:33:00Z",
+   "send_at": "2026-10-28T07:33:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-08",
@@ -126,9 +133,10 @@
    "greeting": "TPI Tandartsen team",
    "subject": "TPI Tandartsen, treatments menu opens an error page",
    "body_text": "Hi TPI Tandartsen team,\n\nI spent some time on your TPI Tandartsen website and noticed that \"Behandelingen\" (treatments) in the main menu opens a \"Pagina niet gevonden\" (page not found) error.\n\nPatients comparing implant or denture options tend to leave at the first dead end. Your hours also conflict: the contact page lists Saturday as \"CLOSED\", while the footer on the same page says \"Zaterdag 08:30-17:30\".\n\nYou can check it in 10 seconds: click \"Behandelingen\" in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:40:00Z",
+   "send_at": "2026-10-28T07:40:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-09",
@@ -142,9 +150,10 @@
    "greeting": "Tandartsenpraktijk Westerpark team",
    "subject": "Tandartsenpraktijk Westerpark, WhatsApp link doesn't open a chat",
    "body_text": "Hi Tandartsenpraktijk Westerpark team,\n\nI spent some time on your Tandartsenpraktijk Westerpark website and noticed that tapping your WhatsApp number \"06 856 368 63\" does not open a chat with you. It opens the WhatsApp Web start page.\n\nPatients who would rather message than call give up, even though your news post invites them to WhatsApp you.\n\nYou can check it in 10 seconds: tap the WhatsApp number on your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:47:00Z",
+   "send_at": "2026-10-28T07:47:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-10",
@@ -158,9 +167,10 @@
    "greeting": "Maaike",
    "subject": "Maaike, emergency number dials a different number",
    "body_text": "Hi Maaike,\n\nI spent some time on your Tandartspraktijk van der Vijgh website and noticed the out-of-hours emergency number is shown as \"0900-1515\", but tapping it dials 088 263 2727 instead.\n\nA patient in pain at night needs the number on screen and the number dialled to match, or they hang up and call someone else.\n\nYou can check it in 10 seconds: on your phone, tap \"0900-1515\" under \"Spoedgevallen\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T07:54:00Z",
+   "send_at": "2026-10-28T07:54:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-11",
@@ -174,9 +184,10 @@
    "greeting": "Kerstin",
    "subject": "Kerstin, placeholder text at the top of your homepage",
    "body_text": "Hi Kerstin,\n\nI spent some time on your Ramstenkliniken website and noticed the very top of the homepage shows placeholder text: \"I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet...\", followed by the code fragment \"[/vc_column]\".\n\nIt is the first thing new patients read, and it makes the clinic look unfinished.\n\nYou can check it in 10 seconds: open your homepage and look just above \"TANDLÄKARE PÅ SÖDERMALM\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T08:01:00Z",
+   "send_at": "2026-10-28T08:01:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-12",
@@ -190,9 +201,10 @@
    "greeting": "Kärrtorp Tandvård team",
    "subject": "Kärrtorp Tandvård, spam code showing in your homepage reviews",
    "body_text": "Hi Kärrtorp Tandvård team,\n\nI spent some time on your Kärrtorp Tandvård website and noticed a 5-star review on your homepage, dated 27 September 2026, is spam: a jumble of letters followed by raw link code to an unknown site.\n\nVisible spam code in your reviews makes the site look hacked. Your hours also differ: 09:00-18:00 on the homepage, 09:00-17:00 on the contact page.\n\nYou can check it in 10 seconds: scroll to the reviews on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T08:08:00Z",
+   "send_at": "2026-10-28T08:08:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-13",
@@ -206,9 +218,10 @@
    "greeting": "Niumee team",
    "subject": "Niumee team, your contact page email link bounces",
    "body_text": "Hi Niumee team,\n\nI spent some time on your Niumee website and noticed the email link on your contact page shows a \".com\" address but opens a \".com.mt\" one, which has no mail server, so those emails bounce.\n\nClients who write from that page never reach you. The same page also shows a broken \"info@www.niumee.com.mt\" address.\n\nYou can check it in 10 seconds: click the email address on your contact page and look at the \"To\" line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T08:15:00Z",
+   "send_at": "2026-10-28T08:15:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-14",
@@ -222,9 +235,10 @@
    "greeting": "Jasminka",
    "subject": "Jasminka, your email icon opens the website instead",
    "body_text": "Hi Jasminka,\n\nI spent some time on your Alchemy Valletta website and noticed the envelope icon at the top of every page opens your website again instead of a new email.\n\nClients who prefer to write end up back on the location page, and many won't hunt for the address.\n\nYou can check it in 10 seconds: click the envelope icon next to Instagram at the top of your Valletta page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T08:22:00Z",
+   "send_at": "2026-10-28T08:22:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   },
   {
    "id": "eu5-15",
@@ -238,9 +252,10 @@
    "greeting": "Paulina",
    "subject": "Paulina, your free consultation button opens an error page",
    "body_text": "Hi Paulina,\n\nI spent some time on your AestheLab Clinic website and noticed the \"Book your Free Consultation\" button on your homepage opens a \"Page not found\" error.\n\nA free consultation is the easiest yes for a new client, and an error page at that moment loses them to the next clinic.\n\nYou can check it in 10 seconds: scroll down your homepage and click \"Book your Free Consultation\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
-   "send_at": "2026-10-26T08:29:00Z",
+   "send_at": "2026-10-28T08:29:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued"
+   "status": "queued",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
   }
  ],
  "approval_code": "V6BVU",
