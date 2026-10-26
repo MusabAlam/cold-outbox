@@ -163,5 +163,19 @@
  "[2026-10-26 19:00Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json.",
  "[2026-10-26 19:30Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json.",
  "[2026-10-26 19:37Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json.",
- "[2026-10-26 20:00Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json."
+ "[2026-10-26 20:00Z] PAUSED: too many recent bounces. Fix the list, then clear state/paused.json.",
+ "[2026-10-26 20:08Z] SENT: Yoko Beauty Salon <info@yokosalonandspa.com> Yoko team, your website still says \"Coming Soon\"",
+ "[2026-10-26 20:08Z] SENT: Beauty Trend <beautytrendsalonjvc@gmail.com> Beauty Trend, browsers show a warning on your website",
+ "[2026-10-26 20:08Z] SENT: Elata Beauty Salon <info@vog.ae> Hend, 95 hidden spam links on your website",
+ "[2026-10-26 20:08Z] SENT: Darkom Real Estate <info@darkomre.ae> Darkom team, your property category pages are empty",
+ "[2026-10-26 20:08Z] SENT: Right Move Real Estate <info@rightmoveuae.com> Naveed, the property boxes on your homepage don't open",
+ "[2026-10-26 20:08Z] SENT: New Heights Real Estate <info@nhre.co.in> Vinay, the Blog page in your menu is empty",
+ "[2026-10-26 20:08Z] SENT: Stones International Real Estate Brokers <info@stones.ae> Stones team, your old web address shows a security warning",
+ "[2026-10-26 20:08Z] SENT: Family Dentist Pakuranga <admin@familydentistpakuranga.co.nz> Dr Chiu, your Current Specials section is empty",
+ "[2026-10-26 20:08Z] SENT: Gentle Care Dentist <info@gentlecaredentist.co.nz> Dr Foo, your homepage and opening hours disagree",
+ "[2026-10-26 20:08Z] SENT: Onehunga Dental Centre <admin@odc.co.nz> Onehunga Dental Centre, Chrome marks your site Not secure",
+ "[2026-10-26 20:08Z] SENT: Supreme Dental Concepts <info@supremedentalconcepts.co.nz> Dr Vithal, leftover audit note on your emergency page",
+ "[2026-10-26 20:08Z] SENT: Fisher Dental Family Practice <Reception@fisherdental.co.nz> Dr Fisher, your booking form skips the basics",
+ "[2026-10-26 20:08Z] SENT: Victoria Street Dental <info@victoriastreetdental.co.nz> Dr Au, your Call Us button doesn't call",
+ "[2026-10-26 20:08Z] SENT: Discover Dental <reception@discoverdental.co.nz> Discover Dental, no Book button on the first phone screen"
 ]

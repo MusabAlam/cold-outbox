@@ -78,7 +78,9 @@
    "body_text": "Hi Yoko Beauty Salon team,\n\nI spent some time on your Yoko Beauty Salon website and noticed the homepage still says \"Coming Soon\", with a countdown that ran out on 1 February 2025 and now shows all zeros.\n\nAnyone who looks you up may think the salon is not open yet, and there are no services, prices or booking option.\n\nYou can check it in 10 seconds: open your website on your phone and look at the first screen.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T04:32:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304533355.2043.9540017956905700643@musabalam.com>"
   },
   {
    "id": "me1-06",
@@ -92,7 +94,9 @@
    "body_text": "Hi Beauty Trend team,\n\nI spent some time on your Beauty Trend website and noticed its security certificate expired on 1 March 2026, so browsers show a \"not private\" warning instead of your page.\n\nMost people close the tab there, so clients never reach your booking link or WhatsApp. The \"Price List\" button also just opens Instagram.\n\nYou can check it in 10 seconds: type your website address into Chrome on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T04:42:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304535952.2043.2101281555066159230@musabalam.com>"
   },
   {
    "id": "me1-07",
@@ -106,7 +110,9 @@
    "body_text": "Hi Hend,\n\nI spent some time on your Elata Beauty Salon website and noticed the homepage footer hides 95 links to IT exam \"dumps\" websites, a sign the site was hacked.\n\nGoogle can push hacked sites down, so fewer people find the salon. The footer also shows the raw text \"[instagram-feed]\" and \"Copyright © 2017\".\n\nYou can check it in 10 seconds: on a computer, open your homepage, press Ctrl+U and search for \"exam\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T04:52:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304538136.2043.5045254491074517461@musabalam.com>"
   },
   {
    "id": "me1-08",
@@ -120,7 +126,9 @@
    "body_text": "Hi Darkom Real Estate team,\n\nI spent some time on your Darkom Real Estate website and noticed all six property types in your menu (Apartment, Villa, Land, Commercial, Buildings, Hotels) open to empty pages.\n\nBuyers who click through find nothing to view and may move on. The three \"Featured\" homes on the homepage also show placeholder Latin text and dollar prices.\n\nYou can check it in 10 seconds: open the Properties menu and click Villa.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:02:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304540820.2043.10771192684382928776@musabalam.com>"
   },
   {
    "id": "me1-09",
@@ -134,7 +142,9 @@
    "body_text": "Hi Naveed,\n\nI spent some time on your Right Move Real Estate website and noticed the four homepage boxes (Off-Plan, Commercial, Residential, Rental Properties) look clickable but do nothing, right under \"your dream home is just a click away\".\n\nVisitors may think you have no listings. On your team page, two consultants' Call and WhatsApp buttons also use broken numbers.\n\nYou can check it in 10 seconds: open your homepage and tap \"Residential Properties\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:12:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304543111.2043.10429159273201840774@musabalam.com>"
   },
   {
    "id": "me1-10",
@@ -148,7 +158,9 @@
    "body_text": "Hi Vinay,\n\nI spent some time on your New Heights Real Estate website and noticed the \"Blog\" link in your main menu opens a page that says \"Nothing Found\".\n\nIt makes the site look unfinished to investors checking you out. On a phone, a \"Cautious\" notice about cash payments also covers half the screen on arrival.\n\nYou can check it in 10 seconds: open your website and tap Blog.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:22:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304545198.2043.6763807790308796220@musabalam.com>"
   },
   {
    "id": "me1-11",
@@ -162,7 +174,9 @@
    "body_text": "Hi Stones team,\n\nI spent some time on your Stones website and noticed your old Stones International web address still uses a security certificate that expired on 6 January 2022.\n\nAnyone opening it from an old https link or search listing gets a \"Your connection is not private\" warning instead of your new site.\n\nYou can check it in 10 seconds: type https:// plus your old Stones International address into Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T05:32:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304548281.2043.10372766578882635437@musabalam.com>"
   }
  ],
  "approval_code": "LUAC5",

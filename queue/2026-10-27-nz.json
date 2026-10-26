@@ -15,8 +15,10 @@
    "body_text": "Hi Dr Chiu,\n\nI spent some time on your Family Dentist Pakuranga website and noticed the homepage has a \"CURRENT SPECIALS\" heading, but no specials are listed under it, only the dentist cards.\n\nPatients looking for an offer find none and move on. The header also still shows a Google+ icon, closed by Google in 2019.\n\nYou can check it in 10 seconds: open the homepage and scroll to \"Current Specials\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:31:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-01"
+   "status": "sent",
+   "id": "2026-10-27-nz-01",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304550766.2043.1512538764915343315@musabalam.com>"
   },
   {
    "business": "Gentle Care Dentist",
@@ -31,8 +33,10 @@
    "body_text": "Hi Dr Foo,\n\nI spent some time on your Gentle Care Dentist website and noticed the homepage promises \"OPENS LATE NIGHTS & SATURDAYS\", but the Contacts page says Monday to Friday 9am to 5pm and \"Late appointment by request only\".\n\nPatients needing an evening visit can't tell which is right and may ring elsewhere. The phone number also isn't tap-to-call.\n\nYou can check it in 10 seconds: compare the homepage offer box with the Contacts page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:36:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-02"
+   "status": "sent",
+   "id": "2026-10-27-nz-02",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304553449.2043.14455892162297170413@musabalam.com>"
   },
   {
    "business": "Onehunga Dental Centre",
@@ -47,8 +51,10 @@
    "body_text": "Hi Onehunga Dental Centre team,\n\nI spent some time on your Onehunga Dental Centre website and noticed Chrome marks it \"Not secure\" in the address bar, because the site has no security certificate.\n\nMany patients leave when they see that on a medical site. There's also no booking button, and the phone number isn't tap-to-call.\n\nYou can check it in 10 seconds: open the site in Chrome on a computer and look at the address bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:42:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-03"
+   "status": "sent",
+   "id": "2026-10-27-nz-03",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304556032.2043.9265347036623678928@musabalam.com>"
   },
   {
    "business": "Supreme Dental Concepts",
@@ -63,8 +69,10 @@
    "body_text": "Hi Dr Vithal,\n\nI spent some time on your Supreme Dental Concepts website and noticed the Emergency Dentistry page has a line meant for you, not patients: \"This aligns with the audit's highest-priority opportunity for your site.\"\n\nA patient in pain sees an internal note mid-pitch, which looks careless right when they're choosing who to call.\n\nYou can check it in 10 seconds: open Emergency Dentistry and read the second paragraph.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:48:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-04"
+   "status": "sent",
+   "id": "2026-10-27-nz-04",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304558222.2043.7212569893948406223@musabalam.com>"
   },
   {
    "business": "Fisher Dental Family Practice",
@@ -79,8 +87,10 @@
    "body_text": "Hi Dr Fisher,\n\nI spent some time on your Fisher Dental website and noticed the \"Arrange a Booking\" page is a general email form that never asks for a phone number or a preferred day and time.\n\nEvery request becomes back-and-forth emails, and some patients ring another practice instead. The title Google shows for your homepage is also just \"Home\".\n\nYou can check it in 10 seconds: tap \"Arrange a Booking\" in your menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:53:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-05"
+   "status": "sent",
+   "id": "2026-10-27-nz-05",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304560408.2043.15392193605560663683@musabalam.com>"
   },
   {
    "business": "Victoria Street Dental",
@@ -95,8 +105,10 @@
    "body_text": "Hi Dr Au,\n\nI spent some time on your Victoria Street Dental website and noticed the \"CALL US\" button under \"Call us NOW or Book Online\" opens your Contact page in a new tab instead of dialling.\n\nSomeone ready to book the $56 check-up has to hunt for the number, and some won't bother. Your newest blog post is from 2021.\n\nYou can check it in 10 seconds: tap \"CALL US\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T19:59:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-nz-06"
+   "status": "sent",
+   "id": "2026-10-27-nz-06",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304563191.2043.13631834536780698368@musabalam.com>"
   },
   {
    "business": "Discover Dental",
@@ -111,8 +123,10 @@
    "body_text": "Hi Discover Dental team,\n\nI spent some time on your Discover Dental website and noticed the first phone screen shows only the logo, a blank white band and a photo, with no Book Now button or phone number.\n\nVisitors who don't scroll leave without booking. The Facebook and Instagram icons in the mobile header also open those sites' home pages, not yours.\n\nYou can check it in 10 seconds: open your homepage on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T20:05:00Z",
    "local_send_hour_utc": 20,
-   "status": "queued",
-   "id": "2026-10-27-nz-07"
+   "status": "sent",
+   "id": "2026-10-27-nz-07",
+   "sent_at": "2026-10-26T20:08:50.928614+00:00",
+   "message_id": "<179304565273.2043.5771848838713373719@musabalam.com>"
   }
  ],
  "approval_code": "ZMRLL",

@@ -425,5 +425,103 @@
   "subject": "Dr Tey, none of your phone numbers can be tapped",
   "batch": "2026-10-26-asia-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:08:54.523350+00:00",
+  "to": "info@yokosalonandspa.com",
+  "subject": "Yoko team, your website still says \"Coming Soon\"",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:09:20.366908+00:00",
+  "to": "beautytrendsalonjvc@gmail.com",
+  "subject": "Beauty Trend, browsers show a warning on your website",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:09:42.205802+00:00",
+  "to": "info@vog.ae",
+  "subject": "Hend, 95 hidden spam links on your website",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:10:09.114056+00:00",
+  "to": "info@darkomre.ae",
+  "subject": "Darkom team, your property category pages are empty",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:10:31.987938+00:00",
+  "to": "info@rightmoveuae.com",
+  "subject": "Naveed, the property boxes on your homepage don't open",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:10:52.812044+00:00",
+  "to": "info@nhre.co.in",
+  "subject": "Vinay, the Blog page in your menu is empty",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:11:23.658370+00:00",
+  "to": "info@stones.ae",
+  "subject": "Stones team, your old web address shows a security warning",
+  "batch": "2026-10-25-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:11:48.491873+00:00",
+  "to": "admin@familydentistpakuranga.co.nz",
+  "subject": "Dr Chiu, your Current Specials section is empty",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:12:15.327261+00:00",
+  "to": "info@gentlecaredentist.co.nz",
+  "subject": "Dr Foo, your homepage and opening hours disagree",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:12:41.219286+00:00",
+  "to": "admin@odc.co.nz",
+  "subject": "Onehunga Dental Centre, Chrome marks your site Not secure",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:13:03.082076+00:00",
+  "to": "info@supremedentalconcepts.co.nz",
+  "subject": "Dr Vithal, leftover audit note on your emergency page",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:13:24.909045+00:00",
+  "to": "Reception@fisherdental.co.nz",
+  "subject": "Dr Fisher, your booking form skips the basics",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:13:52.735784+00:00",
+  "to": "info@victoriastreetdental.co.nz",
+  "subject": "Dr Au, your Call Us button doesn't call",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T20:14:13.607248+00:00",
+  "to": "reception@discoverdental.co.nz",
+  "subject": "Discover Dental, no Book button on the first phone screen",
+  "batch": "2026-10-27-nz",
+  "status": "sent"
  }
 ]
