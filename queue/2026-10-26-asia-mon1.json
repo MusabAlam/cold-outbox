@@ -16,7 +16,9 @@
    "body_text": "Hi Gentle Dental team,\n\nI spent some time on your Gentle Dental website and noticed none of your three branch phone numbers is a tap-to-call link, so on many phones tapping \"Tel: 6466 6110\" does nothing.\n\nMobile patients must copy the number by hand, and some will ring another clinic. Your footer also still says 2020.\n\nYou can check it in 10 seconds: on an Android phone, open your Contact Us page and tap any number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:32:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297643604.2054.12734682155313970919@musabalam.com>"
   },
   {
    "id": "as1-02",
@@ -32,7 +34,9 @@
    "body_text": "Hi Dr Ong,\n\nI spent some time on your Twinkle Family Dentalcare website and noticed on a phone, your clinic numbers only appear in the footer, five screens down, and the first screen shows your logo twice but no call or booking button.\n\nParents wanting a quick appointment often leave first. Your Prices page title still says \"Opening Specials\".\n\nYou can check it in 10 seconds: open your homepage on a phone and scroll to the first phone number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:38:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297646698.2054.316763583201810167@musabalam.com>"
   },
   {
    "id": "as1-03",
@@ -48,7 +52,9 @@
    "body_text": "Hi Dr Cheak,\n\nI spent some time on your S Aesthetics Clinic website and noticed the phone link near the bottom of the homepage shows \"+65 6235 0338\" but dials +65 6012 9662, a number found nowhere on the site.\n\nAnyone tapping it to call you reaches a different line, and most will not try again.\n\nYou can check it in 10 seconds: on your phone, tap \"Telephone: +65 6235 0338\" near the bottom of the homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:44:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297649710.2054.16193822926548057293@musabalam.com>"
   },
   {
    "id": "as1-04",
@@ -64,7 +70,9 @@
    "body_text": "Hi Dr Kwan,\n\nI spent some time on your Nueva Clinic website and noticed the \"Book A Consultation\" and \"Schedule a Consult with our Doctor\" buttons do nothing on 8 pages, including Anti-Aging, Sagging Skin and Smile Lines.\n\nSomeone ready to book on those pages hits a dead end, while the same buttons elsewhere open your booking form.\n\nYou can check it in 10 seconds: open the Anti-Aging Treatment page and tap \"Book A Consultation\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:50:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297652193.2054.5204407711675798247@musabalam.com>"
   },
   {
    "id": "as1-05",
@@ -80,7 +88,9 @@
    "body_text": "Hi Dr Tan,\n\nI spent some time on your Halley Medical Aesthetics website and noticed the number \"(+65) 6737 8233\" on the Contact Us page does not call it. Tapping it opens a WhatsApp chat with +65 9816 6148 instead.\n\nPatients who want to speak to someone, or do not use WhatsApp, cannot call you from that page.\n\nYou can check it in 10 seconds: open Contact Us on your phone and tap the 6737 8233 number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:56:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297654477.2054.17716057718676824267@musabalam.com>"
   },
   {
    "id": "as1-06",

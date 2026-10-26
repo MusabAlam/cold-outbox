@@ -78,7 +78,9 @@
    "body_text": "Hi Dr El-Hakim,\n\nI spent some time on your Lynwood Dental Centre website and noticed the \"Call Now! (08) 9451 1749\" button at the top of every page links to \"#\", so tapping it does nothing.\n\nPatients who can't call from their phone usually ring the next practice. On phones the site also shows as a shrunken desktop page.\n\nYou can check it in 10 seconds: tap \"Call Now\" on your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:40:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297656563.2054.7416337010157279261@musabalam.com>"
   },
   {
    "id": "au1-02",
@@ -92,7 +94,9 @@
    "body_text": "Hi Dr Williams,\n\nI spent some time on your Aardent Dental Centre website and noticed both \"Book an Appointment\" buttons (top right of every page, and on the homepage banner) do nothing when clicked.\n\nPatients ready to book who get nothing usually assume the site is broken and try another dentist. Only the small HealthEngine bar in the corner opens bookings.\n\nYou can check it in 10 seconds: click \"Book an Appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:48:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297659046.2054.16485597163025634736@musabalam.com>"
   },
   {
    "id": "au1-03",
@@ -106,7 +110,9 @@
    "body_text": "Hi Dr Kaur,\n\nI spent some time on your Myaree Dental website and noticed that anyone who types your address without the \"www\" gets a full-page \"Your connection is not private\" warning, because that version uses a Zoho security certificate, not yours.\n\nMost people won't click past a security warning on a health site; they go back to Google.\n\nYou can check it in 10 seconds: type your web address into a browser without the \"www\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-26T00:56:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-26T01:00:32.305067+00:00",
+   "message_id": "<179297661833.2054.17209826691225712171@musabalam.com>"
   }
  ],
  "approval_code": "01D47",

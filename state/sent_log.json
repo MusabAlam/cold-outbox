@@ -334,5 +334,61 @@
   "subject": "Tom, Cleveland is missing from your contact form",
   "batch": "2026-10-26-australia-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:00:36.980916+00:00",
+  "to": "ask@gentledental.com.sg",
+  "subject": "Gentle Dental team, branch phone numbers aren't tappable",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:01:08.106878+00:00",
+  "to": "info@twinkledental.com.sg",
+  "subject": "Dr Ong, phone numbers hidden five screens down",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:01:37.934942+00:00",
+  "to": "hello@saestheticsclinic.com",
+  "subject": "Dr Cheak, your homepage phone link dials the wrong number",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:02:02.774429+00:00",
+  "to": "hello@nuevaclinic.sg",
+  "subject": "Dr Kwan, booking buttons do nothing on 8 pages",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:02:25.635413+00:00",
+  "to": "info@halley.com.sg",
+  "subject": "Dr Tan, your contact page number opens WhatsApp instead",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:02:46.463173+00:00",
+  "to": "lynwood.dental@bigpond.com.au",
+  "subject": "Dr El-Hakim, your \"Call Now\" button doesn't call",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:03:11.331246+00:00",
+  "to": "admin@aardent.com.au",
+  "subject": "Dr Williams, your \"Book an Appointment\" buttons do nothing",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-26T01:03:39.165313+00:00",
+  "to": "customercare@myareedental.com",
+  "subject": "Dr Kaur, a security warning without the \"www\"",
+  "batch": "2026-10-26-australia",
+  "status": "sent"
  }
 ]
