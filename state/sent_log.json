@@ -628,5 +628,47 @@
   "subject": "Marie, your appraisal form has no fields",
   "batch": "2026-10-27-australia-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:00:37.797936+00:00",
+  "to": "info@ludussportsperformance.com.au",
+  "subject": "Ludus Sports Performance, your footer phone dials the wrong number",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:01:00.468865+00:00",
+  "to": "info@youngchiropractic.com.au",
+  "subject": "Dr Young, Book an Appointment only leads to a request form",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:01:31.140664+00:00",
+  "to": "hello@stackphysio.com.au",
+  "subject": "Ben, your footer social icons go to ThemeFusion",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:01:58.793982+00:00",
+  "to": "ballajura@bpcphysio.com.au",
+  "subject": "BPC Physiotherapy, your Testimonials page is empty",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:02:20.454112+00:00",
+  "to": "wembley@circuitten.com",
+  "subject": "Circuit Ten, your phone link dials a different number",
+  "batch": "2026-10-27-australia-wave2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:02:49.047698+00:00",
+  "to": "info@loopthestudio.com.au",
+  "subject": "Serena, your Coaching page shows a 404",
+  "batch": "2026-10-27-australia-wave2",
+  "status": "sent"
  }
 ]

@@ -30,7 +30,9 @@
    "body_text": "Hi Circuit Ten team,\n\nI spent some time on your Circuit Ten website and noticed the footer shows \"Phone : 0403 536 327\", but tapping it dials 0430 052 161, a different number, on every page.\n\nCallers asking about a free trial may reach the wrong person. Also, the four homepage class tiles only jump back to the top.\n\nYou can check it in 10 seconds: on your phone, tap the number in the footer.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:45:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306293979.2073.8755357787073498271@musabalam.com>"
   },
   {
    "id": "au2-03",
@@ -44,7 +46,9 @@
    "body_text": "Hi Serena and Lisa,\n\nI spent some time on your Loop Yoga website and noticed \"Coaching\" in the main menu leads to a page that says \"OOPS! 404 - PAGE NOT FOUND\".\n\nAnyone interested in one-on-one coaching hits a dead end and may not look for another way to ask.\n\nYou can check it in 10 seconds: open your homepage and click \"Coaching\" in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:54:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306296845.2073.9507028780266954720@musabalam.com>"
   }
  ],
  "approval_code": "XROPG",

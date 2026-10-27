@@ -33,8 +33,10 @@
    "body_text": "Hi Ludus Sports Performance team,\n\nI spent some time on your Ludus Sports Performance website and noticed the footer phone number, 0489274010, is only half a link. Tapping the \"04\" part dials 0458 223 332 instead, and the rest isn't tappable.\n\nAthletes calling from their phone reach the wrong number, and you never hear about it. It's on every page.\n\nYou can check it in 10 seconds: on your phone, scroll to the footer and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:34:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-02"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-02",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306283702.2073.13222501588745544243@musabalam.com>"
   },
   {
    "business": "Young Chiropractic",
@@ -49,8 +51,10 @@
    "body_text": "Hi Dr Young,\n\nI spent some time on your Young Chiropractic website and noticed every \"Book an Appointment\" button goes to a request form where patients can only choose \"8 - 11am\" or \"2:30 - 6pm\" and then wait to hear back. Your event pages already use PracticeHub online booking.\n\nPeople booking after hours want a confirmed time on the spot, not a callback.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on the homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:42:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-03"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-03",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306285979.2073.15877760316695434061@musabalam.com>"
   },
   {
    "business": "Stack Physio",
@@ -65,8 +69,10 @@
    "body_text": "Hi Ben,\n\nI spent some time on your Stack Physio website and noticed the Facebook and Instagram icons in the footer don't go to Stack Physio. They open the pages of ThemeFusion, the company that made the website theme.\n\nAnyone looking for your reviews or latest posts lands on a stranger's page and may not come back.\n\nYou can check it in 10 seconds: scroll to the bottom of the homepage and click the Facebook icon.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:50:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-04"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-04",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306289047.2073.11066451036382582148@musabalam.com>"
   },
   {
    "business": "BPC Physiotherapy",
@@ -81,8 +87,10 @@
    "body_text": "Hi BPC Physiotherapy team,\n\nI spent some time on your BPC Physiotherapy website and noticed the Testimonials page in your main menu is empty. It shows your address and opening hours, but not a single patient review.\n\nNew patients click it looking for reassurance and find nothing. The Blog also has just one post, \"Welcome to our new website\", from July 2017.\n\nYou can check it in 10 seconds: click Testimonials in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T00:58:00Z",
    "local_send_hour_utc": 0,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-05"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-05",
+   "sent_at": "2026-10-27T01:00:34.443084+00:00",
+   "message_id": "<179306291814.2073.10484555339161075238@musabalam.com>"
   },
   {
    "business": "Climbit Physio",
