@@ -130,8 +130,10 @@
    "body_text": "Hi Katie,\n\nI checked again today, and a phone link on your Contact page still dials (801) 203-2822 instead of 230-2822.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:46:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-07"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-07",
+   "sent_at": "2026-10-27T15:00:39.433443+00:00",
+   "message_id": "<179311329556.2055.7291026799210376601@musabalam.com>"
   },
   {
    "business": "Holladay Dermatology",
@@ -147,8 +149,10 @@
    "body_text": "Hi Robert,\n\nI checked again today, and your Specials button still opens a page that only says \"Come back later to see specials.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:51:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-08"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-08",
+   "sent_at": "2026-10-27T15:00:39.433443+00:00",
+   "message_id": "<179311332376.2055.7141014138574478063@musabalam.com>"
   },
   {
    "business": "Gateway Aesthetic Institute",
@@ -164,8 +168,10 @@
    "body_text": "Hi Mark,\n\nI checked again today, and on a phone your homepage still has no visible Book button outside the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:00:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-09"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-09",
+   "sent_at": "2026-10-27T15:00:39.433443+00:00",
+   "message_id": "<179311335205.2055.246943716681038006@musabalam.com>"
   },
   {
    "business": "Imago Medical Spa",

@@ -1230,5 +1230,40 @@
   "subject": "Re: Boston, your Salt Lake phone number calls St. George",
   "batch": "2026-10-27-followups-us",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:00:43.225443+00:00",
+  "to": "gvdclinic@gmail.com",
+  "subject": "Shaun, your Meet Our Team page just says \"TBA\"",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:01:08.075524+00:00",
+  "to": "millbournemalldental@yahoo.com",
+  "subject": "Dr. Pham, homepage and Contact page list different dentists",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:01:36.299533+00:00",
+  "to": "heythere@altitudemedspa.com",
+  "subject": "Re: Katie, your Contact page phone link dials the wrong number",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:02:04.515933+00:00",
+  "to": "info@holladayderm.com",
+  "subject": "Re: Robert, your Specials button leads to an empty page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:02:32.810702+00:00",
+  "to": "info@gatewaylasercenter.com",
+  "subject": "Re: Mark, your Book button is hidden on phones",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
  }
 ]

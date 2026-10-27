@@ -123,8 +123,10 @@
    "body_text": "Hi Shaun,\n\nI spent some time on your Grandview Denture Clinic website and noticed the \"Meet Our Team\" page has nobody on it, just the word \"TBA\".\n\nPeople choosing a denturist want to see who will treat them. The site also doesn't resize for phones, so on mobile it shows as a shrunken desktop page.\n\nYou can check it in 10 seconds: click Our Practice, then Meet the Team.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:47:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-canada-07"
+   "status": "sent",
+   "id": "2026-10-27-canada-07",
+   "sent_at": "2026-10-27T15:00:39.433443+00:00",
+   "message_id": "<179311324231.2055.7255630977486935267@musabalam.com>"
   },
   {
    "business": "Millbourne Mall Dental Clinic",
@@ -139,8 +141,10 @@
    "body_text": "Hi Dr. Pham,\n\nI spent some time on your Millbourne Mall Dental Clinic website and noticed the homepage lists Dr. Meet Patel and Dr. Rupinder Kaur, but the Contact page lists Dr. Anshuman Modi and \"Dr. Runpinder Kaur\".\n\nPatients can't tell who actually works there. The homepage \"Google Reviews\" link also opens Savannah Dental Clinic's reviews.\n\nYou can check it in 10 seconds: compare the names on both pages.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:55:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-canada-08"
+   "status": "sent",
+   "id": "2026-10-27-canada-08",
+   "sent_at": "2026-10-27T15:00:39.433443+00:00",
+   "message_id": "<179311326722.2055.2736006877918502274@musabalam.com>"
   },
   {
    "business": "Harmony Dental",
