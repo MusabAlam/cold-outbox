@@ -1202,5 +1202,33 @@
   "subject": "Dr. Johnson, COVID banner still on every page",
   "batch": "2026-10-27-us-2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:43:10.731928+00:00",
+  "to": "info@northedgedental.com",
+  "subject": "North Edge Dental, menu text sits on top of your logo",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:43:33.084602+00:00",
+  "to": "info@sharshardental.com",
+  "subject": "Dr. Sharshar, security certificate expired in 2018",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:44:01.446566+00:00",
+  "to": "lianna@divineskinslc.com",
+  "subject": "Re: Lianna, your Reviews link goes to an error page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:44:29.191933+00:00",
+  "to": "2bosbeauty@gmail.com",
+  "subject": "Re: Boston, your Salt Lake phone number calls St. George",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
  }
 ]

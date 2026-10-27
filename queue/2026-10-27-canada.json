@@ -87,8 +87,10 @@
    "body_text": "Hi North Edge Dental team,\n\nI spent some time on your North Edge Dental website and noticed that on a laptop the \"HOME\" menu link sits on top of the word \"DENTAL\" in your logo.\n\nIt looks unfinished just as people are choosing where to book. The homepage reviews also praise Dr. Alia Rijeb, who isn't on your Our Team page.\n\nYou can check it in 10 seconds: open the homepage on a laptop and look top-left.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:31:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-canada-05"
+   "status": "sent",
+   "id": "2026-10-27-canada-05",
+   "sent_at": "2026-10-27T14:43:05.534725+00:00",
+   "message_id": "<179311218976.2136.9216040819717422092@musabalam.com>"
   },
   {
    "business": "Sharshar Dental Group",
@@ -103,8 +105,10 @@
    "body_text": "Hi Dr. Sharshar,\n\nI spent some time on your Sharshar Dental Group website and noticed its security certificate expired in August 2018, so Chrome shows a full-page \"Your connection is not private\" warning.\n\nMost patients hit back rather than click past that. The header phone number also can't be tapped to call.\n\nYou can check it in 10 seconds: open the secure (https) version of your address in Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:38:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-canada-06"
+   "status": "sent",
+   "id": "2026-10-27-canada-06",
+   "sent_at": "2026-10-27T14:43:05.534725+00:00",
+   "message_id": "<179311221173.2136.16840111034784144685@musabalam.com>"
   },
   {
    "business": "Grandview Denture Clinic",

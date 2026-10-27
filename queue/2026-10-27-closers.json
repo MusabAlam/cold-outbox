@@ -17,5 +17,7 @@
    "local_send_hour_utc": 12,
    "status": "queued"
   }
- ]
+ ],
+ "approval_code": "E1IH3",
+ "digest_sent": "2026-10-27T14:43:05.534725+00:00"
 }
