@@ -357,8 +357,10 @@
    "body_text": "Hi Dr Long,\n\nI spent some time on your Cork City Dental website and noticed the newest news item on your homepage is still last year's Christmas notice: \"We will reopen on Monday January 5th 2026\".\n\nTen months on, it makes the site look unattended to new patients. Your Our Team page also says \"Principle Dentist\" instead of \"Principal\".\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:35:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-20"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-20",
+   "sent_at": "2026-10-27T11:00:36.468811+00:00",
+   "message_id": "<179309884128.1946.9326470842572237892@musabalam.com>"
   }
  ],
  "approval_code": "UTE0X",
