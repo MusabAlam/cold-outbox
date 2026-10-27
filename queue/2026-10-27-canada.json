@@ -15,8 +15,10 @@
    "body_text": "Hi Dr. Baranjouk,\n\nI spent some time on your North End Dental Clinic website and noticed the \"Emergency Dr Andrei Baranjouk (204)955-1881\" link at the top of every page actually dials the office line, (204) 582-9252.\n\nA patient in pain after hours who taps it reaches a closed office instead of you.\n\nYou can check it in 10 seconds: on your phone, tap the emergency number in the header.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:34:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-canada-01"
+   "status": "sent",
+   "id": "2026-10-27-canada-01",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310964278.1946.7930300935191886211@musabalam.com>"
   },
   {
    "business": "Stafford Dental Group",
@@ -31,8 +33,10 @@
    "body_text": "Hi Stafford Dental Group team,\n\nI spent some time on your Stafford Dental Group website and noticed the first text on your homepage is still a COVID-19 notice: \"In light of the confirmed cases of COVID-19...\"\n\nTo a new patient that reads as a site nobody has updated since 2020. The \"Book Your Appointment Today\" button also leads to a page with no form.\n\nYou can check it in 10 seconds: open your homepage on your phone and scroll past the photos.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:40:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-canada-02"
+   "status": "sent",
+   "id": "2026-10-27-canada-02",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310966516.1946.15586354245257379290@musabalam.com>"
   },
   {
    "business": "Vista Place Dental",
@@ -47,8 +51,10 @@
    "body_text": "Hi Dr. Acheson,\n\nI spent some time on your Vista Place Dental website and noticed that where your opening hours should be, every page shows a line of code instead: [aow_clinic_hours length=\"short\"].\n\nHours are one of the first things a new patient checks before calling, so a line of code there makes the site look broken.\n\nYou can check it in 10 seconds: scroll to \"Our Hours\" at the bottom of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:45:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-canada-03"
+   "status": "sent",
+   "id": "2026-10-27-canada-03",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310969613.1946.12404511743904525215@musabalam.com>"
   },
   {
    "business": "Rykiss Orthodontics",
@@ -63,8 +69,10 @@
    "body_text": "Hi Dr. Rykiss,\n\nI spent some time on your Rykiss Orthodontics website and noticed that on a phone, your homepage never shows your main number, (204) 925-4746. The only number on it is the text line, 1-204-800-4020, and it can't be tapped.\n\nParents who land there from an ad have no quick way to call about the free consultation.\n\nYou can check it in 10 seconds: open your homepage on your phone and look for a number to tap.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:54:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-canada-04"
+   "status": "sent",
+   "id": "2026-10-27-canada-04",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310972455.1946.9027196870272324503@musabalam.com>"
   },
   {
    "business": "North Edge Dental",

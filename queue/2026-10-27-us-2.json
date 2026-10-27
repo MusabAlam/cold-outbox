@@ -87,8 +87,10 @@
    "body_text": "Hi Dr. Rathi,\n\nI spent some time on your EZ Dental Clinic website and noticed the \"Write a Review\" and \"More Reviews\" buttons under your testimonials just jump to the top of the page.\n\nPatients ready to leave a review hit a dead end. Your \"Dental Bonding\" and \"Virtual Smile Makeover\" links do the same.\n\nYou can check it in 10 seconds: scroll to \"Notes From Our Patients\" and click \"Write a Review\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:00:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-us-2-05"
+   "status": "sent",
+   "id": "2026-10-27-us-2-05",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310987374.1946.14986516963351251753@musabalam.com>"
   },
   {
    "business": "Antoine Dental Center",

@@ -51,8 +51,10 @@
    "body_text": "Hi Dr. Schwed,\n\nI spent some time on your Schwed Pediatric Dentistry website and noticed both call links on the Contact Us page dial (972) 210-0611, your fax number, even the one showing (972) 210-0688.\n\nParents who tap to call hear a fax tone instead of your front desk, and many won't try again.\n\nYou can check it in 10 seconds: open the Contact Us page on your phone and tap the number under \"Call Us\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:31:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-us-03"
+   "status": "sent",
+   "id": "2026-10-27-us-03",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310990514.1946.16661350004156352884@musabalam.com>"
   },
   {
    "business": "Mills Orthodontics",
@@ -67,8 +69,10 @@
    "body_text": "Hi Dr. Mills,\n\nI spent some time on your Mills Orthodontics website and noticed the big \"Request a Complimentary New Patient Consultation\" button on the homepage just reloads the same page.\n\nIt's the first thing parents see, and when it does nothing many leave. The homepage phone number also can't be tapped to call.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap that button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:39:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-us-04"
+   "status": "sent",
+   "id": "2026-10-27-us-04",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310993114.1946.3449745515499649738@musabalam.com>"
   },
   {
    "business": "Oak Tree Dental",
@@ -83,8 +87,10 @@
    "body_text": "Hi Dr. Kang,\n\nI spent some time on your Oak Tree Dental website and noticed the title Google shows for every page is \"5120 Hwy 78 Ste#400 972.414.2300\" plus your email. It never says Oak Tree Dental, dentist or Sachse.\n\nPeople searching for a Sachse dentist rarely click a result that reads like an address label. The phone number also can't be tapped to call.\n\nYou can check it in 10 seconds: read the browser tab on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:46:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-us-05"
+   "status": "sent",
+   "id": "2026-10-27-us-05",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310996211.1946.13285221514727909442@musabalam.com>"
   },
   {
    "business": "Luxe Dental",
@@ -99,8 +105,10 @@
    "body_text": "Hi Dr. Nguyen,\n\nI spent some time on your Luxe Dental website and noticed the Invisalign picture in the homepage treatments slider lands on your Payment Portal page. The other eight tiles work.\n\nSomeone shopping for Invisalign who lands on a payment page usually just leaves. The footer also still says 2020.\n\nYou can check it in 10 seconds: click the Invisalign picture in that slider.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T13:52:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "id": "2026-10-27-us-06"
+   "status": "sent",
+   "id": "2026-10-27-us-06",
+   "sent_at": "2026-10-27T14:00:39.069817+00:00",
+   "message_id": "<179310998312.1946.17682572873549939730@musabalam.com>"
   },
   {
    "business": "Pearl Cosmetic DDS",
