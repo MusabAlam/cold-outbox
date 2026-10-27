@@ -105,8 +105,10 @@
    "body_text": "Hi Dr. Nazari,\n\nI spent some time on your Antoine Dental Center website and noticed the \"call\" link on your Insurance and Financing page dials (915) 308-1868, an El Paso number, not (713) 691-8880.\n\nPatients asking about their insurance end up calling someone else. On phones, the chat bubble also covers your main heading.\n\nYou can check it in 10 seconds: open that page on your phone and tap \"call\" in the insurance paragraph.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:09:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-us-2-06"
+   "status": "sent",
+   "id": "2026-10-27-us-2-06",
+   "sent_at": "2026-10-27T14:30:31.997845+00:00",
+   "message_id": "<179311143429.2032.1298354458624054171@musabalam.com>"
   },
   {
    "business": "Downtown Houston Dental",
@@ -121,8 +123,10 @@
    "body_text": "Hi Dr. Johnson,\n\nI spent some time on your Downtown Houston Dental website and noticed the bar atop every page still links to a COVID-19 page promising temperature checks and \"No Handshakes or Hugs\" until things are \"back to normal\".\n\nIt is the first thing new patients see, and it dates the whole site.\n\nYou can check it in 10 seconds: click \"Learn about our commitment to your safety\" at the top of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T14:14:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "id": "2026-10-27-us-2-07"
+   "status": "sent",
+   "id": "2026-10-27-us-2-07",
+   "sent_at": "2026-10-27T14:30:31.997845+00:00",
+   "message_id": "<179311146187.2032.5175874820928876659@musabalam.com>"
   }
  ],
  "approval_code": "LP4RX",

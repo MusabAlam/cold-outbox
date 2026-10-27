@@ -1188,5 +1188,19 @@
   "subject": "Dr. Nguyen, homepage Invisalign tile opens your payment page",
   "batch": "2026-10-27-us",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:30:34.869483+00:00",
+  "to": "help@antoinedental.com",
+  "subject": "Dr. Nazari, insurance page dials an El Paso number",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T14:31:02.436015+00:00",
+  "to": "info@downtownhoustondentist.com",
+  "subject": "Dr. Johnson, COVID banner still on every page",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
  }
 ]
