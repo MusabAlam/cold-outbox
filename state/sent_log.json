@@ -747,5 +747,33 @@
   "subject": "Sakenah team, your Contact page has no form",
   "batch": "2026-10-27-middle-east",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T06:00:37.432195+00:00",
+  "to": "info@clinicakw.com",
+  "subject": "Clinica Dental Care, template text on your homepage",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T06:01:02.181428+00:00",
+  "to": "info@directrealestate.net",
+  "subject": "Direct Real Estate team, empty Gallery page",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T06:01:26.932427+00:00",
+  "to": "dr.liddawi@gmail.com",
+  "subject": "Dr Liddawi, no way to call from a phone",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T06:01:53.719663+00:00",
+  "to": "Customercare@alshahbauae.com",
+  "subject": "Al Shahba team, email and office number hard to use",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
  }
 ]

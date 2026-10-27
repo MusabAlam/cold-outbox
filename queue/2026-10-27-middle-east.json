@@ -177,8 +177,10 @@
    "body_text": "Hi Clinica Dental Care team,\n\nI spent some time on your Clinica Dental Care website and noticed the homepage banner still shows template text (\"Lorem ipsum dolor sit amet\") under \"Creating vibrant smile\", and its \"Book Now\" button does nothing when tapped.\n\nPatients who see that may think the clinic has closed. The Team page also opens with placeholder text.\n\nYou can check it in 10 seconds: open the homepage on your phone and tap \"Book Now\" in the banner.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:31:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-10"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-10",
+   "sent_at": "2026-10-27T06:00:33.956148+00:00",
+   "message_id": "<179308083661.2070.15563972528823422@musabalam.com>"
   },
   {
    "business": "Direct Real Estate",
@@ -193,8 +195,10 @@
    "body_text": "Hi Direct Real Estate team,\n\nI spent some time on your Direct Real Estate website and noticed the Gallery page in your footer menu shows only a banner and blank space, and the Facebook, Instagram, LinkedIn and WhatsApp icons aren't linked to anything.\n\nBuyers who want to see your projects or message you hit a dead end.\n\nYou can check it in 10 seconds: tap Gallery in the footer, then the WhatsApp icon.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:32:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-11"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-11",
+   "sent_at": "2026-10-27T06:00:33.956148+00:00",
+   "message_id": "<179308086143.2070.10028631671689356635@musabalam.com>"
   },
   {
    "business": "965Smile",
@@ -209,8 +213,10 @@
    "body_text": "Hi Dr Liddawi,\n\nI spent some time on your 965Smile website and noticed patients on a phone cannot call you: your number is hidden on mobile, the Contact page lists none, and there is no WhatsApp button.\n\nMost patients in Kuwait prefer to call or WhatsApp, so many will leave rather than fill in a four-step form.\n\nYou can check it in 10 seconds: open your homepage on a phone and try to call.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:40:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-12"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-12",
+   "sent_at": "2026-10-27T06:00:33.956148+00:00",
+   "message_id": "<179308088618.2070.16188382716129253809@musabalam.com>"
   },
   {
    "business": "Al Shahba Real Estate",
@@ -225,8 +231,10 @@
    "body_text": "Hi Al Shahba team,\n\nI spent some time on your Al Shahba website and noticed the Contact Us page shows your email as \"Cu**********@*********ae.com\", readable only in a pop-up after a click, and the office number +971 4 246 3039 can't be tapped to call.\n\nTenants who want to reach the office hit a hurdle and often give up.\n\nYou can check it in 10 seconds: open Contact Us on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:41:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-13"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-13",
+   "sent_at": "2026-10-27T06:00:33.956148+00:00",
+   "message_id": "<179308091293.2070.423899339335339185@musabalam.com>"
   }
  ],
  "approval_code": "LA9T0",
