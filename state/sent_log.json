@@ -1013,5 +1013,40 @@
   "subject": "Dr Parvaiz, your booking page phone number won't dial",
   "batch": "2026-10-27-uk-ireland",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:30:33.851252+00:00",
+  "to": "info@toptotoephysiotherapy.co.uk",
+  "subject": "Kelly and Laura, your contact form only offers Bristol",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:31:00.547857+00:00",
+  "to": "hello@rumneyedc.co.uk",
+  "subject": "Dr Bartley, your Directions button goes nowhere",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:31:22.248906+00:00",
+  "to": "info@grangedentalpractice.ie",
+  "subject": "Dr Barrett, the email form on your Contact page is missing",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:31:45.928493+00:00",
+  "to": "smile@riversidedentalcare.ie",
+  "subject": "Dr Leahy, your site shrinks to tiny text on phones",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:32:07.636620+00:00",
+  "to": "info@bishopstowndental.com",
+  "subject": "Bishopstown Dental, a Book Appointment button that goes nowhere",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
  }
 ]

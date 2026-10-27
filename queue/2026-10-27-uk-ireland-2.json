@@ -213,8 +213,10 @@
    "body_text": "Hi Kelly and Laura,\n\nI spent some time on your Top To Toe Physiotherapy website and noticed the contact form asks for a \"preferred location\", but the only choice is \"Bristol\", though you also have Winterbourne and Corston clinics.\n\nPatients there can't say where they want to be seen. The price list also spells \"Accupuncture\" and \"Everything Natel\".\n\nYou can check it in 10 seconds: open the Contact page and look at the location choice.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:06:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-12"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-12",
+   "sent_at": "2026-10-27T10:30:30.694796+00:00",
+   "message_id": "<179309703311.2064.3445424825425382293@musabalam.com>"
   }
  ],
  "approval_code": "HK4KU",

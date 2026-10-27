@@ -285,8 +285,10 @@
    "body_text": "Hi Dr Bartley,\n\nI spent some time on your Rumney Endodontics and Dental Care website and noticed the \"Directions\" button on every page just reloads the homepage instead of opening a map.\n\nNew patients need directions, and a dead button sends them back to Google. The homepage also says \"over 40 years\" while the About page says \"over 50 years\".\n\nYou can check it in 10 seconds: tap \"Directions\" at the bottom of any page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:05:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-16"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-16",
+   "sent_at": "2026-10-27T10:30:30.694796+00:00",
+   "message_id": "<179309705985.2064.12235188225380805153@musabalam.com>"
   },
   {
    "business": "Grange Dental Practice",
@@ -301,8 +303,10 @@
    "body_text": "Hi Dr Barrett,\n\nI spent some time on your Grange Dental Practice website and noticed the email form on your Contact Us page never loads. Where it says \"send us an email using this form\" there is only the word \"foxyform\".\n\nPatients who prefer to write hit a dead end. On a phone, every page also shows as a tiny desktop page.\n\nYou can check it in 10 seconds: open Contact Us on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:11:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-17"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-17",
+   "sent_at": "2026-10-27T10:30:30.694796+00:00",
+   "message_id": "<179309708155.2064.18284342074027460154@musabalam.com>"
   },
   {
    "business": "Riverside Dental Care",
@@ -317,8 +321,10 @@
    "body_text": "Hi Dr Leahy,\n\nI spent some time on your Riverside Dental Care website and noticed it has no mobile setting, so on a phone every page loads as a shrunken desktop page with tiny text.\n\nMost people look for a dentist on their phone, and your number sits inside the header image, so it cannot be tapped. The price list also says \"Vaneers\".\n\nYou can check it in 10 seconds: open your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:19:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-18"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-18",
+   "sent_at": "2026-10-27T10:30:30.694796+00:00",
+   "message_id": "<179309710525.2064.2729941548343474491@musabalam.com>"
   },
   {
    "business": "Bishopstown Dental Clinic",
@@ -333,8 +339,10 @@
    "body_text": "Hi Bishopstown Dental Clinic team,\n\nI spent some time on your Bishopstown Dental Clinic website and noticed the lower \"Book Appointment\" button on your About page does nothing. Clicking it just reloads the page, as does \"All Services\".\n\nSomeone ready to book after reading about your dentists gets stuck. The Facebook icon at the top also goes nowhere.\n\nYou can check it in 10 seconds: open your About page and click the lower Book Appointment button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:27:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-19"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-19",
+   "sent_at": "2026-10-27T10:30:30.694796+00:00",
+   "message_id": "<179309712693.2064.13942354798078254390@musabalam.com>"
   },
   {
    "business": "Cork City Dental",
