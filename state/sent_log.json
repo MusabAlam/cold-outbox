@@ -684,5 +684,40 @@
   "subject": "Dr Laming, your suburb pages say you open at 9pm",
   "batch": "2026-10-27-australia-2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:00:35.411175+00:00",
+  "to": "shattibranch@harubdental.com",
+  "subject": "Dr Al-Kharusi, two branch email addresses bounce",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:00:59.271701+00:00",
+  "to": "info.finlanddental@gmail.com",
+  "subject": "Finland Dental Center team, ended offers still marked as current",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:01:30.141905+00:00",
+  "to": "ayman@precisiondentaloman.com",
+  "subject": "Dr Lebde, no booking button on your homepage",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:01:56.002157+00:00",
+  "to": "booking@firstdent.ae",
+  "subject": "First Dent team, booking phone link dials a US number",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:02:19.852644+00:00",
+  "to": "info@aspdc.ae",
+  "subject": "Aspetar team, booking form shows an error message",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
  }
 ]
