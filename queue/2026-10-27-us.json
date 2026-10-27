@@ -123,8 +123,10 @@
    "body_text": "Hi Dr. Mojaver,\n\nI spent some time on your Pearl Cosmetic DDS website and noticed the \"Call Us: 858.513.1747\" buttons on your homepage don't dial anything. One reloads the page, the others open your Specials pages.\n\nNo number on the site is tap-to-call either, so phone visitors must copy it by hand.\n\nYou can check it in 10 seconds: open the homepage on a computer and click the first \"Call Us\" button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:35:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-us-07"
+   "status": "sent",
+   "id": "2026-10-27-us-07",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311691745.2055.11137339040493896350@musabalam.com>"
   },
   {
    "business": "Town Center Dentistry",
@@ -139,8 +141,10 @@
    "body_text": "Hi Dr. Reesor,\n\nI spent some time on your Town Center Dentistry website and noticed the \"From our Instagram feed\" section on your Contact page shows template demo posts in Latin, like \"Aenean eu leo Quam\".\n\nIt looks unfinished right where patients decide to book. Your Specialists page also lists Hasan Daoud, DDS, but describes Dr. Niloo Eghlimi.\n\nYou can check it in 10 seconds: scroll down your Contact page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:40:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-us-08"
+   "status": "sent",
+   "id": "2026-10-27-us-08",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311693956.2055.15636085164000894152@musabalam.com>"
   },
   {
    "business": "Braces By Grant",
@@ -155,8 +159,10 @@
    "body_text": "Hi Dr. Grant,\n\nI spent some time on your Braces By Grant website and noticed your Carmel Valley address reads \"San Diego, California 92310\" on every page. 92310 is Fort Irwin, in the Mojave Desert; yours is 92130.\n\nThat can send patients and maps apps the wrong way. Your Contest page also has no rules or way to enter.\n\nYou can check it in 10 seconds: scroll to the bottom of any page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:45:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-us-09"
+   "status": "sent",
+   "id": "2026-10-27-us-09",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311696413.2055.12821652456087194088@musabalam.com>"
   }
  ],
  "approval_code": "0AYZ9",

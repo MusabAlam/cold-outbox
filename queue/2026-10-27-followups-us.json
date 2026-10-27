@@ -263,8 +263,10 @@
    "body_text": "Hi Mandi,\n\nI checked again today, and your Reviews page still only says \"Coming Soon.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:33:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-14"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-14",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311684155.2055.5769558758397285368@musabalam.com>"
   },
   {
    "business": "JC Family Dental",
@@ -280,8 +282,10 @@
    "body_text": "Hi Dr. Chung,\n\nI checked again today, and the red \"Call us today\" button on your homepage still does nothing when tapped.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:34:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-15"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-15",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311686887.2055.1437712605029516403@musabalam.com>"
   },
   {
    "business": "Arizona Dental",
@@ -297,8 +301,10 @@
    "body_text": "Hi Dr. Gerard,\n\nI checked again today, and your Contact page still lists \"Mon-Sat: 7am-7pm\" above hours showing Friday 8am-2pm and Saturday closed.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:41:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-16"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-16",
+   "sent_at": "2026-10-27T16:00:36.329826+00:00",
+   "message_id": "<179311689645.2055.14524038781383355822@musabalam.com>"
   },
   {
    "business": "Kat Smart Aesthetics",
