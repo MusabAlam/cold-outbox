@@ -320,8 +320,10 @@
    "body_text": "Hi Kat,\n\nI checked again today and your site still shows no phone number or address, only an email.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T16:33:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-17"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-17",
+   "sent_at": "2026-10-27T17:00:36.662886+00:00",
+   "message_id": "<179312043974.1964.2699096458119426308@musabalam.com>"
   },
   {
    "business": "Summit Wellness & Spa",
@@ -337,8 +339,10 @@
    "body_text": "Hi Erika,\n\nI checked again today and your Botox page still has no price and no button to book Botox.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T16:40:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-18"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-18",
+   "sent_at": "2026-10-27T17:00:36.662886+00:00",
+   "message_id": "<179312047503.1964.4006990751667262757@musabalam.com>"
   },
   {
    "business": "You Beauty Lounge",
@@ -354,8 +358,10 @@
    "body_text": "Hi Shelley,\n\nI checked again today and on a phone your homepage still shows no book or call button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T16:47:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-19"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-19",
+   "sent_at": "2026-10-27T17:00:36.662886+00:00",
+   "message_id": "<179312051109.1964.11693650057895095502@musabalam.com>"
   },
   {
    "business": "North Star Plastic Surgery",
@@ -371,8 +377,10 @@
    "body_text": "Hi Erick,\n\nI checked again today and the Brow Lift link on your homepage still opens the Breast Lift page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T16:55:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-20"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-20",
+   "sent_at": "2026-10-27T17:00:36.662886+00:00",
+   "message_id": "<179312054316.1964.5252429414799259655@musabalam.com>"
   },
   {
    "business": "Anchorage Dermatology & Cosmetics",
@@ -388,8 +396,10 @@
    "body_text": "Hi Courtney,\n\nI checked again today and the first button under your practice name is still the fax number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T17:00:00Z",
    "local_send_hour_utc": 17,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-21"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-21",
+   "sent_at": "2026-10-27T17:00:36.662886+00:00",
+   "message_id": "<179312056922.1964.3702014135677121179@musabalam.com>"
   },
   {
    "business": "Niche aesthetics + wellness",

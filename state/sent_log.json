@@ -1356,5 +1356,40 @@
   "subject": "Dr. Grant, wrong ZIP code on your website",
   "batch": "2026-10-27-us",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T17:00:40.568396+00:00",
+  "to": "Katsmart@atelieraesthetic.com",
+  "subject": "Re: Kat, no phone number or address on your site",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T17:01:15.664526+00:00",
+  "to": "hello@thesummitwellness.com",
+  "subject": "Re: Erika, no prices or booking on your treatment pages",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T17:01:51.710515+00:00",
+  "to": "reception@youluxuryconcepts.com",
+  "subject": "Re: Shelley, no booking button on your phone homepage",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T17:02:23.796245+00:00",
+  "to": "info@northstarplasticsurgery.com",
+  "subject": "Re: Erick, your Brow Lift link opens the Breast Lift page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T17:02:49.892176+00:00",
+  "to": "anchoragedermatology@gmail.com",
+  "subject": "Re: Courtney, your homepage button shows a fax number",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
  }
 ]
