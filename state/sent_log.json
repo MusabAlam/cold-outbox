@@ -866,5 +866,89 @@
   "subject": "Dr Traynor, your homepage still shows a 2020 Covid notice",
   "batch": "2026-10-27-uk-ireland",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:30:32.603255+00:00",
+  "to": "admin@smilecare.co.uk",
+  "subject": "Re: Broom Lane Dental Care, your website is offline",
+  "batch": "2026-10-27-followups-uk",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:31:05.710808+00:00",
+  "to": "info@victoriaclinic.uk",
+  "subject": "Re: Maria, your homepage lists two different closing times",
+  "batch": "2026-10-27-followups-uk",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:31:31.782476+00:00",
+  "to": "reception@poundswickdentalpractice.co.uk",
+  "subject": "Re: Poundswick Lane, your phone number can't be tapped",
+  "batch": "2026-10-27-followups-uk",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:31:52.450358+00:00",
+  "to": "info@bodymechanix.ie",
+  "subject": "Shane, phone number can't be tapped on mobile",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:32:20.105094+00:00",
+  "to": "navanroadchiro@gmail.com",
+  "subject": "Dr McCleary, US template leftovers on your site",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:32:41.810492+00:00",
+  "to": "mail@cliftonphysio.co.uk",
+  "subject": "Marion and Lisa, a typo next to every booking button",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:33:10.533343+00:00",
+  "to": "info@bearsdendentalcare.com",
+  "subject": "Dr Gibson, your Latest News page is empty",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:33:33.216066+00:00",
+  "to": "info@govandentalcare.co.uk",
+  "subject": "Govan Dental Care, phone visitors see an offer for dentists",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:33:59.898438+00:00",
+  "to": "info@dentalfx.co.uk",
+  "subject": "Dr Millar, your Denplan button opens an error page",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:34:25.572393+00:00",
+  "to": "thornhilldental@gmail.com",
+  "subject": "Thornhill Dental Centre team, placeholder text in your patient reviews",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:34:54.235453+00:00",
+  "to": "care@lovemysmile.co.uk",
+  "subject": "Crown Cottage team, your NHS Fees page is empty",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T09:35:17.925780+00:00",
+  "to": "info@restoredentalgroup.com",
+  "subject": "Restore Dental Group team, security warning on your www address",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
  }
 ]

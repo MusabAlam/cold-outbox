@@ -105,8 +105,10 @@
    "body_text": "Hi Dr Gibson,\n\nI spent some time on your Bearsden Dental Care website and noticed \"Latest News\" in the main menu opens a page that only says \"Sorry, no results were found\".\n\nAn empty menu page makes the practice look inactive to someone comparing dentists. The homepage also has a typo: \"Private and Cosmetic options also avaliable\".\n\nYou can check it in 10 seconds: open the site and tap \"Latest News\" in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:01:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-06"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-06",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309358981.2021.16540138650018686382@musabalam.com>"
   },
   {
    "business": "Govan Dental Care",
@@ -121,8 +123,10 @@
    "body_text": "Hi Govan Dental Care team,\n\nI spent some time on your Govan Dental Care website and noticed that on a phone the first screen is a slider (mine showed \"Dentist Mentoring Services\", aimed at dentists) with no button to book or call.\n\nPatients must scroll to reach you. The homepage also promises \"opening times on evenings and weekends\", but your hours end by 5:30pm.\n\nCheck it in 10 seconds: open your homepage on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:07:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-07"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-07",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309361253.2021.262988981199539913@musabalam.com>"
   },
   {
    "business": "Dental FX",
@@ -137,8 +141,10 @@
    "body_text": "Hi Dr Millar,\n\nI spent some time on your Dental FX website and noticed the \"Find Out More\" button under \"Our Dental Plan\" on the homepage opens a \"Page Not Found\" error.\n\nPatients wanting to pay monthly hit a dead end right when they are interested. On a phone, the cookie notice also covers the whole first screen.\n\nYou can check it in 10 seconds: click that button on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:13:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-08"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-08",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309363921.2021.6142551499304613562@musabalam.com>"
   },
   {
    "business": "Thornhill Dental Centre",
@@ -153,8 +159,10 @@
    "body_text": "Hi Thornhill Dental Centre team,\n\nI spent some time on your Thornhill Dental Centre website and noticed every review under \"What our patients say\" on the homepage is template text: \"Lorem ipsum dolor sit amet...\", signed \"NAME\".\n\nNew patients read reviews before booking, so dummy text makes the practice look unfinished. The site also shows three different phone numbers.\n\nYou can check it in 10 seconds: scroll the homepage to \"What our patients say\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:18:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-09"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-09",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309366490.2021.2106560138057214791@musabalam.com>"
   },
   {
    "business": "Crown Cottage Dental Care",
@@ -169,8 +177,10 @@
    "body_text": "Hi Crown Cottage Dental Care team,\n\nI spent some time on your Crown Cottage Dental Care website and noticed the \"NHS Fees\" page in the menu is blank: just the heading, no prices.\n\nNHS patients checking costs before booking hit a dead end. The \"Practice Info Leaflet\" link in the About menu also opens an error page.\n\nYou can check it in 10 seconds: open the menu, then Payment, then NHS Fees.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:25:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-10"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-10",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309369357.2021.2656487628295967824@musabalam.com>"
   },
   {
    "business": "Restore Dental Group",
@@ -185,8 +195,10 @@
    "body_text": "Hi Restore Dental Group team,\n\nI spent some time on your Restore Dental Group website and noticed that typing the address with \"www.\" in front brings up a full-page \"Your connection is not private\" warning.\n\nMost people close the tab rather than click past it. The homepage \"Dental Emergency\" box also leads to \"Page not found\".\n\nYou can check it in 10 seconds: type your address with www. in front into Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:30:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-11"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-11",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309371723.2021.3148890625918025920@musabalam.com>"
   },
   {
    "business": "Morgan Street Dental Surgery",

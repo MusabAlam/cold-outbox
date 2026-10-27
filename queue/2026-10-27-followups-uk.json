@@ -111,8 +111,10 @@
    "body_text": "Hi Broom Lane Dental Care team,\n\nI checked again today, and your website still shows only the hosting company's maintenance page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:04:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-06"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-06",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309343201.2021.16335392192714426768@musabalam.com>"
   },
   {
    "business": "Victoria Clinic",
@@ -128,8 +130,10 @@
    "body_text": "Hi Maria,\n\nI checked again today, and your homepage still says you work until 10pm, while the listed hours close at 7pm or 8pm.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:10:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-07"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-07",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309346509.2021.8488855430249183065@musabalam.com>"
   },
   {
    "business": "Poundswick Lane Dental Practice",
@@ -145,8 +149,10 @@
    "body_text": "Hi Poundswick Lane Dental Practice team,\n\nI checked again today, and the blue \"Telephone: 0161 499 3141\" button still can't be tapped to call on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:17:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-08"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-08",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309349118.2021.3753656882599370752@musabalam.com>"
   }
  ],
  "approval_code": "RRHSE",

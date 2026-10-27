@@ -69,8 +69,10 @@
    "body_text": "Hi Shane,\n\nI spent some time on your Bodymechanix website and noticed your phone number and email address are plain text on every page, so tapping them on a mobile does nothing.\n\nPeople searching for a physio on their phone expect one tap to call. The homepage main heading is also \"Working Hours\".\n\nYou can check it in 10 seconds: on your phone, tap the number under \"Let's Get In Touch\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:08:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-04"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-04",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309351178.2021.10588960069314327267@musabalam.com>"
   },
   {
    "business": "Navan Road Chiropractic",
@@ -85,8 +87,10 @@
    "body_text": "Hi Dr McCleary,\n\nI spent some time on your Navan Road Chiropractic website and noticed your address appears as \"Dublin, 07, DUB\" on every page, a leftover from a US template; the title Google shows ends \"Dublin DUB\" too.\n\nDetails like these make the site look unattended. Your Terms of Service page also tells patients to \"call 911\" in an emergency.\n\nYou can check it in 10 seconds: scroll to the address at the bottom of any page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:14:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-05"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-05",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309353945.2021.11923756267117386453@musabalam.com>"
   },
   {
    "business": "Clifton Physiotherapy",
@@ -101,8 +105,10 @@
    "body_text": "Hi Marion and Lisa,\n\nI spent some time on your Clifton Physiotherapy website and noticed the booking box on the homepage, team and treatment pages reads \"Book Your Appontiment Online\".\n\nIt sits right beside the booking button. On a phone, the parking notice and cookie box also fill the whole first screen, so nobody can book or call until both are closed.\n\nYou can check it in 10 seconds: open the homepage and scroll to the \"Book online\" box.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:21:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-06"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-06",
+   "sent_at": "2026-10-27T09:30:29.580245+00:00",
+   "message_id": "<179309356110.2021.16082464437194855921@musabalam.com>"
   },
   {
    "business": "The Hanham Clinic",
