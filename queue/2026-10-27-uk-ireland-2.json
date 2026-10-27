@@ -15,8 +15,10 @@
    "body_text": "Hi Get Back Health team,\n\nI spent some time on your Get Back Health website and noticed the \"BOOK TODAY FOR A DISCOUNT\" button on your homepage isn't linked to anything.\n\nThat's the moment a new patient decides to take the 66% offer. The \"Book Online Now\" banner link also opens two addresses, not a booking calendar.\n\nYou can check it in 10 seconds: scroll to \"Dublin Chiropractors And So Much More\" and click the button.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:33:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-01"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-01",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309178398.2052.12273458670075640589@musabalam.com>"
   },
   {
    "business": "Stillorgan Chiropractic",
@@ -31,8 +33,10 @@
    "body_text": "Hi Dr Doody,\n\nI spent some time on your Stillorgan Chiropractic website and noticed the four \"Book Now\" buttons on your Chiropractic Services page aren't linked to anything, so clicking them just reloads the page.\n\nThat's where someone in pain decides to book, and the button stops them. The same page says \"Please use this form for your inquiry\" but no form appears.\n\nYou can check it in 10 seconds: open Chiropractic Services and click any \"Book Now\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:39:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-02"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-02",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309180464.2052.1749208255149596929@musabalam.com>"
   },
   {
    "business": "Neuro Muscular Pain And Injury Clinic",
@@ -47,8 +51,10 @@
    "body_text": "Hi Will,\n\nI spent some time on your Neuro Muscular Pain And Injury Clinic website and noticed the \"Sports Massage\" link in your footer opens a \"Page not found!\" page.\n\nSports massage is one of the services you lead with, so people looking for it hit a dead end. Your Our Team heading also reads \"Out Team Of Professional Therapists\".\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage and click \"Sports Massage\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:00:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-03"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-03",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309182930.2052.9641399920057892498@musabalam.com>"
   },
   {
    "business": "Bodymechanix",

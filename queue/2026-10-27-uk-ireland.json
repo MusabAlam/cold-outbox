@@ -15,8 +15,10 @@
    "body_text": "Hi Dr Glavin,\n\nI spent some time on your Haymarket Dental Care website and noticed the \"Fees\" link in your main menu opens a page that only says \"Coming soon...\". The same happens on \"Payment Plan\", \"Smile Gallery\" and \"Special Offers\".\n\nNew patients often check prices first, and an empty fees page sends them to the next practice.\n\nYou can check it in 10 seconds: open your website and click \"Fees\" in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:31:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-01"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-01",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309185102.2052.8536801700303932557@musabalam.com>"
   },
   {
    "business": "Ballantine Dental Practice",
@@ -31,8 +33,10 @@
    "body_text": "Hi Mr Ballantine,\n\nI spent some time on your Ballantine Dental Practice website and noticed that on a phone it shows the desktop page shrunk down, so your phone number and opening hours are tiny unless you pinch and zoom.\n\nMost people find a dentist on their phone, and many leave when a page is that hard to use.\n\nYou can check it in 10 seconds: open your website on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:37:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-02"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-02",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309187269.2052.17011510628925921131@musabalam.com>"
   },
   {
    "business": "Barron Dental",
@@ -47,8 +51,10 @@
    "body_text": "Hi Dr Connell,\n\nI spent some time on your Barron Dental website and noticed your phone number appears ten times across the homepage and Emergencies page, but none is a tap-to-call link, so on many phones a tap does nothing.\n\nSomeone in pain wants to tap and call. If that fails, they ring the next practice.\n\nYou can check it in 10 seconds: open your website on an Android phone and tap the number at the top.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:44:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-03"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-03",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309189849.2052.8886346169939705900@musabalam.com>"
   },
   {
    "business": "Centre for Implant Dentistry",
@@ -63,8 +69,10 @@
    "body_text": "Hi Dr Ali,\n\nI spent some time on your Centre for Implant Dentistry website and noticed the email link on the About Us page goes to an old web-host address, not your practice inbox.\n\nImplant enquiries sent that way may never reach you. The phone link there tries to dial a paragraph of text.\n\nYou can check it in 10 seconds: open About Us, scroll down and tap the email address.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:51:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-04"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-04",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309192615.2052.17335415403602681134@musabalam.com>"
   },
   {
    "business": "Kessington Dental Practice",
@@ -79,8 +87,10 @@
    "body_text": "Hi Dr Traynor,\n\nI spent some time on your Kessington Dental Practice website and noticed the homepage still features a \"COVID-19 Update\" dated October 2020, which warns that routine check-ups \"may be some way off\".\n\nSomeone reading that today could assume you are not booking check-ups and ring elsewhere. Chrome also marks the site \"Not secure\".\n\nYou can check it in 10 seconds: open your homepage and tap \"View details\" under the Covid update.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:56:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-05"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-05",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309194781.2052.3695913382629390237@musabalam.com>"
   },
   {
    "business": "Bearsden Dental Care",

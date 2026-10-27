@@ -16,8 +16,10 @@
    "body_text": "Hi Nicole,\n\nI checked again today, and the email link on your site still opens a message to a misspelt domain, so it bounces.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:32:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-01"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-01",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309163786.2052.9881968644849803217@musabalam.com>"
   },
   {
    "business": "The Vallance Dental Centre",
@@ -33,8 +35,10 @@
    "body_text": "Hi Kelsie,\n\nI checked again today, and the Contact Us button on your hygienist homepage slide still goes nowhere.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:40:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-02"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-02",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309166681.2052.9979105776862071411@musabalam.com>"
   },
   {
    "business": "Manchester Dental",
@@ -50,8 +54,10 @@
    "body_text": "Hi Nafees,\n\nI checked again today, and your homepage still lists chiropody among your dental services.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:47:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-03"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-03",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309169764.2052.1927946872502582228@musabalam.com>"
   },
   {
    "business": "Excel Dental",
@@ -67,8 +73,10 @@
    "body_text": "Hi Moiz,\n\nI checked again today, and your Gallery page still shows only \"There has been a critical error on this website\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:52:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-04"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-04",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309172848.2052.9595067749615850092@musabalam.com>"
   },
   {
    "business": "Clarity Dental Clinic",
@@ -84,8 +92,10 @@
    "body_text": "Hi Suleman,\n\nI checked again today, and the secure version of your site still shows Chrome's \"Your connection is not private\" warning.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T08:58:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "id": "2026-10-27-followups-uk-05"
+   "status": "sent",
+   "id": "2026-10-27-followups-uk-05",
+   "sent_at": "2026-10-27T09:00:34.890894+00:00",
+   "message_id": "<179309176034.2052.11158979078793942393@musabalam.com>"
   },
   {
    "business": "Broom Lane Dental Care",
