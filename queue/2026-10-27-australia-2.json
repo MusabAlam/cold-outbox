@@ -105,8 +105,10 @@
    "body_text": "Hi Climbit Physio team,\n\nI spent some time on your Climbit Physio website and noticed the Reviews page in your main menu says \"Based on 1 reviews\" and shows a single Google review.\n\nSomeone comparing physios sees one review and assumes you're new or quiet, even though you run three locations. The footer also still says \"Copyright 2018\".\n\nYou can check it in 10 seconds: click Reviews in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T01:06:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-06"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-06",
+   "sent_at": "2026-10-27T01:30:29.894182+00:00",
+   "message_id": "<179306463308.1948.6208904838475905230@musabalam.com>"
   },
   {
    "business": "Duncraig Chiropractic",
@@ -121,8 +123,10 @@
    "body_text": "Hi Dr Laming,\n\nI spent some time on your Duncraig Chiropractic website and noticed all 10 suburb pages (Carine, Hillarys, Trigg and the rest) list \"Monday: 9pm - 6pm\". They also say Saturday starts at 9am, while your Contact page says 8am.\n\nPatients checking whether they can come in before work see conflicting hours and may just call another clinic.\n\nYou can check it in 10 seconds: open your Trigg suburb page and scroll to the opening hours.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T01:14:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "id": "2026-10-27-australia-2-07"
+   "status": "sent",
+   "id": "2026-10-27-australia-2-07",
+   "sent_at": "2026-10-27T01:30:29.894182+00:00",
+   "message_id": "<179306465705.1948.9987618853929904995@musabalam.com>"
   }
  ],
  "approval_code": "KJF4R",

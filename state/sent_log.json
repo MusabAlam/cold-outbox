@@ -670,5 +670,19 @@
   "subject": "Serena, your Coaching page shows a 404",
   "batch": "2026-10-27-australia-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:30:34.050194+00:00",
+  "to": "climbitphysio@gmail.com",
+  "subject": "Climbit Physio, your Reviews page shows one review",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T01:30:58.066078+00:00",
+  "to": "admin@duncraigchiropractic.com.au",
+  "subject": "Dr Laming, your suburb pages say you open at 9pm",
+  "batch": "2026-10-27-australia-2",
+  "status": "sent"
  }
 ]
