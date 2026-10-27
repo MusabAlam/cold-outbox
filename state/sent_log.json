@@ -1265,5 +1265,54 @@
   "subject": "Re: Mark, your Book button is hidden on phones",
   "batch": "2026-10-27-followups-us",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:30:34.911566+00:00",
+  "to": "harmonydental@shaw.ca",
+  "subject": "Dr. Pan, your Call Us button dials a Toronto number",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:30:55.653312+00:00",
+  "to": "info@rivervalley.dental",
+  "subject": "Dr. Coulson, phone number at the top can't be tapped",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:31:23.373363+00:00",
+  "to": "frontdesk@sphinxorthodontics.com",
+  "subject": "Dr. El-Bialy, two different Friday hours on your site",
+  "batch": "2026-10-27-canada",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:31:55.480370+00:00",
+  "to": "info@imagomedicalspa.com",
+  "subject": "Re: Chris, your Weight Loss page says \"The page can't be found\"",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:32:21.536582+00:00",
+  "to": "contact@roaesthetics.com",
+  "subject": "Re: Rachel, your Self Assessment page is empty",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:32:57.639015+00:00",
+  "to": "hello@canyonshirespa.com",
+  "subject": "Re: Hayley, your website says massage is \"Coming Soon\"",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T15:33:27.713507+00:00",
+  "to": "patti@illumin8skin.com",
+  "subject": "Re: Patti, your Specials page shows an offer that ended in 2025",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
  }
 ]

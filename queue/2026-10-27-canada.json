@@ -159,8 +159,10 @@
    "body_text": "Hi Dr. Pan,\n\nI spent some time on your Harmony Dental website and noticed the \"CALL US\" button right under (780) 424-3230 actually dials 416-492-3077, a Toronto number.\n\nAnyone tapping it to book reaches a stranger, not your front desk. Meet The Doctor also says \"Candian Dental Association\".\n\nYou can check it in 10 seconds: open the homepage on your phone and tap \"CALL US\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:03:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-canada-09"
+   "status": "sent",
+   "id": "2026-10-27-canada-09",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311503415.2022.8352454382666094703@musabalam.com>"
   },
   {
    "business": "River Valley Dental",
@@ -175,8 +177,10 @@
    "body_text": "Hi Dr. Coulson,\n\nI spent some time on your River Valley Dental website and noticed the phone number at the top of every page isn't a call link, so tapping it on a phone opens the Contact page instead of dialling.\n\nMobile visitors have to copy it by hand. Meet Our Dentists also still says Dr. Stanley \"will be joining the team in February 2023\".\n\nYou can check it in 10 seconds: tap the number on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:10:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-canada-10"
+   "status": "sent",
+   "id": "2026-10-27-canada-10",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311505491.2022.6627133876663728342@musabalam.com>"
   },
   {
    "business": "Sphinx Orthodontics",
@@ -191,8 +195,10 @@
    "body_text": "Hi Dr. El-Bialy,\n\nI spent some time on your Sphinx Orthodontics website and noticed the homepage says the downtown office closes at 4pm on Fridays, but the Book an Appointment page says Friday 09:00 to 17:00.\n\nPatients planning around the booking page could arrive to a closed office. The homepage also says both \"Only $94.45 Biweekly\" and \"$95 Biweekly Only\".\n\nYou can check it in 10 seconds: compare Friday on both pages.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:15:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-canada-11"
+   "status": "sent",
+   "id": "2026-10-27-canada-11",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311508265.2022.13204179579890122180@musabalam.com>"
   }
  ],
  "approval_code": "1SM98",

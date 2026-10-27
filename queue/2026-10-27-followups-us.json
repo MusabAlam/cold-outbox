@@ -187,8 +187,10 @@
    "body_text": "Hi Chris,\n\nI checked again today, and the Weight Loss link in your Services menu still opens \"The page can't be found.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:05:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-10"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-10",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311511484.2022.3470606228166748711@musabalam.com>"
   },
   {
    "business": "Rachel Olsen Aesthetics",
@@ -204,8 +206,10 @@
    "body_text": "Hi Rachel,\n\nI checked again today, and your Self Assessment page is still empty, with no questions or form.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:13:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-11"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-11",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311514092.2022.12078026820122718888@musabalam.com>"
   },
   {
    "business": "Canyon Shire Spa",
@@ -221,8 +225,10 @@
    "body_text": "Hi Hayley,\n\nI checked again today, and the \"Other Chapters\" section on your Facials page still lists massage as \"Coming Soon.\"\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:19:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-12"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-12",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311517699.2022.16376536102853985120@musabalam.com>"
   },
   {
    "business": "ilLumin8 Skin",
@@ -238,8 +244,10 @@
    "body_text": "Hi Patti,\n\nI checked again today, and your Specials page still shows the tox offer that ended August 31, 2025.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T15:25:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-13"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-13",
+   "sent_at": "2026-10-27T15:30:31.691107+00:00",
+   "message_id": "<179311520707.2022.9000386596162491273@musabalam.com>"
   },
   {
    "business": "Lotus Aesthetics",
