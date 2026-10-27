@@ -1433,5 +1433,40 @@
   "subject": "Re: Susan, your phone links dial only half the number",
   "batch": "2026-10-27-followups-us",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T19:30:32.556654+00:00",
+  "to": "paula@modernaestheticshawaii.com",
+  "subject": "Re: Paula, your \"View All Services\" button leads to an error page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T19:30:58.837727+00:00",
+  "to": "info@reneuxmeddayspa.com",
+  "subject": "Re: Irene, your appointment button opens a \"Not secure\" page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T19:31:29.147477+00:00",
+  "to": "info@mwaestheticshawaii.com",
+  "subject": "Re: Malia, your \"Book Your Consultation\" button opens a blank page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T19:32:00.366044+00:00",
+  "to": "info@hidermatology.com",
+  "subject": "Re: Doug, 13 of your pages print the wrong phone number",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T19:32:31.573230+00:00",
+  "to": "info@melindamenezesmd.com",
+  "subject": "Re: Melinda, placeholder text on your Wrinkle Relaxer page",
+  "batch": "2026-10-27-followups-us",
+  "status": "sent"
  }
 ]

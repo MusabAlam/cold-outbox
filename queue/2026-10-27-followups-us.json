@@ -529,8 +529,10 @@
    "body_text": "Hi Paula,\n\nI checked again today and your View All Services button still leads to an error page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T19:02:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-28"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-28",
+   "sent_at": "2026-10-27T19:30:28.571822+00:00",
+   "message_id": "<179312943176.2082.16340741363648707244@musabalam.com>"
   },
   {
    "business": "Reneux Med & Day Spa",
@@ -546,8 +548,10 @@
    "body_text": "Hi Irene,\n\nI checked again today and your appointment button still opens a \"Not secure\" page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T19:07:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-29"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-29",
+   "sent_at": "2026-10-27T19:30:28.571822+00:00",
+   "message_id": "<179312945812.2082.7016376896414686528@musabalam.com>"
   },
   {
    "business": "MW Aesthetics Hawaii",
@@ -563,8 +567,10 @@
    "body_text": "Hi Malia,\n\nI checked again today and your Book Your Consultation button still opens a blank page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T19:15:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-30"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-30",
+   "sent_at": "2026-10-27T19:30:28.571822+00:00",
+   "message_id": "<179312948840.2082.18073528318406611911@musabalam.com>"
   },
   {
    "business": "Hawaiian Islands Dermatology",
@@ -580,8 +586,10 @@
    "body_text": "Hi Doug,\n\nI checked again today and your Botox page still prints your number as (808) 263-2333.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T19:22:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-31"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-31",
+   "sent_at": "2026-10-27T19:30:28.571822+00:00",
+   "message_id": "<179312951963.2082.8049369966215288379@musabalam.com>"
   },
   {
    "business": "Melinda Menezes MD",
@@ -597,8 +605,10 @@
    "body_text": "Hi Melinda,\n\nI checked again today and your Wrinkle Relaxer page still shows Lorem ipsum placeholder text.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T19:27:00Z",
    "local_send_hour_utc": 19,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-32"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-32",
+   "sent_at": "2026-10-27T19:30:28.571822+00:00",
+   "message_id": "<179312955086.2082.17004395327152472008@musabalam.com>"
   },
   {
    "business": "Kaua'i Medspa",
