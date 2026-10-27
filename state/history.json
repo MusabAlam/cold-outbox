@@ -205,5 +205,10 @@
  "[2026-10-27 05:00Z] SENT: Finland Dental Center <info.finlanddental@gmail.com> Finland Dental Center team, ended offers still marked as current",
  "[2026-10-27 05:00Z] SENT: Precision Dental Clinic <ayman@precisiondentaloman.com> Dr Lebde, no booking button on your homepage",
  "[2026-10-27 05:00Z] SENT: First Dent Dental Center <booking@firstdent.ae> First Dent team, booking phone link dials a US number",
- "[2026-10-27 05:00Z] SENT: Aspetar Dental Clinic <info@aspdc.ae> Aspetar team, booking form shows an error message"
+ "[2026-10-27 05:00Z] SENT: Aspetar Dental Clinic <info@aspdc.ae> Aspetar team, booking form shows an error message",
+ "[2026-10-27 05:30Z] BOUNCE: info@aspdc.ae (Aspetar Dental Clinic)",
+ "[2026-10-27 05:30Z] SENT: Vision Dental Clinic <info@visiondentalclinic.com> Dr Tahoun, appointment form shows raw code",
+ "[2026-10-27 05:30Z] SENT: White Smile Medical Center <info@whitesmile.ae> White Smile team, About page calls dermatology your sole specialty",
+ "[2026-10-27 05:30Z] SENT: True Home Real Estate <info@truehome.ae> Bachar, placeholder reviews on your About page",
+ "[2026-10-27 05:30Z] SENT: Sakenah Real Estate <info@sakenah.ae> Sakenah team, your Contact page has no form"
 ]

@@ -719,5 +719,33 @@
   "subject": "Aspetar team, booking form shows an error message",
   "batch": "2026-10-27-middle-east",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:30:33.021968+00:00",
+  "to": "info@visiondentalclinic.com",
+  "subject": "Dr Tahoun, appointment form shows raw code",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:31:03.870873+00:00",
+  "to": "info@whitesmile.ae",
+  "subject": "White Smile team, About page calls dermatology your sole specialty",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:31:28.715592+00:00",
+  "to": "info@truehome.ae",
+  "subject": "Bachar, placeholder reviews on your About page",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T05:31:50.557727+00:00",
+  "to": "info@sakenah.ae",
+  "subject": "Sakenah team, your Contact page has no form",
+  "batch": "2026-10-27-middle-east",
+  "status": "sent"
  }
 ]

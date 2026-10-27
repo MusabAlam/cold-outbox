@@ -87,7 +87,7 @@
    "body_text": "Hi Aspetar Dental Clinic team,\n\nI spent some time on your Aspetar Dental Clinic website and noticed that under \"Make An Appointment To Book Your Seat\" there is no form, just the text \"Error: Contact form not found.\" It shows on both the homepage and Contact page.\n\nEvery \"Book Your Appointment\" button leads there, so patients ready to book hit a dead end.\n\nYou can check it in 10 seconds: tap \"Book Your Appointment\" and scroll down.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T04:58:00Z",
    "local_send_hour_utc": 4,
-   "status": "sent",
+   "status": "bounced",
    "id": "2026-10-27-middle-east-05",
    "sent_at": "2026-10-27T05:00:31.903381+00:00",
    "message_id": "<179307733900.2023.9604961501492133903@musabalam.com>"
@@ -105,8 +105,10 @@
    "body_text": "Hi Dr Tahoun,\n\nI spent some time on your Vision Dental Clinic website and noticed the \"Make An Appointment\" section on the Contact page shows a line of code, [contact-form-7 id=\"615\" title=\"Rola Contact Form\"], where the booking form should be.\n\nPatients who want to book online have nothing to fill in, and it looks unfinished.\n\nYou can check it in 10 seconds: open Contact Us and scroll to \"Make An Appointment\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:05:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-06"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-06",
+   "sent_at": "2026-10-27T05:30:28.131722+00:00",
+   "message_id": "<179307903212.2047.6271228192063714418@musabalam.com>"
   },
   {
    "business": "White Smile Medical Center",
@@ -121,8 +123,10 @@
    "body_text": "Hi White Smile team,\n\nI spent some time on your White Smile website and noticed the About Us page says \"Dermatology is our sole specialty\", right after a paragraph about your dental clinic in Al Shamkha.\n\nPatients comparing dentists may wonder if you focus on teeth at all. Also, the Our Team page shows 2 dentists, but the booking form offers 4.\n\nYou can check it in 10 seconds: open About Us and read the first block of text.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:14:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-07"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-07",
+   "sent_at": "2026-10-27T05:30:28.131722+00:00",
+   "message_id": "<179307906302.2047.5673367550644861100@musabalam.com>"
   },
   {
    "business": "True Home Real Estate",
@@ -137,8 +141,10 @@
    "body_text": "Hi Bachar,\n\nI spent some time on your True Home website and noticed the three customer reviews on the About page (Ali Bin Saleh, Nour Mohamed, Lina Kamal-Eddin) all read \"Lorem ipsum dolor sit amet\", the template's placeholder text.\n\nA buyer checking you out before calling sees reviews with no real words in them, which hurts trust.\n\nYou can check it in 10 seconds: open About Us, then About Company, and scroll down.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:19:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-08"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-08",
+   "sent_at": "2026-10-27T05:30:28.131722+00:00",
+   "message_id": "<179307908787.2047.1945583661592005619@musabalam.com>"
   },
   {
    "business": "Sakenah Real Estate",
@@ -153,8 +159,10 @@
    "body_text": "Hi Sakenah Real Estate team,\n\nI spent some time on your Sakenah Real Estate website and noticed the Contact page only shows a photo and \"Get in touch\", with no form, and none of the site's phone numbers can be tapped to call.\n\nSomeone ready to ask about a Masaar or Aljada home has to copy a number by hand, and many leave.\n\nYou can check it in 10 seconds: tap Contact in the menu on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T05:26:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "id": "2026-10-27-middle-east-09"
+   "status": "sent",
+   "id": "2026-10-27-middle-east-09",
+   "sent_at": "2026-10-27T05:30:28.131722+00:00",
+   "message_id": "<179307910971.2047.7616476056533940579@musabalam.com>"
   },
   {
    "business": "Clinica Dental Care",
