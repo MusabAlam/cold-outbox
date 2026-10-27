@@ -1055,5 +1055,47 @@
   "subject": "Dr Long, last Christmas's notice is still on your homepage",
   "batch": "2026-10-27-uk-ireland",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:00:40.512696+00:00",
+  "to": "Charlotte@SalamaChiropracticCenter.com",
+  "subject": "Dr. Lee, your homepage links to Dr. Logan's bio",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:01:08.353644+00:00",
+  "to": "admin@charlottechiropracticcenter.com",
+  "subject": "Dr. Waltz, your About page is still template text",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:01:35.173706+00:00",
+  "to": "kuchmanerchiropractic@gmail.com",
+  "subject": "Dr. Kuchmaner, your heading covers your logo on phones",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:02:06.026639+00:00",
+  "to": "office@drmattlucas.com",
+  "subject": "Dr. Lucas, one of your service pages links to another chiropractor",
+  "batch": "2026-10-27-us-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:02:29.873693+00:00",
+  "to": "smile@legacydentalatlanta.com",
+  "subject": "Dr. Krieger, Chrome marks your website Not secure",
+  "batch": "2026-10-27-us",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T13:02:50.707244+00:00",
+  "to": "info@dentalspecialistsbuckhead.com",
+  "subject": "Dental Specialists of Buckhead, page titles say My WordPress",
+  "batch": "2026-10-27-us",
+  "status": "sent"
  }
 ]

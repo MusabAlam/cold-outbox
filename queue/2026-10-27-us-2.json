@@ -15,8 +15,10 @@
    "body_text": "Hi Dr. Lee,\n\nI spent some time on your Salama Chiropractic Center website and noticed the \"Charlotte Chiropractor\" link under your photo on the homepage opens \"Meet Dr. Kameron Logan\", and the NCCA link goes to his listing.\n\nPatients checking who will treat them find a different doctor. On phones, the homepage also shows as a shrunken desktop page.\n\nYou can check it in 10 seconds: click the link under your photo.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:33:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-2-01"
+   "status": "sent",
+   "id": "2026-10-27-us-2-01",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310603956.2085.4170873531382892270@musabalam.com>"
   },
   {
    "business": "Charlotte Chiropractic Center",
@@ -31,8 +33,10 @@
    "body_text": "Hi Dr. Waltz,\n\nI spent some time on your Charlotte Chiropractic Center website and noticed your \"About us\" page is still the theme's sample text: Latin filler and skill bars for \"Design - 9 years\" and \"Marketing - 8 years\".\n\nPatients who click About learn nothing about you. The homepage Google Reviews box also shows a \"REQUEST_DENIED\" error instead of reviews.\n\nYou can check it in 10 seconds: click About us in your menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:38:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-2-02"
+   "status": "sent",
+   "id": "2026-10-27-us-2-02",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310606751.2085.4013072026224535504@musabalam.com>"
   },
   {
    "business": "Kuchmaner Chiropractic",
@@ -47,8 +51,10 @@
    "body_text": "Hi Dr. Kuchmaner,\n\nI spent some time on your Kuchmaner Chiropractic website and noticed that on a phone, your main heading \"Recover. Realign. Reach Your Full Potential.\" sits on top of your logo, with the first line cut off.\n\nIt is the first thing new patients see. The mobile \"Text Us\" button also texts your Gmail address, which Android phones can't do.\n\nYou can check it in 10 seconds: open your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:45:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-2-03"
+   "status": "sent",
+   "id": "2026-10-27-us-2-03",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310609435.2085.18422868414376528936@musabalam.com>"
   },
   {
    "business": "Lucas Chiropractic & Acupuncture",
@@ -63,8 +69,10 @@
    "body_text": "Hi Dr. Lucas,\n\nI spent some time on your Lucas Chiropractic website and noticed the page behind \"Relief Chiropractic Care\" on your homepage sends readers to another clinic. It names \"IMPACT Chiropractic\" twice in the text and links to their website, including on the words \"relief chiropractic care\".\n\nA patient reading about your care is one click from booking somewhere else.\n\nYou can check it in 10 seconds: click Read More under Relief Chiropractic Care.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:53:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-2-04"
+   "status": "sent",
+   "id": "2026-10-27-us-2-04",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310612517.2085.6363591800746666652@musabalam.com>"
   },
   {
    "business": "EZ Dental Clinic",

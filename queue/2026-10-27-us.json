@@ -15,8 +15,10 @@
    "body_text": "Hi Dr. Krieger,\n\nI spent some time on your Legacy Dental website and noticed it has no working secure version, so Chrome shows \"Not secure\" on every page, including the contact form asking for patients' details.\n\nMany people back out when they see that warning on a dental site.\n\nYou can check it in 10 seconds: open your website in Chrome and look at the left of the address bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:32:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-01"
+   "status": "sent",
+   "id": "2026-10-27-us-01",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310614902.2085.16491002255431496247@musabalam.com>"
   },
   {
    "business": "Dental Specialists of Buckhead",
@@ -31,8 +33,10 @@
    "body_text": "Hi Dental Specialists of Buckhead team,\n\nI spent some time on your Dental Specialists of Buckhead website and noticed every page except the homepage is titled \"My WordPress\", for example \"Dental Implants - My WordPress\".\n\nThat is the title Google shows in search results, so patients see a template name instead of your practice. Your Endodontics page is also titled \"Gum Disease Treatment\".\n\nYou can check it in 10 seconds: open your Contact page and look at the browser tab.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T12:40:00Z",
    "local_send_hour_utc": 12,
-   "status": "queued",
-   "id": "2026-10-27-us-02"
+   "status": "sent",
+   "id": "2026-10-27-us-02",
+   "sent_at": "2026-10-27T13:00:37.105872+00:00",
+   "message_id": "<179310616987.2085.9462187823303509076@musabalam.com>"
   },
   {
    "business": "Schwed Pediatric Dentistry",
