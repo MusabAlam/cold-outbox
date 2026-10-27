@@ -123,8 +123,10 @@
    "body_text": "Hi Dr Matthews,\n\nI spent some time on your Hanham Clinic website and noticed the homepage popup still says \"JULY OFFER\" above the £49 price, even though it is now late October.\n\nAn old month makes people doubt the £49 is still real, so some leave rather than ask. The homepage also says \"since 2013\" and, lower down, \"Since 2020\".\n\nYou can check it in 10 seconds: open the homepage on your phone and scroll down a little.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:31:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-07"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-07",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309523807.2115.11200955848705127012@musabalam.com>"
   },
   {
    "business": "Vital Health Chiropractic",
@@ -139,8 +141,10 @@
    "body_text": "Hi Vital Health team,\n\nI spent some time on your Vital Health Chiropractic website and noticed the \"Emergency Contact Number: 07807 008666\" in every page footer is linked to 0447807008666, so tapping it dials the wrong number.\n\nIt is the number patients are told to ring on Wednesdays. The title Google shows for your contact page also reads \"Vital Health Chiropratic\".\n\nYou can check it in 10 seconds: tap the emergency number in the footer on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:39:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-08"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-08",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309526181.2115.5231798005685555969@musabalam.com>"
   },
   {
    "business": "The Physio Crew",
@@ -155,8 +159,10 @@
    "body_text": "Hi Nicole,\n\nI spent some time on your Physio Crew website and noticed every page I checked, including the homepage, prices and Fishponds pages, has the same title: \"Meet The Team\".\n\nThat is what the browser tab and usually Google show, so someone searching for a physio in Fishponds or Barnstaple sees \"Meet The Team\" instead of what you do.\n\nYou can check it in 10 seconds: open your homepage and look at the browser tab.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:45:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-09"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-09",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309529250.2115.5303813137728921720@musabalam.com>"
   },
   {
    "business": "The Parker Clinic",
@@ -171,8 +177,10 @@
    "body_text": "Hi Parker Clinic team,\n\nI spent some time on your Parker Clinic website and noticed the red \"Book an appointment\" button on the homepage just opens the contact page, which asks people to phone or email.\n\nMany people look for a chiropractor in the evening, when reception is closed, so they move on to a clinic that lets them pick a time.\n\nYou can check it in 10 seconds: tap \"Book an appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:53:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-10"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-10",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309532016.2115.3238046116516571878@musabalam.com>"
   },
   {
    "business": "Physioelite",
@@ -187,8 +195,10 @@
    "body_text": "Hi James,\n\nI spent some time on your Physioelite website and noticed the first line visitors see on a phone reads \"Bristol's Leading Innovate Physiotherapy Clinic\", where it should say \"Innovative\".\n\nIt is the first thing a new patient reads, and a typo inside a \"leading clinic\" claim makes it harder to believe.\n\nYou can check it in 10 seconds: open your homepage on a phone and read the strip under the logo.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:59:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-2-11"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-2-11",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309534984.2115.15305184913457339894@musabalam.com>"
   },
   {
    "business": "Top To Toe Physiotherapy",

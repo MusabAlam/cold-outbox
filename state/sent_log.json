@@ -950,5 +950,68 @@
   "subject": "Restore Dental Group team, security warning on your www address",
   "batch": "2026-10-27-uk-ireland",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:00:38.817912+00:00",
+  "to": "info@hanhamclinic.co.uk",
+  "subject": "Dr Matthews, a July offer still showing in October",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:01:02.501196+00:00",
+  "to": "clinic@vitalhealthchiropractor.co.uk",
+  "subject": "Vital Health team, your emergency number dials wrongly",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:01:33.162456+00:00",
+  "to": "info@thephysiocrew.co.uk",
+  "subject": "Nicole, every page is titled Meet The Team",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:02:00.843802+00:00",
+  "to": "admin@parkerclinic.co.uk",
+  "subject": "Parker Clinic team, the book button can't book",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:02:30.521334+00:00",
+  "to": "admin@physioelite.co.uk",
+  "subject": "James, a typo in the first line on phones",
+  "batch": "2026-10-27-uk-ireland-2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:02:54.496644+00:00",
+  "to": "grantdentist@gmail.com",
+  "subject": "Dr Phillips, your phone number can't be tapped",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:03:25.147940+00:00",
+  "to": "patientcare@hywelsamuel.co.uk",
+  "subject": "Dr Samuel, the email links on your site don't work",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:03:55.823898+00:00",
+  "to": "reception@gwenadentalcare.co.uk",
+  "subject": "Dr Davies, outdated NHS waiting list notice",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-27T10:04:26.494212+00:00",
+  "to": "reception@parkplacedental.co.uk",
+  "subject": "Dr Parvaiz, your booking page phone number won't dial",
+  "batch": "2026-10-27-uk-ireland",
+  "status": "sent"
  }
 ]

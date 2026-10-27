@@ -213,8 +213,10 @@
    "body_text": "Hi Dr Phillips,\n\nI spent some time on your Morgan Street Dental Surgery website and noticed booking is by phone, but the number appears only once, at the bottom, as plain text that can't be tapped.\n\nOn a phone, patients must scroll everything and copy it by hand. The latest news post is from April 2024.\n\nYou can check it in 10 seconds: open the homepage on your phone and try to call.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:38:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-12"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-12",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309537352.2115.2407399501570843123@musabalam.com>"
   },
   {
    "business": "Hywel Samuel Golate Dental",
@@ -229,8 +231,10 @@
    "body_text": "Hi Dr Samuel,\n\nI spent some time on your Golate Dental website and noticed the email address at the top of the homepage is linked as \"mail:\" instead of \"mailto:\", so clicking it opens nothing.\n\nPatients who prefer email can't reach you that way. A skin-treatment popup also covers the homepage on phones.\n\nYou can check it in 10 seconds: click the email address at the top of the homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:46:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-13"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-13",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309540449.2115.11616638574190482863@musabalam.com>"
   },
   {
    "business": "Gwena Dental Care",
@@ -245,8 +249,10 @@
    "body_text": "Hi Dr Davies,\n\nI spent some time on your Gwena Dental Care website and noticed the homepage banner sends new NHS patients to the \"Central Waiting List\", but the health board page it links to now uses the Dental Access Portal.\n\nPatients are pointed to an old process. Below it, the booked-appointment guidance link opens a Covid document from June 2020.\n\nYou can check it in 10 seconds: open the homepage and tap \"Register Here\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T09:52:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-14"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-14",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309543514.2115.135720621909891514@musabalam.com>"
   },
   {
    "business": "Park Place Dental",
@@ -261,8 +267,10 @@
    "body_text": "Hi Dr Parvaiz,\n\nI spent some time on your Park Place Dental website and noticed the phone number at the top of the Book an Appointment page is linked to \"YOURPHONENUMBER\", so tapping it won't call you.\n\nThat's where people are ready to book, so it costs you calls. The Contact and About pages have the same link.\n\nYou can check it in 10 seconds: tap the number on that page on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T10:00:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "id": "2026-10-27-uk-ireland-15"
+   "status": "sent",
+   "id": "2026-10-27-uk-ireland-15",
+   "sent_at": "2026-10-27T10:00:35.688814+00:00",
+   "message_id": "<179309546582.2115.5638611986022471066@musabalam.com>"
   },
   {
    "business": "Rumney Endodontics and Dental Care",
