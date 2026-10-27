@@ -434,8 +434,10 @@
    "body_text": "Hi Honolulu MedSpa team,\n\nI checked again today and every treatment on your Face page still shows a price of $0.00.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T18:31:00Z",
    "local_send_hour_utc": 18,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-23"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-23",
+   "sent_at": "2026-10-27T19:00:46.309436+00:00",
+   "message_id": "<179312764963.2170.16484354865520268925@musabalam.com>"
   },
   {
    "business": "Island Dermatology",
@@ -451,8 +453,10 @@
    "body_text": "Hi Island Dermatology team,\n\nI checked again today and your fax number still dials when someone taps it on a phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T18:37:00Z",
    "local_send_hour_utc": 18,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-24"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-24",
+   "sent_at": "2026-10-27T19:00:46.309436+00:00",
+   "message_id": "<179312767583.2170.9452066772610456858@musabalam.com>"
   },
   {
    "business": "Helen's Haven",
@@ -468,8 +472,10 @@
    "body_text": "Hi Helen,\n\nI checked again today and the Sun defense card on your homepage still shows a grey placeholder.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T18:45:00Z",
    "local_send_hour_utc": 18,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-25"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-25",
+   "sent_at": "2026-10-27T19:00:46.309436+00:00",
+   "message_id": "<179312771190.2170.11880500683600023285@musabalam.com>"
   },
   {
    "business": "Jen Medical Aesthetics",
@@ -485,8 +491,10 @@
    "body_text": "Hi Jen,\n\nI checked again today and your Botox Learn More button still opens a security warning page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T18:51:00Z",
    "local_send_hour_utc": 18,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-26"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-26",
+   "sent_at": "2026-10-27T19:00:46.309436+00:00",
+   "message_id": "<179312774795.2170.11448981339533213298@musabalam.com>"
   },
   {
    "business": "Island Aesthetics",
@@ -502,8 +510,10 @@
    "body_text": "Hi Susan,\n\nI checked again today and tapping your SKIN phone numbers still dials only half the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T18:56:00Z",
    "local_send_hour_utc": 18,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-27"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-27",
+   "sent_at": "2026-10-27T19:00:46.309436+00:00",
+   "message_id": "<179312777898.2170.4911530510224255915@musabalam.com>"
   },
   {
    "business": "Modern Aesthetics Hawaii",

@@ -17,7 +17,8 @@
    "local_send_hour_utc": 15,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278075705.2135.8237543094719010643@musabalam.com>"
+   "message_id": "<179278075705.2135.8237543094719010643@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-03",
@@ -33,7 +34,8 @@
    "local_send_hour_utc": 15,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278083268.2135.6520113558052792811@musabalam.com>"
+   "message_id": "<179278083268.2135.6520113558052792811@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-04",
@@ -49,7 +51,8 @@
    "local_send_hour_utc": 14,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278090780.2135.15568822264934258726@musabalam.com>"
+   "message_id": "<179278090780.2135.15568822264934258726@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-05",
@@ -65,7 +68,8 @@
    "local_send_hour_utc": 14,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278100993.2135.1709984166172800079@musabalam.com>"
+   "message_id": "<179278100993.2135.1709984166172800079@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-06",
@@ -81,7 +85,8 @@
    "local_send_hour_utc": 14,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278109306.2135.13841691887924424365@musabalam.com>"
+   "message_id": "<179278109306.2135.13841691887924424365@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-07",
@@ -97,7 +102,8 @@
    "local_send_hour_utc": 14,
    "status": "sent",
    "sent_at": "2026-10-23T18:39:14.093160+00:00",
-   "message_id": "<179278118019.2135.17102713108804517933@musabalam.com>"
+   "message_id": "<179278118019.2135.17102713108804517933@musabalam.com>",
+   "closer_queued": true
   },
   {
    "id": "fu1-09",
