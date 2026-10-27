@@ -415,8 +415,10 @@
    "body_text": "Hi Cheuks,\n\nI checked again today and your Services menu link still opens a page with no services on it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-27T17:08:00Z",
    "local_send_hour_utc": 17,
-   "status": "queued",
-   "id": "2026-10-27-followups-us-22"
+   "status": "sent",
+   "id": "2026-10-27-followups-us-22",
+   "sent_at": "2026-10-27T17:30:30.489471+00:00",
+   "message_id": "<179312223417.2064.591768838134220790@musabalam.com>"
   },
   {
    "business": "Honolulu MedSpa",
