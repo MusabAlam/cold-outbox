@@ -53,9 +53,11 @@
    "body_text": "Hi Dr Hawker,\n\nI spent some time on your Rawdon Lights Dental Care website and noticed the Dental Fees page has an \"Our Fees\" heading with nothing underneath it: just white space.\n\nNervous patients want a rough cost before calling, so an empty fees page sends many elsewhere. The only email on the site is also a personal Hotmail address.\n\nYou can check it in 10 seconds: click Dental Fees in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:52:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Dr Hawker",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:00:36.748238+00:00",
+   "message_id": "<179317803947.2057.10319284682085384325@musabalam.com>"
   },
   {
    "id": "uk3-04",
@@ -70,8 +72,10 @@
    "body_text": "Hi Lisa,\n\nI spent some time on your Glasnevin Physical Therapy website and noticed it isn't built for phones: on a mobile it loads as a shrunken desktop page, so the menu and \"Book an Appointment\" button appear in tiny text.\n\nMost patients search on their phone, and many leave rather than zoom in.\n\nYou can check it in 10 seconds: open the site on your phone and try to read the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:59:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:00:36.748238+00:00",
+   "message_id": "<179317806234.2057.14556851218450304632@musabalam.com>"
   },
   {
    "id": "uk3-05",

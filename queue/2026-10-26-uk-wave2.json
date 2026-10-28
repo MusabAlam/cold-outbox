@@ -48,8 +48,10 @@
    "body_text": "Hi Hart's Bakery team,\n\nI spent some time on your Hart's Bakery website and noticed the secure (https) version shows a \"Your connection is not private\" warning, because its security certificate belongs to a different website.\n\nMany browsers and links now open the secure version by default, and most people back out at that warning. The normal version shows \"Not secure\" too.\n\nYou can check it in 10 seconds: type https:// before your web address in Chrome.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:58:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:00:36.748238+00:00",
+   "message_id": "<179317808717.2057.11058010040481053294@musabalam.com>"
   },
   {
    "id": "uk2-04",

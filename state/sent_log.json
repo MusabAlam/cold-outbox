@@ -1748,5 +1748,26 @@
   "subject": "Total Chi team, September promo still on your prices page",
   "batch": "2026-10-26-uk-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:00:40.341943+00:00",
+  "to": "toothpixie@hotmail.co.uk",
+  "subject": "Dr Hawker, your Dental Fees page shows no prices",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:01:03.170149+00:00",
+  "to": "lisa@glasnevinphysicaltherapy.com",
+  "subject": "Lisa, your site shrinks to tiny text on phones",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:01:27.981904+00:00",
+  "to": "orders@hartsbakery.co.uk",
+  "subject": "Hart's Bakery team, a security warning on your website",
+  "batch": "2026-10-26-uk-wave2",
+  "status": "sent"
  }
 ]
