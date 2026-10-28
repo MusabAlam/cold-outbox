@@ -423,5 +423,10 @@
  "[2026-10-28 16:00Z] SENT: Joyce Station Dental <info@joycestationdental.ca> Dr. Lam, your homepage still has a COVID notice",
  "[2026-10-28 16:00Z] SENT: Planet Dental <planetdental702@gmail.com> Dr. Nguyen, phone number can't be tapped on mobile",
  "[2026-10-28 16:00Z] SENT: Truman Orthodontics <info@trumanorthodontics.com> Dr. Truman, Contact page email link has a typo",
- "[2026-10-28 16:00Z] SENT: Drs. Chin & Pharar Dentistry <info@dentistsoflasvegas.com> Drs. Chin and Pharar, menu text invisible on desktop"
+ "[2026-10-28 16:00Z] SENT: Drs. Chin & Pharar Dentistry <info@dentistsoflasvegas.com> Drs. Chin and Pharar, menu text invisible on desktop",
+ "[2026-10-28 16:30Z] BOUNCE: info@dentistsoflasvegas.com (Drs. Chin & Pharar Dentistry)",
+ "[2026-10-28 16:30Z] SENT: Main Street Dental <info@mainstreetdentalvancouver.ca> Dr. Choi, your website still says 2015",
+ "[2026-10-28 16:30Z] SENT: RSVP Beauty Clinic <info@rsvpbeautyclinic.com> Dr. Villar, a homepage popup shows Lorem ipsum",
+ "[2026-10-28 16:30Z] SENT: AM Clinic (Aesthetic Miracle Cosmetic Clinic) <info@amclinic.ca> AM Clinic, your Contact page lists two sets of hours",
+ "[2026-10-28 16:30Z] SENT: Harmony Dental <info@lvharmonydental.com> Dr. Burkett, homepage services button opens Bridges page"
 ]

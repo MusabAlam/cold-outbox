@@ -377,8 +377,10 @@
    "body_text": "Hi Dr. Choi,\n\nI spent some time on your Main Street Dental website and noticed your Our Team bio says you have been \"practicing for the last three years\", and every footer still says \"Copyright Main Street Dental 2015\".\n\nPatients read that as a site nobody has updated in years. On a phone, the first screen has no call button.\n\nYou can check it in 10 seconds: open Our Team and read the end of your bio.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T16:05:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:30:29.611069+00:00",
+   "message_id": "<179320503250.2050.6135668853924339449@musabalam.com>"
   },
   {
    "id": "ca1-21",
@@ -394,8 +396,10 @@
    "body_text": "Hi Dr. Villar,\n\nI spent some time on your RSVP Beauty Clinic website and noticed that clicking \"Weekend Appointments Available\" in the Why Choose RSVP row opens a popup of placeholder text: \"Lorem ipsum dolor sit amet...\"\n\nAnyone curious about weekend times gets template filler instead of an answer.\n\nYou can check it in 10 seconds: scroll to the Why Choose RSVP Beauty Clinic icons on the homepage and click Weekend Appointments Available.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T16:10:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:30:29.611069+00:00",
+   "message_id": "<179320505836.2050.15896851507297192959@musabalam.com>"
   },
   {
    "id": "ca1-22",
@@ -411,8 +415,10 @@
    "body_text": "Hi AM Clinic team,\n\nI spent some time on your AM Clinic website and noticed your Contact Us page lists 11:00AM to 6:00PM every day, while the footer underneath says \"Mon to Sun: 10am - 6pm\".\n\nClients planning a morning visit can't tell if you open at 10 or 11. The Conditions menu also has a typo: \"Dark Cirlces\".\n\nYou can check it in 10 seconds: open Contact Us and compare the hours with the footer.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T16:15:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:30:29.611069+00:00",
+   "message_id": "<179320508421.2050.17278478283300930858@musabalam.com>"
   }
  ],
  "approval_code": "G8O38",

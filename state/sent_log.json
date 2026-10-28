@@ -2175,5 +2175,33 @@
   "subject": "Drs. Chin and Pharar, menu text invisible on desktop",
   "batch": "2026-10-26-us-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:30:33.365146+00:00",
+  "to": "info@mainstreetdentalvancouver.ca",
+  "subject": "Dr. Choi, your website still says 2015",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:30:59.215940+00:00",
+  "to": "info@rsvpbeautyclinic.com",
+  "subject": "Dr. Villar, a homepage popup shows Lorem ipsum",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:31:25.039602+00:00",
+  "to": "info@amclinic.ca",
+  "subject": "AM Clinic, your Contact page lists two sets of hours",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:31:52.857131+00:00",
+  "to": "info@lvharmonydental.com",
+  "subject": "Dr. Burkett, homepage services button opens Bridges page",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
  }
 ]

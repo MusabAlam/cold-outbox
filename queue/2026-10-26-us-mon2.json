@@ -156,7 +156,7 @@
    "body_text": "Hi Dr. Chin and Dr. Pharar,\n\nI spent some time on your Drs. Chin & Pharar Dentistry website and noticed the desktop menu is white text on a near-white header, so Services and Contact Us are nearly invisible, and so is the practice name in your logo.\n\nVisitors who can't find your contact page often leave instead of booking.\n\nYou can check it in 10 seconds: open your homepage on a laptop and look at the top bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:54:00Z",
    "local_send_hour_utc": 15,
-   "status": "sent",
+   "status": "bounced",
    "id": "us4-08",
    "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
    "sent_at": "2026-10-28T16:00:36.202597+00:00",
@@ -176,9 +176,11 @@
    "body_text": "Hi Dr. Burkett,\n\nI spent some time on your Harmony Dental website and noticed the main homepage button, \"Explore Our Services\", opens the Bridges page instead of a list of your services.\n\nSomeone looking for cleanings or whitening lands on the wrong page, then has to dig through the menu.\n\nYou can check it in 10 seconds: open your homepage and click \"Explore Our Services\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T16:03:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-09",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:30:29.611069+00:00",
+   "message_id": "<179320511204.2050.17790013524867111418@musabalam.com>"
   }
  ],
  "approval_code": "NNSAA",
