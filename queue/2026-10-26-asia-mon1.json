@@ -196,8 +196,10 @@
    "body_text": "Hi Lara Clinic team,\n\nI spent some time on your Lara Clinic website and noticed the \"BOOK VIA WHATSAPP\" button on 7 of your treatment pages opens a chat that says \"I need more info about Oxygeneo\".\n\nPatients ready to book must delete and retype it, and some just close the chat. A menu item also reads \"trreatment\".\n\nYou can check it in 10 seconds: open your Sculptra page on your phone and tap \"BOOK VIA WHATSAPP\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T01:32:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:00:34.320495+00:00",
+   "message_id": "<179315283700.2214.4541019567965159385@musabalam.com>"
   },
   {
    "id": "as1-12",
@@ -213,8 +215,10 @@
    "body_text": "Hi BeauLife Clinic team,\n\nI spent some time on your BeauLife Clinic website and noticed the five Customer Reviews on your About Us page, from \"Mike Hardson\" and others, all say \"lorem ipsum is simply free text used by copytyping\".\n\nPatients checking reviews before booking see filler, not real feedback. Your homepage \"Book now\" button also does nothing on desktop.\n\nYou can check it in 10 seconds: open your About Us page and scroll to Customer Reviews.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T01:38:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:00:34.320495+00:00",
+   "message_id": "<179315285796.2214.769056296707809707@musabalam.com>"
   },
   {
    "id": "as1-13",
@@ -230,8 +234,10 @@
    "body_text": "Hi W Clinic team,\n\nI spent some time on your W Clinic website and noticed the round \"Phone\" button on every page dials 016-366 5229, but your contact page lists 016-366 7229.\n\nCallers who notice may think they have the wrong clinic. The 016-366 7229 link on that page also lacks its \"+\", so it may not dial.\n\nYou can check it in 10 seconds: tap the round Phone button on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T01:44:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:00:34.320495+00:00",
+   "message_id": "<179315288775.2214.11029888785389372278@musabalam.com>"
   },
   {
    "id": "as1-14",
@@ -247,8 +253,10 @@
    "body_text": "Hi Dr Renee,\n\nI spent some time on your RJ Clinic website and noticed the three branch phone numbers on your Book Now page are plain text, so tapping them does nothing.\n\nCallers must copy them by hand, and some won't bother. The booking time picker also offers 12:00 AM slots.\n\nYou can check it in 10 seconds: open Book Now on an Android phone and tap a number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T01:50:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:00:34.320495+00:00",
+   "message_id": "<179315291656.2214.12877457674471498022@musabalam.com>"
   },
   {
    "id": "as1-15",
@@ -264,8 +272,10 @@
    "body_text": "Hi Dr Ling,\n\nI spent some time on your GEM Clinic website and noticed the WhatsApp link at the top of every page shows +60122007035, but tapping it opens a chat with 012-200 4035, a different number.\n\nIf that line isn't watched, website enquiries go unanswered. The pre-filled message also starts \"H GEM CLINIC\" instead of \"Hi\".\n\nYou can check it in 10 seconds: click the number at the top of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T01:56:00Z",
    "local_send_hour_utc": 1,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:00:34.320495+00:00",
+   "message_id": "<179315293936.2214.11096243901951855948@musabalam.com>"
   },
   {
    "id": "as1-16",
