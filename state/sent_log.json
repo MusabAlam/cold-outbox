@@ -1832,5 +1832,33 @@
   "subject": "Nails & Beauty 4 You, Chrome marks your site Not secure",
   "batch": "2026-10-26-uk-mon3",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:30:33.419108+00:00",
+  "to": "admin@colyhousedental.com",
+  "subject": "Coly House team, 40 years on one page, 30 on another",
+  "batch": "2026-10-26-uk-mon4",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:30:54.374832+00:00",
+  "to": "hello@practicegeneral.co.uk",
+  "subject": "Dr Scott, your phone number is seven screens down",
+  "batch": "2026-10-26-uk-mon4",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:31:18.329272+00:00",
+  "to": "info@lindenlodgedentalcare.co.uk",
+  "subject": "Linden Lodge team, code showing on your homepage",
+  "batch": "2026-10-26-uk-mon4",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:31:48.273773+00:00",
+  "to": "info@limetreedental.co.uk",
+  "subject": "Dr Williams, unfinished text on your homepage",
+  "batch": "2026-10-26-uk-mon4",
+  "status": "sent"
  }
 ]
