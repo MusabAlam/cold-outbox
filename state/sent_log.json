@@ -1531,5 +1531,12 @@
   "subject": "Dr Ling, your WhatsApp link opens a different number",
   "batch": "2026-10-26-asia-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T02:27:17.985786+00:00",
+  "to": "cs@trucaredental.hk",
+  "subject": "TruCare Dental team, Kwun Tong address missing in English",
+  "batch": "2026-10-26-asia-mon1",
+  "status": "sent"
  }
 ]

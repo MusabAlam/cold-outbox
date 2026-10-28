@@ -291,8 +291,10 @@
    "body_text": "Hi TruCare Dental team,\n\nI spent some time on your TruCare Dental website and noticed the Kwun Tong APM Clinic on the English contact page has an empty \"Address :\" line and no map, while the Chinese page shows the full address.\n\nEnglish-speaking patients have no way to find that clinic, so they are likely to book elsewhere.\n\nYou can check it in 10 seconds: switch to English, open Contact Us and scroll to the Kwun Tong APM card.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T02:02:00Z",
    "local_send_hour_utc": 2,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T02:27:14.732097+00:00",
+   "message_id": "<179315443708.2066.10424015835008404639@musabalam.com>"
   }
  ],
  "approval_code": "GJYVI",
