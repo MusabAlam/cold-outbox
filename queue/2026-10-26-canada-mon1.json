@@ -263,8 +263,10 @@
    "body_text": "Hi Dr. Kim,\n\nI spent some time on your Pathways Dental Clinic website and noticed the \"Schedule your visit today\" button on your Other Services page does nothing when tapped. It links to \"#\".\n\nPatients reading about those treatments are ready to book, and the button leaves them stuck. Your menu also says \"Dental Hygenists\".\n\nYou can check it in 10 seconds: open Dental Services, then Other Services, and tap \"Schedule your visit today\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T14:40:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319964271.2300.16826079858492718742@musabalam.com>"
   },
   {
    "id": "ca1-15",

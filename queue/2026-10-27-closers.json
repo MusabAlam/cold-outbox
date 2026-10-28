@@ -75,7 +75,9 @@
    "body_text": "Hi Silk Touch team,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:45:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319969593.2300.14079353291990134866@musabalam.com>"
   },
   {
    "id": "fu1-06-close",
@@ -137,7 +139,9 @@
    "body_text": "Hi Autumn,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:46:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319973237.2300.17201639752065640494@musabalam.com>"
   },
   {
    "id": "fu1-11-close",
@@ -151,7 +155,9 @@
    "body_text": "Hi there,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:35:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319976160.2300.9403703716493173245@musabalam.com>"
   },
   {
    "id": "fu1-12-close",
@@ -181,7 +187,9 @@
    "body_text": "Hi there,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:41:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319979574.2300.3324779119499563579@musabalam.com>"
   }
  ],
  "approval_code": "E1IH3",

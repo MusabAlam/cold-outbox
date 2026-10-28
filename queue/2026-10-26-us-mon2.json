@@ -96,9 +96,11 @@
    "body_text": "Hi Dr. Soltani,\n\nI spent some time on your Paradise Dentistry website and noticed the Meet the Team page says \"read on below\", but nothing follows: no names, no photos.\n\nPatients check that page to see who will treat them, so an empty one feels unfinished. The homepage review slider also repeats the same review in every slide.\n\nYou can check it in 10 seconds: open Meet the Team under About Us and scroll down.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T14:36:00Z",
    "local_send_hour_utc": 14,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-05",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T15:00:39.862681+00:00",
+   "message_id": "<179319966958.2300.3952080832135131720@musabalam.com>"
   },
   {
    "business": "Planet Dental",
