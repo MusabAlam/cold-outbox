@@ -340,5 +340,7 @@
  "[2026-10-28 06:00Z] SENT: Skin Vision <booking@skinvision.med.sa> Fahad, your booking form's terms link goes elsewhere",
  "[2026-10-28 06:00Z] SENT: NV Real Estate <info@nvrealestate.ae> El Mehdi, the WhatsApp chat button on your site fails",
  "[2026-10-28 06:00Z] SENT: Dora Clinic <admin@doraclinic.sa> Dora Clinic team, your booking buttons have no app link",
- "[2026-10-28 06:00Z] SENT: HomeSeekers Real Estate <info@homeseekersre.com> Abdul Munam, listing WhatsApp buttons go to a placeholder number"
+ "[2026-10-28 06:00Z] SENT: HomeSeekers Real Estate <info@homeseekersre.com> Abdul Munam, listing WhatsApp buttons go to a placeholder number",
+ "[2026-10-28 06:30Z] BOUNCE: admin@doraclinic.sa (Dora Clinic)",
+ "[2026-10-28 06:30Z] SENT: REN Real Estate <propertiesren@gmail.com> REN Real Estate, New York demo text on your contact page"
 ]

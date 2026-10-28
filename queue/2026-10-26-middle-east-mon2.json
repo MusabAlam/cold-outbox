@@ -161,7 +161,7 @@
    "body_text": "Hi Dora Clinic team,\n\nI spent some time on your Dora Clinic website and noticed every \"Book your appointment\" button scrolls to a section saying \"Book from the app\", but there is no App Store or Google Play link on the page.\n\nA patient ready to book has nowhere to tap. Your five branches also show no phone number or street address.\n\nYou can check it in 10 seconds: tap \"Book your appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:56:00Z",
    "local_send_hour_utc": 5,
-   "status": "sent",
+   "status": "bounced",
    "greeting": "Dora Clinic team",
    "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
    "sent_at": "2026-10-28T06:00:34.731099+00:00",
@@ -198,8 +198,10 @@
    "body_text": "Hi REN Real Estate team,\n\nI spent some time on your REN Real Estate website and noticed the Contact Us page of your listings site still shows theme demo text: \"property for sale in New York area or property for rent, WP Residence makes searching easy\".\n\nBuyers reading about New York start to doubt the agency. Your footer social icons open generic home pages, not your profiles.\n\nYou can check it in 10 seconds: click View Listings, then Contact Us.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:09:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:30:29.535898+00:00",
+   "message_id": "<179316903238.2081.5039661521580669051@musabalam.com>"
   }
  ],
  "approval_code": "1VXIN",
