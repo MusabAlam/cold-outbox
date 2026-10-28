@@ -1874,5 +1874,61 @@
   "subject": "Re: Your homepage has no main headline for Google",
   "batch": "2026-10-27-closers",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:00:45.305030+00:00",
+  "to": "info@sohodental.ca",
+  "subject": "Dr. Haji, Bloor phone link dials Spadina",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:01:11.682858+00:00",
+  "to": "info@lakeview-dental.ca",
+  "subject": "Dr. Oh, hidden spam link on your homepage",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:01:39.697662+00:00",
+  "to": "king@archdental.ca",
+  "subject": "Arch Dental, security warning on your www address",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:02:10.700429+00:00",
+  "to": "drcarriehui@gmail.com",
+  "subject": "Dr. Hui, lorem ipsum on your Services page",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:02:36.706535+00:00",
+  "to": "info@rejuvenationmedclinic.com",
+  "subject": "Rejuvenation team, phone popup close button off-screen",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:03:08.217025+00:00",
+  "to": "smile@pmdent.com",
+  "subject": "Dr. Farmer, homepage call link is one digit short",
+  "batch": "2026-10-26-us-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:03:30.210038+00:00",
+  "to": "general@warrierdentistry.com",
+  "subject": "Dr. Warrier, Contact page phone dials the wrong number",
+  "batch": "2026-10-26-us-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:04:01.198018+00:00",
+  "to": "appointments@atengarofalodental.com",
+  "subject": "Dr. Aten, your top banner still says \"Before 2026\"",
+  "batch": "2026-10-26-us-mon1",
+  "status": "sent"
  }
 ]
