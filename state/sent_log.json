@@ -2028,5 +2028,40 @@
   "subject": "DermaMode Spa, footer phone link adds an extra 0",
   "batch": "2026-10-26-us-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:30:32.725913+00:00",
+  "to": "jessica@premieraestheticsofidaho.com",
+  "subject": "Re: Jessica, your Botox page shows up as \"Contact Us\"",
+  "batch": "2026-10-27-closers",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:31:06.618099+00:00",
+  "to": "Info@mindful-medspa.com",
+  "subject": "Re: Dr. Jensen, your blog still has template text",
+  "batch": "2026-10-27-closers",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:31:34.529811+00:00",
+  "to": "info@pearlboise.com",
+  "subject": "Re: Lisa, your CO2 page shows up as \"Aesthein\" in Google",
+  "batch": "2026-10-27-closers",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:32:10.863793+00:00",
+  "to": "staff@meridianmedaesthetics.com",
+  "subject": "Re: Your Call buttons dial a different number",
+  "batch": "2026-10-27-closers",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:32:36.740217+00:00",
+  "to": "hello@nofilteraesthetics.com",
+  "subject": "Re: Laticia, your homepage has no phone number",
+  "batch": "2026-10-27-closers",
+  "status": "sent"
  }
 ]

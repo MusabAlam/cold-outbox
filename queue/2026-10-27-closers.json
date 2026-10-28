@@ -59,7 +59,9 @@
    "body_text": "Hi Jessica,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:09:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T14:30:29.536880+00:00",
+   "message_id": "<179319783209.1872.11269937639903023621@musabalam.com>"
   },
   {
    "id": "fu1-05-close",
@@ -87,7 +89,9 @@
    "body_text": "Hi Dr. Jensen,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:19:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T14:30:29.536880+00:00",
+   "message_id": "<179319786611.1872.18109660983297214528@musabalam.com>"
   },
   {
    "id": "fu1-07-close",
@@ -101,7 +105,9 @@
    "body_text": "Hi Lisa,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:02:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T14:30:29.536880+00:00",
+   "message_id": "<179319789402.1872.10287364987513251155@musabalam.com>"
   },
   {
    "id": "fu1-09-close",
@@ -115,7 +121,9 @@
    "body_text": "Hi there,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:25:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T14:30:29.536880+00:00",
+   "message_id": "<179319793006.1872.13872271807867287293@musabalam.com>"
   },
   {
    "id": "fu1-10-close",
@@ -157,7 +165,9 @@
    "body_text": "Hi Laticia,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T14:02:00+00:00",
    "local_send_hour_utc": 14,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T14:30:29.536880+00:00",
+   "message_id": "<179319795624.1872.7975009115700105200@musabalam.com>"
   },
   {
    "id": "fu1-13-close",
