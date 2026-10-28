@@ -15,7 +15,9 @@
    "body_text": "Hi there,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
    "send_at": "2026-10-28T12:00:00+00:00",
    "local_send_hour_utc": 12,
-   "status": "queued"
+   "status": "sent",
+   "sent_at": "2026-10-28T12:00:36.833425+00:00",
+   "message_id": "<179318883995.1965.11478822773139910546@musabalam.com>"
   },
   {
    "id": "fu1-01-close",
