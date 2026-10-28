@@ -342,5 +342,9 @@
  "[2026-10-28 06:00Z] SENT: Dora Clinic <admin@doraclinic.sa> Dora Clinic team, your booking buttons have no app link",
  "[2026-10-28 06:00Z] SENT: HomeSeekers Real Estate <info@homeseekersre.com> Abdul Munam, listing WhatsApp buttons go to a placeholder number",
  "[2026-10-28 06:30Z] BOUNCE: admin@doraclinic.sa (Dora Clinic)",
- "[2026-10-28 06:30Z] SENT: REN Real Estate <propertiesren@gmail.com> REN Real Estate, New York demo text on your contact page"
+ "[2026-10-28 06:30Z] SENT: REN Real Estate <propertiesren@gmail.com> REN Real Estate, New York demo text on your contact page",
+ "[2026-10-28 07:00Z] SENT: Dr. Andreas Charalambous Dental Practice <andreascharalampousdent@gmail.com> Dr Charalambous, your address link opens an error page",
+ "[2026-10-28 07:00Z] SENT: Pashias Dental Clinic <pashias@cytanet.com.cy> Dr Pashias, the Cases link on every page is dead",
+ "[2026-10-28 07:00Z] SENT: Stoma Dental Clinic <contact@stomadentalclinic.com> Dr Papadimitriou, the map on your contact page is blank",
+ "[2026-10-28 07:00Z] SENT: Amalia P. Panayiotou Dental Center <apdentalcenter26@gmail.com> Dr Panayiotou, your Get in touch button does nothing"
 ]

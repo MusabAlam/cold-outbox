@@ -1615,5 +1615,33 @@
   "subject": "REN Real Estate, New York demo text on your contact page",
   "batch": "2026-10-26-middle-east-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:00:36.178409+00:00",
+  "to": "andreascharalampousdent@gmail.com",
+  "subject": "Dr Charalambous, your address link opens an error page",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:00:57.903124+00:00",
+  "to": "pashias@cytanet.com.cy",
+  "subject": "Dr Pashias, the Cases link on every page is dead",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:01:20.558494+00:00",
+  "to": "contact@stomadentalclinic.com",
+  "subject": "Dr Papadimitriou, the map on your contact page is blank",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:01:44.257064+00:00",
+  "to": "apdentalcenter26@gmail.com",
+  "subject": "Dr Panayiotou, your Get in touch button does nothing",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
  }
 ]

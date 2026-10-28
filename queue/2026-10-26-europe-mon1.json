@@ -16,8 +16,10 @@
    "body_text": "Hi Dr Charalambous,\n\nI spent some time on your Dr. Andreas Charalambous Dental Practice website and noticed the address at the top of the page links to a Google Maps placeholder (\"sampleaddress\") that opens an error page.\n\nPatients tapping it to find you get nowhere. On a phone the page also slides sideways.\n\nYou can check it in 10 seconds: tap the address at the very top of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:34:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:00:33.033570+00:00",
+   "message_id": "<179317083544.1981.3042166458302428782@musabalam.com>"
   },
   {
    "id": "eu5-02",
@@ -33,8 +35,10 @@
    "body_text": "Hi Dr Pashias,\n\nI spent some time on your Pashias Dental Clinic website and noticed the \"Cases\" link in the footer of every page points to an address that no longer exists, so it shows a \"site can't be reached\" error.\n\nBefore-and-after cases convince implant patients, and nobody can see them. Your homepage main heading also reads \"Welcome to Dental Clinic\".\n\nYou can check it in 10 seconds: click \"Cases\" at the bottom of your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:42:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:00:33.033570+00:00",
+   "message_id": "<179317085718.1981.16001123934877928805@musabalam.com>"
   },
   {
    "id": "eu5-03",
@@ -50,8 +54,10 @@
    "body_text": "Hi Dr Papadimitriou,\n\nI spent some time on your Stoma Dental Clinic website and noticed the \"Our location\" map on your contact page is blank; Google shows \"This page can't load Google Maps correctly\".\n\nPatients looking for directions see an empty box. The footer also still says \"Copyright 2021\".\n\nYou can check it in 10 seconds: open your contact page and look at the right-hand column.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:50:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:00:33.033570+00:00",
+   "message_id": "<179317087990.1981.12805046689831848031@musabalam.com>"
   },
   {
    "id": "eu5-04",
@@ -67,8 +73,10 @@
    "body_text": "Hi Dr Panayiotou,\n\nI spent some time on your Amalia P. Panayiotou Dental Center website and noticed the \"Get in touch\" button at the top of your homepage does nothing when clicked, on desktop or phone. It isn't linked to anything.\n\nIt is the first button new patients see, and when it fails many leave instead of looking for your contact page.\n\nYou can check it in 10 seconds: open your homepage and click \"Get in touch\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:58:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:00:33.033570+00:00",
+   "message_id": "<179317090356.1981.5729118463871690664@musabalam.com>"
   },
   {
    "id": "eu5-05",
