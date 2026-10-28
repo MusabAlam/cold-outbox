@@ -1657,5 +1657,33 @@
   "subject": "Dr Tsitsis, your opening hours list Tuesday twice",
   "batch": "2026-10-26-europe-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:00:40.374631+00:00",
+  "to": "info@tandartspraktijkgouw.nl",
+  "subject": "Tandartspraktijk Gouw, registration form link goes nowhere",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:01:01.987427+00:00",
+  "to": "info@tpi-tandartsen.nl",
+  "subject": "TPI Tandartsen, treatments menu opens an error page",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:01:26.576940+00:00",
+  "to": "balie@tandartswesterpark.nl",
+  "subject": "Tandartsenpraktijk Westerpark, WhatsApp link doesn't open a chat",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:01:52.209673+00:00",
+  "to": "info@tandartsvdvijgh.nl",
+  "subject": "Maaike, emergency number dials a different number",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
  }
 ]

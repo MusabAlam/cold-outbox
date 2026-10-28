@@ -348,5 +348,9 @@
  "[2026-10-28 07:00Z] SENT: Stoma Dental Clinic <contact@stomadentalclinic.com> Dr Papadimitriou, the map on your contact page is blank",
  "[2026-10-28 07:00Z] SENT: Amalia P. Panayiotou Dental Center <apdentalcenter26@gmail.com> Dr Panayiotou, your Get in touch button does nothing",
  "[2026-10-28 07:30Z] SENT: Dental Pro Clinic <dentalprocy@gmail.com> Dr Hadjicharalambous, your doctor links open error pages",
- "[2026-10-28 07:30Z] SENT: Dr Stephanos Tsitsis Dental Surgeon <info@drtsitsis.com> Dr Tsitsis, your opening hours list Tuesday twice"
+ "[2026-10-28 07:30Z] SENT: Dr Stephanos Tsitsis Dental Surgeon <info@drtsitsis.com> Dr Tsitsis, your opening hours list Tuesday twice",
+ "[2026-10-28 08:00Z] SENT: Tandartspraktijk Gouw <info@tandartspraktijkgouw.nl> Tandartspraktijk Gouw, registration form link goes nowhere",
+ "[2026-10-28 08:00Z] SENT: TPI Tandartsen <info@tpi-tandartsen.nl> TPI Tandartsen, treatments menu opens an error page",
+ "[2026-10-28 08:00Z] SENT: Tandartsenpraktijk Westerpark <balie@tandartswesterpark.nl> Tandartsenpraktijk Westerpark, WhatsApp link doesn't open a chat",
+ "[2026-10-28 08:00Z] SENT: Tandartspraktijk van der Vijgh <info@tandartsvdvijgh.nl> Maaike, emergency number dials a different number"
 ]

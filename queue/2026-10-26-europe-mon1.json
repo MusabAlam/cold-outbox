@@ -130,8 +130,10 @@
    "body_text": "Hi Tandartspraktijk Gouw team,\n\nI spent some time on your Tandartspraktijk Gouw website and noticed the homepage asks new patients to \"Vul ons inschrijfformulier in\" (fill in our registration form), but that link goes nowhere, and the \"Inschrijven\" button only opens the general contact form.\n\nYou advertise no waiting list, so every new patient who gives up there is a lost registration.\n\nYou can check it in 10 seconds: scroll to \"Inschrijven?\" on the homepage and click \"inschrijfformulier\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:33:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:00:37.359904+00:00",
+   "message_id": "<179317443970.1994.13063093206261555055@musabalam.com>"
   },
   {
    "id": "eu5-08",
@@ -147,8 +149,10 @@
    "body_text": "Hi TPI Tandartsen team,\n\nI spent some time on your TPI Tandartsen website and noticed that \"Behandelingen\" (treatments) in the main menu opens a \"Pagina niet gevonden\" (page not found) error.\n\nPatients comparing implant or denture options tend to leave at the first dead end. Your hours also conflict: the contact page lists Saturday as \"CLOSED\", while the footer on the same page says \"Zaterdag 08:30-17:30\".\n\nYou can check it in 10 seconds: click \"Behandelingen\" in the top menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:40:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:00:37.359904+00:00",
+   "message_id": "<179317446137.1994.14457322323546944512@musabalam.com>"
   },
   {
    "id": "eu5-09",
@@ -164,8 +168,10 @@
    "body_text": "Hi Tandartsenpraktijk Westerpark team,\n\nI spent some time on your Tandartsenpraktijk Westerpark website and noticed that tapping your WhatsApp number \"06 856 368 63\" does not open a chat with you. It opens the WhatsApp Web start page.\n\nPatients who would rather message than call give up, even though your news post invites them to WhatsApp you.\n\nYou can check it in 10 seconds: tap the WhatsApp number on your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:47:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:00:37.359904+00:00",
+   "message_id": "<179317448598.1994.12466172479262993436@musabalam.com>"
   },
   {
    "id": "eu5-10",
@@ -181,8 +187,10 @@
    "body_text": "Hi Maaike,\n\nI spent some time on your Tandartspraktijk van der Vijgh website and noticed the out-of-hours emergency number is shown as \"0900-1515\", but tapping it dials 088 263 2727 instead.\n\nA patient in pain at night needs the number on screen and the number dialled to match, or they hang up and call someone else.\n\nYou can check it in 10 seconds: on your phone, tap \"0900-1515\" under \"Spoedgevallen\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:54:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:00:37.359904+00:00",
+   "message_id": "<179317451157.1994.17604158064928425415@musabalam.com>"
   },
   {
    "id": "eu5-11",
