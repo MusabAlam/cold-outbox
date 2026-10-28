@@ -206,8 +206,10 @@
    "body_text": "Hi Kerstin,\n\nI spent some time on your Ramstenkliniken website and noticed the very top of the homepage shows placeholder text: \"I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet...\", followed by the code fragment \"[/vc_column]\".\n\nIt is the first thing new patients read, and it makes the clinic look unfinished.\n\nYou can check it in 10 seconds: open your homepage and look just above \"TANDLÄKARE PÅ SÖDERMALM\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:01:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:30:29.153072+00:00",
+   "message_id": "<179317623154.1995.11577106327263300401@musabalam.com>"
   },
   {
    "id": "eu5-12",
@@ -223,8 +225,10 @@
    "body_text": "Hi Kärrtorp Tandvård team,\n\nI spent some time on your Kärrtorp Tandvård website and noticed a 5-star review on your homepage, dated 27 September 2026, is spam: a jumble of letters followed by raw link code to an unknown site.\n\nVisible spam code in your reviews makes the site look hacked. Your hours also differ: 09:00-18:00 on the homepage, 09:00-17:00 on the contact page.\n\nYou can check it in 10 seconds: scroll to the reviews on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:08:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:30:29.153072+00:00",
+   "message_id": "<179317625518.1995.4512089371143877223@musabalam.com>"
   },
   {
    "id": "eu5-13",
@@ -240,8 +244,10 @@
    "body_text": "Hi Niumee team,\n\nI spent some time on your Niumee website and noticed the email link on your contact page shows a \".com\" address but opens a \".com.mt\" one, which has no mail server, so those emails bounce.\n\nClients who write from that page never reach you. The same page also shows a broken \"info@www.niumee.com.mt\" address.\n\nYou can check it in 10 seconds: click the email address on your contact page and look at the \"To\" line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:15:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:30:29.153072+00:00",
+   "message_id": "<179317628173.1995.6304170341365495230@musabalam.com>"
   },
   {
    "id": "eu5-14",
@@ -257,8 +263,10 @@
    "body_text": "Hi Jasminka,\n\nI spent some time on your Alchemy Valletta website and noticed the envelope icon at the top of every page opens your website again instead of a new email.\n\nClients who prefer to write end up back on the location page, and many won't hunt for the address.\n\nYou can check it in 10 seconds: click the envelope icon next to Instagram at the top of your Valletta page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:22:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:30:29.153072+00:00",
+   "message_id": "<179317630328.1995.7879176953722240066@musabalam.com>"
   },
   {
    "id": "eu5-15",
@@ -274,8 +282,10 @@
    "body_text": "Hi Paulina,\n\nI spent some time on your AestheLab Clinic website and noticed the \"Book your Free Consultation\" button on your homepage opens a \"Page not found\" error.\n\nA free consultation is the easiest yes for a new client, and an error page at that moment loses them to the next clinic.\n\nYou can check it in 10 seconds: scroll down your homepage and click \"Book your Free Consultation\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:29:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:30:29.153072+00:00",
+   "message_id": "<179317633182.1995.2942317135573036026@musabalam.com>"
   }
  ],
  "approval_code": "V6BVU",

@@ -1685,5 +1685,40 @@
   "subject": "Maaike, emergency number dials a different number",
   "batch": "2026-10-26-europe-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:30:32.188020+00:00",
+  "to": "info@ramstenkliniken.se",
+  "subject": "Kerstin, placeholder text at the top of your homepage",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:30:55.738185+00:00",
+  "to": "info@karrtorptandvard.se",
+  "subject": "Kärrtorp Tandvård, spam code showing in your homepage reviews",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:31:22.282225+00:00",
+  "to": "info@niumee.com",
+  "subject": "Niumee team, your contact page email link bounces",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:31:43.828371+00:00",
+  "to": "valletta@alchemyspa.online",
+  "subject": "Jasminka, your email icon opens the website instead",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:32:12.360833+00:00",
+  "to": "info@aesthelabclinic.com",
+  "subject": "Paulina, your free consultation button opens an error page",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
  }
 ]
