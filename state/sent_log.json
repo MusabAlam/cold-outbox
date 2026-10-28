@@ -1860,5 +1860,12 @@
   "subject": "Dr Williams, unfinished text on your homepage",
   "batch": "2026-10-26-uk-mon4",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T11:00:38.180116+00:00",
+  "to": "contact@northhuytondental.co.uk",
+  "subject": "North Huyton Dental team, your Book Now button does nothing",
+  "batch": "2026-10-26-uk-mon4",
+  "status": "sent"
  }
 ]

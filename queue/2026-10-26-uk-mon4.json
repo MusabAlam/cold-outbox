@@ -92,8 +92,10 @@
    "body_text": "Hi North Huyton Dental team,\n\nI spent some time on your North Huyton Dental Practice website and noticed the \"Book Now\" button on the homepage does nothing when tapped, and the Contact page is only a small picture of your details.\n\nPatients who can't book tend to ring another practice. The Private Hygiene \"More info\" button also dials 0151 485 1284, not 0151 489 1284.\n\nYou can check it in 10 seconds: tap \"Book Now\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T10:34:00Z",
    "local_send_hour_utc": 10,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T11:00:34.961592+00:00",
+   "message_id": "<179318523727.1987.4594622913769588060@musabalam.com>"
   }
  ],
  "approval_code": "KZS4E",
