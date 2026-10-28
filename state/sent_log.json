@@ -1930,5 +1930,75 @@
   "subject": "Dr. Aten, your top banner still says \"Before 2026\"",
   "batch": "2026-10-26-us-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:30:35.334719+00:00",
+  "to": "consultation@idcosmeticclinic.ca",
+  "subject": "Dr. Xu, Book Online Now button goes nowhere",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:31:01.193064+00:00",
+  "to": "skincare@vertexaesthetics.ca",
+  "subject": "Vertex Aesthetics team, footer email address bounces",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:31:22.282201+00:00",
+  "to": "info@tcclinic.com",
+  "subject": "Toronto Cosmetic Clinic team, phone number can't be tapped",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:31:47.137560+00:00",
+  "to": "info@skinworthy.ca",
+  "subject": "Dr. Hemsworth, Sculptra page titled as dermal filler",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:32:17.922257+00:00",
+  "to": "info@thefacelab.ca",
+  "subject": "Joanna, homepage phone number opens Google",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:32:43.797541+00:00",
+  "to": "iBalanceWell@gmail.com",
+  "subject": "iBalance team, \"Message Therapy\" typos on your site",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:33:11.637567+00:00",
+  "to": "info@modernfamilydentalcare.com",
+  "subject": "Dr. Haynes, \"Pricing & Offers\" opens a chiropractor's site",
+  "batch": "2026-10-26-us-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:33:41.465694+00:00",
+  "to": "nexusdentalfrontdesk@gmail.com",
+  "subject": "Dr. Patel, your top banner still says \"Before 2026\"",
+  "batch": "2026-10-26-us-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:34:02.294391+00:00",
+  "to": "smiles@capitalcitydental.com",
+  "subject": "Dr. Kotwani, Traditional Braces link loops to homepage",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T13:34:26.120196+00:00",
+  "to": "info@taowellnessmedspa.com",
+  "subject": "Amy, homepage phone link dials a different number",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
  }
 ]

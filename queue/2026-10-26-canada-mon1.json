@@ -111,8 +111,10 @@
    "body_text": "Hi Dr. Xu,\n\nI spent some time on your ID Cosmetic Clinic website and noticed the \"Book Online Now\" button at the bottom of the homepage just jumps the visitor back to the top.\n\nThat is where a reader is ready to book, so some give up. The \"Download the Aesthetic Guide\" button beside it does the same.\n\nYou can check it in 10 seconds: scroll to the bottom of the homepage and click \"Book Online Now\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:05:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319423418.2055.2492251792467722910@musabalam.com>"
   },
   {
    "id": "ca1-07",
@@ -128,8 +130,10 @@
    "body_text": "Hi Vertex Aesthetics team,\n\nI spent some time on your Vertex Aesthetics website and noticed the footer on every page shows your email as \"skincare@vertexaesthetic.ca\", missing the last \"s\". That domain has no mail server, so mail sent to it bounces.\n\nAnyone who types the address by hand never reaches you, and you never find out.\n\nYou can check it in 10 seconds: compare the email in your footer with the one in the top bar of any page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:10:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319426033.2055.2006083375472446504@musabalam.com>"
   },
   {
    "id": "ca1-08",
@@ -145,8 +149,10 @@
    "body_text": "Hi Toronto Cosmetic Clinic team,\n\nI spent some time on your Toronto Cosmetic Clinic website and noticed none of the phone numbers can be tapped to call. (416) 221-5554 only appears as plain text in the footer.\n\nPatients expect to call with one tap, and some won't copy a number. The first phone screen also has no book or call button.\n\nYou can check it in 10 seconds: open the homepage on your phone and tap the number at the bottom.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:15:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319428119.2055.17079253959868079978@musabalam.com>"
   },
   {
    "id": "ca1-09",
@@ -162,8 +168,10 @@
    "body_text": "Hi Dr. Hemsworth,\n\nI spent some time on your Skin Worthy website and noticed your Sculptra page has the title \"Dermal Filler Treatment | Dermal Filler Toronto\" in Google, so people searching for Sculptra in Toronto struggle to find it.\n\nThe menu on every page also spells it \"SCUPLTRA\", which looks careless to patients comparing injectors.\n\nYou can check it in 10 seconds: open the menu, click SCUPLTRA, and look at the title in the browser tab.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:20:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319430628.2055.4013553980009965869@musabalam.com>"
   },
   {
    "id": "ca1-10",
@@ -179,8 +187,10 @@
    "body_text": "Hi Joanna,\n\nI spent some time on your Face Lab website and noticed the phone number in the homepage footer, (416) 640-3242, opens a Google search instead of dialling the clinic.\n\nSomeone tapping it to book lands on a results page instead, and some will book elsewhere.\n\nYou can check it in 10 seconds: tap the phone number at the bottom of your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:25:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319433713.2055.14583389061184969523@musabalam.com>"
   },
   {
    "id": "ca1-11",
@@ -196,8 +206,10 @@
    "body_text": "Hi iBalance team,\n\nI spent some time on your iBalance Physiotherapy website and noticed your Careers page advertises for a \"Message Therapist\", and the title Google shows for your homepage says \"Message Therapy\" too, with words run together.\n\nTypos in search results make a clinic look careless. None of your phone numbers can be tapped to call either.\n\nYou can check it in 10 seconds: open Careers and read the first line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:30:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319436292.2055.3161375755783468685@musabalam.com>"
   },
   {
    "id": "ca1-12",

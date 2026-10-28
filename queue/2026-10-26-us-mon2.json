@@ -16,9 +16,11 @@
    "body_text": "Hi Dr. Kotwani,\n\nI spent some time on your Capital City Dental website and noticed the \"Traditional Braces\" link in the services list on your homepage just reloads the homepage.\n\nParents looking for braces hit a dead end and may book elsewhere. Also, your \"Location\" menu link opens your web company's editor preview address.\n\nYou can check it in 10 seconds: click \"Traditional Braces\" in the services list on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:21:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-01",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319444146.2055.2793225920578229113@musabalam.com>"
   },
   {
    "business": "TAO Wellness Med Spa",
@@ -34,9 +36,11 @@
    "body_text": "Hi Amy,\n\nI spent some time on your TAO Wellness Med Spa website and noticed the homepage line \"calling us at (813) 348-1373\" is linked to dial (813) 344-1393, the number your site uses for texting.\n\nClients who tap it to book may reach the wrong line and give up.\n\nYou can check it in 10 seconds: on your phone, scroll to \"Begin Your Med Spa Journey\" on the homepage and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:30:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-02",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T13:30:31.583383+00:00",
+   "message_id": "<179319446529.2055.1099878269708756482@musabalam.com>"
   },
   {
    "business": "Heightened Aesthetics",
