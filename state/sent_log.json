@@ -1538,5 +1538,12 @@
   "subject": "TruCare Dental team, Kwun Tong address missing in English",
   "batch": "2026-10-26-asia-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T04:00:37.578715+00:00",
+  "to": "info@digitalimplantclinic.com",
+  "subject": "Digital Implant Clinic team, your landline link dials a broken number",
+  "batch": "2026-10-26-middle-east-mon2",
+  "status": "sent"
  }
 ]
