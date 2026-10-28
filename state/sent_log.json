@@ -1769,5 +1769,40 @@
   "subject": "Hart's Bakery team, a security warning on your website",
   "batch": "2026-10-26-uk-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:30:32.334993+00:00",
+  "to": "info@sportsmedireland.ie",
+  "subject": "Mark, your address without www shows an error",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:30:55.281599+00:00",
+  "to": "info@physionow.ie",
+  "subject": "Colette, placeholder text on your About page",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:31:22.508437+00:00",
+  "to": "trinitychirophysio@gmail.com",
+  "subject": "Dr Power, the booking button has no way to book",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:31:44.469368+00:00",
+  "to": "info@carnabylaserclinic.com",
+  "subject": "Carnaby Laser Clinic, top offer names a different clinic",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T09:32:11.427605+00:00",
+  "to": "stuart@ttmarketing.co.uk",
+  "subject": "Stuart, your contact link opens a gambling page",
+  "batch": "2026-10-26-uk-wave2",
+  "status": "sent"
  }
 ]

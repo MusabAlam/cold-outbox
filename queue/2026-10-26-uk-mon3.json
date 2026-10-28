@@ -90,8 +90,10 @@
    "body_text": "Hi Mark,\n\nI spent some time on your Sports Med Ireland website and noticed that if someone types your address without the \"www\", the browser shows a connection error instead of your site.\n\nAnyone who lands on that error page will likely assume the clinic has closed and book elsewhere.\n\nYou can check it in 10 seconds: type your web address into Chrome without the \"www\" and press enter.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:06:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:30:28.593136+00:00",
+   "message_id": "<179317983133.2086.1117317572393390632@musabalam.com>"
   },
   {
    "id": "uk3-06",
@@ -106,8 +108,10 @@
    "body_text": "Hi Colette,\n\nI spent some time on your PhysioNow website and noticed the About Us page still has template filler text: under \"An online shop offering digital products\" it reads \"Lorem Ipsum is simply dummy text\".\n\nThe same page says clinics \"will be fully open again from January 11\" for 2021, so new patients may wonder if you're still open.\n\nYou can check it in 10 seconds: open About Us and scroll to the shop section.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:13:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:30:28.593136+00:00",
+   "message_id": "<179317985433.2086.15079255815182582371@musabalam.com>"
   },
   {
    "id": "uk3-07",
@@ -122,8 +126,10 @@
    "body_text": "Hi Dr Power,\n\nI spent some time on your Trinity Chiropractic & Physiotherapy Centre website and noticed the \"Book an Appointment\" button leads to the Contact page, which has no form, no online booking and a phone number that isn't a tap-to-call link.\n\nSomeone in pain wants to book in one tap, and a dead end sends them elsewhere.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on your phone and try to call.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:20:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:30:28.593136+00:00",
+   "message_id": "<179317988128.2086.3318022310944433629@musabalam.com>"
   },
   {
    "id": "uk3-08",
@@ -138,8 +144,10 @@
    "body_text": "Hi Carnaby Laser Clinic team,\n\nI spent some time on your Carnaby Laser Clinic website and noticed the top Special Offers deal says \"Exclusive for Cavendish Square\", but your only listed address is Greenwich.\n\nSomeone ready to pay £999 for laser hair removal won't know where to go. Your phone number also can't be tapped to call on a mobile.\n\nYou can check it in 10 seconds: tap Special Offers in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:27:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T09:30:28.593136+00:00",
+   "message_id": "<179317990351.2086.2760158484160895057@musabalam.com>"
   },
   {
    "id": "uk3-09",
