@@ -87,9 +87,11 @@
    "body_text": "Hi Divinia Clinic team,\n\nI spent some time on your Divinia Clinic website and noticed every \"Book Now\" and \"Book an Appointment\" button opens an error page saying the \"endpoint is offline\" instead of a booking form.\n\nThat is how new patients book, so most stop there. The \"Contact Us\" WhatsApp button also has no Saudi country code, so it won't open a chat.\n\nYou can check it in 10 seconds: tap \"Book an Appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:36:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Divinia Clinic team",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316723761.2052.10167907421906959152@musabalam.com>"
   },
   {
    "id": "me2-06",
@@ -104,8 +106,10 @@
    "body_text": "Hi Tariq,\n\nI spent some time on your Nation Stars website and noticed the Agents page still has filters from a bathroom template: \"Department\" offers \"Floating baths\", \"Massage baths\" and \"Floor-standing bath\".\n\nBuyers comparing agencies notice this, and it makes the site look unfinished. The Buy, Rent and Sell boxes on the homepage also share one identical sentence.\n\nYou can check it in 10 seconds: open Agents in the top menu and tap the Department filter.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:42:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316726071.2052.17300644304594661900@musabalam.com>"
   },
   {
    "id": "me2-07",
@@ -120,9 +124,11 @@
    "body_text": "Hi Fahad,\n\nI spent some time on your Skin Vision website and noticed the \"terms and conditions\" link on your booking form goes to an unrelated placeholder website, not your own terms.\n\nPatients who check it land on someone else's site right as they book. Your homepage also plays a six-scene intro before any service or phone number appears.\n\nYou can check it in 10 seconds: tap \"terms and conditions\" under your booking form.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:46:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Fahad",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316728989.2052.5144219870430782819@musabalam.com>"
   },
   {
    "id": "me2-08",
@@ -137,8 +143,10 @@
    "body_text": "Hi El Mehdi,\n\nI spent some time on your NV Real Estate website and noticed the \"Chat with us on WhatsApp\" button under \"Property Advisory Team\" points to the words \"Nova Vision Real Estate\" instead of a phone number, so WhatsApp shows an error.\n\nMost buyers in Abu Dhabi prefer WhatsApp, so every tap on that button is a lost enquiry.\n\nYou can check it in 10 seconds: scroll your homepage to \"Property Advisory Team\" and tap it.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:51:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316732087.2052.9970421993302931980@musabalam.com>"
   },
   {
    "id": "me2-09",
@@ -153,9 +161,11 @@
    "body_text": "Hi Dora Clinic team,\n\nI spent some time on your Dora Clinic website and noticed every \"Book your appointment\" button scrolls to a section saying \"Book from the app\", but there is no App Store or Google Play link on the page.\n\nA patient ready to book has nowhere to tap. Your five branches also show no phone number or street address.\n\nYou can check it in 10 seconds: tap \"Book your appointment\" on your homepage.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T05:56:00Z",
    "local_send_hour_utc": 5,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Dora Clinic team",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316734884.2052.959192192350809802@musabalam.com>"
   },
   {
    "id": "me2-10",
@@ -170,8 +180,10 @@
    "body_text": "Hi Abdul Munam,\n\nI spent some time on your HomeSeekers website and noticed every WhatsApp button on the property cards opens a chat with 321 456 9874, a placeholder number, not your team.\n\nBuyers who tap it never reach you. The \"Call\" button at the top also shows +971 2491 1731 but dials +971 234-567.\n\nYou can check it in 10 seconds: tap WhatsApp on any listing on your homepage and look at the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T06:00:00Z",
    "local_send_hour_utc": 6,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T06:00:34.731099+00:00",
+   "message_id": "<179316737881.2052.13710153317463099222@musabalam.com>"
   },
   {
    "id": "me2-11",
