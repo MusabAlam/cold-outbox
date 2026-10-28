@@ -33,8 +33,10 @@
    "body_text": "Hi National Medical Center team,\n\nI spent some time on your National Medical Center website and noticed the landline in your footer, 043453906, is set to dial \"+043453906\" when tapped, which is not a valid number.\n\nAnyone tapping it gets a failed call instead of your reception. The footer also reads \"Copyright behave 2024\".\n\nYou can check it in 10 seconds: on a phone, scroll to your footer and tap 043453906.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T04:07:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T04:30:27.951559+00:00",
+   "message_id": "<179316183047.2075.9880974277077099549@musabalam.com>"
   },
   {
    "id": "me2-03",
@@ -49,8 +51,10 @@
    "body_text": "Hi Dr Sura,\n\nI spent some time on your Italian Dental Clinic website and noticed your homepage has no phone number and no WhatsApp button anywhere, only \"Book an appointment\".\n\nMost patients here want to call or WhatsApp first. Also, \"Call us Today\" on your service pages dials 054 441 8173, which isn't on your Contact page.\n\nYou can check it in 10 seconds: scroll your homepage on a phone and look for a number to tap.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T04:16:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T04:30:27.951559+00:00",
+   "message_id": "<179316186042.2075.17670228926792548324@musabalam.com>"
   },
   {
    "id": "me2-04",
@@ -65,8 +69,10 @@
    "body_text": "Hi Starry Smile team,\n\nI spent some time on your Starry Smile Dental Centre website and noticed that on a phone, Dr Mithun Shetty's profile page opens a \"Let's chat on WhatsApp\" window that covers most of the screen.\n\nPatients must close it before reading about the dentist. Your booking form also has 9 required fields, including gender and city.\n\nYou can check it in 10 seconds: open his profile on a phone and wait three seconds.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T04:25:00Z",
    "local_send_hour_utc": 4,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T04:30:27.951559+00:00",
+   "message_id": "<179316188524.2075.1537757017764092764@musabalam.com>"
   },
   {
    "id": "me2-05",

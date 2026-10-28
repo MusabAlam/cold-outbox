@@ -1545,5 +1545,26 @@
   "subject": "Digital Implant Clinic team, your landline link dials a broken number",
   "batch": "2026-10-26-middle-east-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T04:30:31.418826+00:00",
+  "to": "info@nationalmed.ae",
+  "subject": "National Medical Center team, footer phone number won't connect",
+  "batch": "2026-10-26-middle-east-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T04:31:01.238616+00:00",
+  "to": "info@italiandentalclinic.com",
+  "subject": "Dr Sura, no phone or WhatsApp on your homepage",
+  "batch": "2026-10-26-middle-east-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T04:31:26.068384+00:00",
+  "to": "info@starrysmileuae.com",
+  "subject": "Starry Smile team, WhatsApp window covers your doctor pages",
+  "batch": "2026-10-26-middle-east-mon2",
+  "status": "sent"
  }
 ]
