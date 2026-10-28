@@ -1720,5 +1720,33 @@
   "subject": "Paulina, your free consultation button opens an error page",
   "batch": "2026-10-26-europe-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:48:25.848335+00:00",
+  "to": "reception@melioradental.co.uk",
+  "subject": "Dr Rai, two popups stacked on your phone homepage",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:48:55.414884+00:00",
+  "to": "info@ivory-dental.co.uk",
+  "subject": "Dr Thornton, two different GDC numbers for you",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:49:18.950786+00:00",
+  "to": "hannihayes98@gmail.com",
+  "subject": "Hunan team, your Reservations page says you open at 11.30pm",
+  "batch": "2026-10-26-uk-wave2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T08:49:44.490103+00:00",
+  "to": "hello@totalchi.com",
+  "subject": "Total Chi team, September promo still on your prices page",
+  "batch": "2026-10-26-uk-wave2",
+  "status": "sent"
  }
 ]

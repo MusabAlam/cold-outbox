@@ -14,8 +14,10 @@
    "body_text": "Hi Hunan team,\n\nI spent some time on your Hunan Restaurant website and noticed the Reservations page says you are open \"Tuesday - Sunday 11.30pm -21.30pm\", and the homepage lists Friday-Saturday as opening at \"12.00 am\".\n\nSomeone planning lunch could read that as closed until late at night and book somewhere else.\n\nYou can check it in 10 seconds: open Reservations from the menu and read the first line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:34:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:48:23.028619+00:00",
+   "message_id": "<179317735841.2068.18064503398347071769@musabalam.com>"
   },
   {
    "id": "uk2-02",
@@ -29,8 +31,10 @@
    "body_text": "Hi Total Chi team,\n\nI spent some time on your Total Chi website and noticed the Group Classes prices page still shows \"SEPTEMBER PROMO: £49.50 for your 1st year\" now we're in late October.\n\nAn out-of-date offer makes new clients wonder whether the other prices are current. The yoga card also reads \"10 Classes (£180)\", which looks like £180 per class rather than £18.\n\nYou can check it in 10 seconds: open Prices, then Group Classes.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:46:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:48:23.028619+00:00",
+   "message_id": "<179317738395.2068.8712027718214496390@musabalam.com>"
   },
   {
    "id": "uk2-03",

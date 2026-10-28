@@ -15,9 +15,11 @@
    "body_text": "Hi Dr Rai,\n\nI spent some time on your Meliora Dental website and noticed that on a phone, the \"We are now open Sundays\" popup opens right on top of the cookie banner, with a chat bubble beside it.\n\nVisitors must clear two layers before seeing anything, and that is when many tap back.\n\nYou can check it in 10 seconds: open the homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:38:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Dr Rai",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:48:23.028619+00:00",
+   "message_id": "<179317730515.2068.12443165443077518782@musabalam.com>"
   },
   {
    "id": "uk3-02",
@@ -32,9 +34,11 @@
    "body_text": "Hi Dr Thornton,\n\nI spent some time on your Ivory Dental website and noticed your About Us page lists you with GDC number 72022, while the Meet the Team page gives you 113816 and shows 72022 under Robert Campbell.\n\nPatients who check a dentist's registration before booking will spot the mismatch. Your own photo is also still a grey placeholder.\n\nYou can check it in 10 seconds: compare your card on both pages.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T08:45:00Z",
    "local_send_hour_utc": 8,
-   "status": "queued",
+   "status": "sent",
    "greeting": "Dr Thornton",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T08:48:23.028619+00:00",
+   "message_id": "<179317733484.2068.10460743396205890180@musabalam.com>"
   },
   {
    "id": "uk3-03",
