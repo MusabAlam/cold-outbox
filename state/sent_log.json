@@ -1643,5 +1643,19 @@
   "subject": "Dr Panayiotou, your Get in touch button does nothing",
   "batch": "2026-10-26-europe-mon1",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:30:36.427983+00:00",
+  "to": "dentalprocy@gmail.com",
+  "subject": "Dr Hadjicharalambous, your doctor links open error pages",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T07:31:00.055168+00:00",
+  "to": "info@drtsitsis.com",
+  "subject": "Dr Tsitsis, your opening hours list Tuesday twice",
+  "batch": "2026-10-26-europe-mon1",
+  "status": "sent"
  }
 ]

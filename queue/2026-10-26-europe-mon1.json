@@ -92,8 +92,10 @@
    "body_text": "Hi Dr Hadjicharalambous,\n\nI spent some time on your Dental Pro Clinic website and noticed the two doctor names in the footer of every page, yours and Dr Ypsilanti's, both open a \"Page not found\" error.\n\nPatients who want to read about their dentist before booking hit a dead end. The booking form also lists you as \"A. Charalampous\".\n\nYou can check it in 10 seconds: scroll to the footer and click \"Dr. Kyriaki Ypsilanti\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:06:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:30:33.214014+00:00",
+   "message_id": "<179317263568.1974.3650688834215686753@musabalam.com>"
   },
   {
    "id": "eu5-06",
@@ -109,8 +111,10 @@
    "body_text": "Hi Dr Tsitsis,\n\nI spent some time on your Dr Stephanos Tsitsis website and noticed the opening hours on your Contact Info page list Tuesday twice and leave out Monday.\n\nPatients planning a Monday visit can't tell whether you are open, and some will ring another clinic. Your Price List page also shows 24 stray \"Â\" symbols.\n\nYou can check it in 10 seconds: open Contact Info and read the first two lines under Working Hours.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T07:14:00Z",
    "local_send_hour_utc": 7,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T07:30:33.214014+00:00",
+   "message_id": "<179317265942.1974.10500395176811786481@musabalam.com>"
   },
   {
    "id": "eu5-07",
