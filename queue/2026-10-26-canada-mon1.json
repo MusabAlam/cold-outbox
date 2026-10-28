@@ -282,8 +282,10 @@
    "body_text": "Hi Dr. Lam,\n\nI spent some time on your Broadway Family Dental Centre website and noticed your Make an Appointment page says \"Fri: Closed\" near the top and \"Fri: 9 am - 5pm\" at the bottom.\n\nPatients who trust the wrong one find a locked door or book elsewhere. Your COVID-19 page also still says \"ready for opening soon\".\n\nYou can check it in 10 seconds: open Make an Appointment and compare both sets of hours.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:40:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320323947.2054.12021893729586441199@musabalam.com>"
   },
   {
    "id": "ca1-16",
@@ -299,8 +301,10 @@
    "body_text": "Hi Dr. Kanani,\n\nI spent some time on your Kitsilano Dental Group website and noticed the red banner at the top of every page still says you are \"looking forward to opening our doors to serve you again\".\n\nA new patient can read that as the office being closed. The site also has no mobile version, so phones show the desktop layout in tiny text.\n\nYou can check it in 10 seconds: open your homepage on your phone.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:45:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320326052.2054.11057231083501574565@musabalam.com>"
   },
   {
    "id": "ca1-17",
@@ -316,8 +320,10 @@
    "body_text": "Hi Dr. Lam and Dr. Khang,\n\nI spent some time on your Davie Dental Clinic website and noticed the first thing visitors see is a Wix advert across the top: \"This website was built on Wix. Create yours today.\"\n\nIt makes a practice with almost 25 years in the West End look like a free trial site. The browser tab also shows no page title.\n\nYou can check it in 10 seconds: open your website and look above your clinic name.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:50:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320328342.2054.1836661819752716655@musabalam.com>"
   },
   {
    "id": "ca1-18",
@@ -333,8 +339,10 @@
    "body_text": "Hi Dr. Huang,\n\nI spent some time on your Cambie Dental Centre website and noticed the \"Book an appointment\" button on your Contact page just jumps back to the top of the page.\n\nThat's the moment someone has decided to come in. Five footer links, including New Patients and Emergency Care, also go nowhere.\n\nYou can check it in 10 seconds: click Book Appointment at the top, then the \"Book an appointment\" button on that page.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:55:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320331024.2054.5012968483883849260@musabalam.com>"
   },
   {
    "id": "ca1-19",
@@ -350,8 +358,10 @@
    "body_text": "Hi Dr. Lam,\n\nI spent some time on your Joyce Station Dental website and noticed the homepage still repeats a COVID notice: \"COVID 19 - OUR OFFICE IS \"OPEN\" TO SERVE YOUR DENTAL NEEDS.\"\n\nIt makes the site look unattended. Your Tuesday hours also read \"8:30am - 4:300pm\" on the Contact page.\n\nYou can check it in 10 seconds: open your homepage and scroll down past the welcome text.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T16:00:00Z",
    "local_send_hour_utc": 16,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320334107.2054.9609362358381889393@musabalam.com>"
   },
   {
    "id": "ca1-20",

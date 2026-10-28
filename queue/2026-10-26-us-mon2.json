@@ -116,9 +116,11 @@
    "body_text": "Hi Dr. Nguyen,\n\nI spent some time on your Planet Dental website and noticed it shows as a shrunken desktop page on phones, and the (702) 656-9497 number isn't tappable on any page.\n\nPatients on a phone must zoom in and dial by hand, and \"Request an Appointment\" only opens a page asking them to call.\n\nYou can check it in 10 seconds: open your homepage on your phone and tap the number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:36:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-06",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320336890.2054.3441922949383976199@musabalam.com>"
   },
   {
    "business": "Truman Orthodontics",
@@ -134,9 +136,11 @@
    "body_text": "Hi Dr. Truman,\n\nI spent some time on your Truman Orthodontics website and noticed the email link on your Contact page shows info@trumanorthodontics.com but actually opens a message to info@trumanorthodontics.com.com.\n\nAnyone who emails you from that page gets a bounce, and most won't try again.\n\nYou can check it in 10 seconds: open your Contact page, click the email address under the three office addresses, and look at the To line.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:45:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-07",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320339775.2054.15633692476290140103@musabalam.com>"
   },
   {
    "business": "Drs. Chin & Pharar Dentistry",
@@ -152,9 +156,11 @@
    "body_text": "Hi Dr. Chin and Dr. Pharar,\n\nI spent some time on your Drs. Chin & Pharar Dentistry website and noticed the desktop menu is white text on a near-white header, so Services and Contact Us are nearly invisible, and so is the practice name in your logo.\n\nVisitors who can't find your contact page often leave instead of booking.\n\nYou can check it in 10 seconds: open your homepage on a laptop and look at the top bar.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T15:54:00Z",
    "local_send_hour_utc": 15,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-08",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T16:00:36.202597+00:00",
+   "message_id": "<179320342357.2054.13823378403614050047@musabalam.com>"
   },
   {
    "business": "Harmony Dental",

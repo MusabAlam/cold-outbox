@@ -2119,5 +2119,61 @@
   "subject": "Re: Lisa, your Book Now button opens a blank page",
   "batch": "2026-10-27-closers",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:00:40.527956+00:00",
+  "to": "bfdcentre@gmail.com",
+  "subject": "Dr. Lam, your website gives two different Friday hours",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:01:01.420927+00:00",
+  "to": "kitsilanodentalgroup@gmail.com",
+  "subject": "Dr. Kanani, your site still shows a COVID reopening notice",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:01:24.245129+00:00",
+  "to": "daviedentalclinic@gmail.com",
+  "subject": "Dr. Lam and Dr. Khang, your website shows a Wix ad",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:01:51.071239+00:00",
+  "to": "info@cambiedentist.com",
+  "subject": "Dr. Huang, your Book an appointment button goes nowhere",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:02:21.905717+00:00",
+  "to": "info@joycestationdental.ca",
+  "subject": "Dr. Lam, your homepage still has a COVID notice",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:02:49.753550+00:00",
+  "to": "planetdental702@gmail.com",
+  "subject": "Dr. Nguyen, phone number can't be tapped on mobile",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:03:18.573865+00:00",
+  "to": "info@trumanorthodontics.com",
+  "subject": "Dr. Truman, Contact page email link has a typo",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T16:03:44.407580+00:00",
+  "to": "info@dentistsoflasvegas.com",
+  "subject": "Drs. Chin and Pharar, menu text invisible on desktop",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
  }
 ]
