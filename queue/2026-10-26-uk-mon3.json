@@ -162,8 +162,10 @@
    "body_text": "Hi Nikee,\n\nI spent some time on your Nikee's Beauty Bar website and noticed the \"BOOK NOW!\" button on every page opens Treatwell's homepage, not your own Treatwell page.\n\nClients ready to book land among hundreds of other salons, and many book one of them instead. Your phone number also can't be tapped to call.\n\nYou can check it in 10 seconds: tap \"BOOK NOW!\" at the top.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:34:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T10:00:36.203920+00:00",
+   "message_id": "<179318163934.2071.6776817537503707104@musabalam.com>"
   },
   {
    "id": "uk3-10",
@@ -178,8 +180,10 @@
    "body_text": "Hi Aurora Laser Care team,\n\nI spent some time on your Aurora Laser Care website and noticed the Gallery page in your main menu only says \"Coming soon.\" with no before and after photos.\n\nResults photos are what convince people to book tattoo or hair removal. The phone icon also dials 0121 420 3735, while every page shows 07913 675261.\n\nYou can check it in 10 seconds: tap Gallery in the menu.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:41:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T10:00:36.203920+00:00",
+   "message_id": "<179318167049.2071.2227072593310837927@musabalam.com>"
   },
   {
    "id": "uk3-11",
@@ -194,8 +198,10 @@
    "body_text": "Hi Dora Beauty Clinic team,\n\nI spent some time on your Dora Beauty Clinic website and noticed the \"Microneedling (Dermapen)\" tile under Our Treatments opens the Laser Hair Removal page instead.\n\nAnyone looking for microneedling gives up there. A leftover template Contact page is also still live, listing \"+312 123 4444\" and \"reception@example\".\n\nYou can check it in 10 seconds: scroll to Our Treatments on the homepage and tap Microneedling (Dermapen).\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:48:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T10:00:36.203920+00:00",
+   "message_id": "<179318169452.2071.13059115331615878228@musabalam.com>"
   },
   {
    "id": "uk3-12",
@@ -210,8 +216,10 @@
    "body_text": "Hi Nails & Beauty 4 You team,\n\nI spent some time on your Nails & Beauty 4 You website and noticed it has no security certificate, so Chrome shows \"Not secure\" in the address bar, and the secure https version doesn't load at all.\n\nThat warning makes new visitors doubt the salon before they see your award-winning work.\n\nYou can check it in 10 seconds: open the site in Chrome and look left of the address.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T09:55:00Z",
    "local_send_hour_utc": 9,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T10:00:36.203920+00:00",
+   "message_id": "<179318172355.2071.213757502532578423@musabalam.com>"
   }
  ],
  "approval_code": "I3440",

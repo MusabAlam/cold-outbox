@@ -1804,5 +1804,33 @@
   "subject": "Stuart, your contact link opens a gambling page",
   "batch": "2026-10-26-uk-wave2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:00:40.496184+00:00",
+  "to": "info@nikee.biz",
+  "subject": "Nikee, your Book Now button opens Treatwell's homepage",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:01:11.524584+00:00",
+  "to": "info@auroralaser.co.uk",
+  "subject": "Aurora Laser Care, Gallery page just says Coming soon",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:01:35.550748+00:00",
+  "to": "info@dorabeauty.co.uk",
+  "subject": "Dora Beauty Clinic, Microneedling opens the wrong page",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T10:02:05.034538+00:00",
+  "to": "guidenson@gmail.com",
+  "subject": "Nails & Beauty 4 You, Chrome marks your site Not secure",
+  "batch": "2026-10-26-uk-mon3",
+  "status": "sent"
  }
 ]
