@@ -225,8 +225,10 @@
    "body_text": "Hi Ottawa Health Group team,\n\nI spent some time on your Ottawa Health Group website and noticed the \"request an appointment\" link on your Downtown location page points to \"localhost\", an address on your web developer's own computer, so it fails for everyone.\n\nPatients ready to book the Downtown clinic get an error instead of your booking form.\n\nYou can check it in 10 seconds: open the Downtown location page, scroll to the last paragraph and tap \"request an appointment\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:35:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T14:00:35.342681+00:00",
+   "message_id": "<179319603750.1965.2326210998566658713@musabalam.com>"
   },
   {
    "id": "ca1-13",
@@ -242,8 +244,10 @@
    "body_text": "Hi Dr. Stewart,\n\nI spent some time on your Ottawa Chiropractic Studio website and noticed the Home, About and Feed links in your footer all open a \"page not found\" error.\n\nVisitors who scroll down looking for more about you hit dead ends instead. The footer also still says \"Copyright 2019\", and the homepage says \"a Ontario licensed Chiropractors\".\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage and tap \"About\".\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:40:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "status": "sent",
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T14:00:35.342681+00:00",
+   "message_id": "<179319606729.1965.11304231071237902399@musabalam.com>"
   },
   {
    "id": "ca1-14",

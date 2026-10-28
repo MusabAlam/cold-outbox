@@ -56,9 +56,11 @@
    "body_text": "Hi Stephanie,\n\nI spent some time on your Heightened Aesthetics website and noticed the \"Services\" link under Quick Links at the bottom of every page opens a \"Page not found\" error.\n\nSomeone scrolling down to find your treatments hits a dead end right before they'd book.\n\nYou can check it in 10 seconds: scroll to the bottom of your homepage and click \"Services\" under Quick Links.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:39:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-03",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T14:00:35.342681+00:00",
+   "message_id": "<179319609489.1965.2394399916977244323@musabalam.com>"
   },
   {
    "business": "DermaMode Spa",
@@ -74,9 +76,11 @@
    "body_text": "Hi DermaMode Spa team,\n\nI spent some time on your DermaMode Spa website and noticed the (813) 566-0226 number in the footer of every page is linked to dial 0-813-566-0226. On a US phone, that leading 0 usually makes the call fail or go to the operator.\n\nYou can check it in 10 seconds: on your phone, scroll to the footer and tap the phone number.\n\nWant me to send the screenshots and the fix? It's free, no call needed.",
    "send_at": "2026-10-28T13:48:00Z",
    "local_send_hour_utc": 13,
-   "status": "queued",
+   "status": "sent",
    "id": "us4-04",
-   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days"
+   "rescheduled": "bounce pause Mon 26 Oct; moved +2 days",
+   "sent_at": "2026-10-28T14:00:35.342681+00:00",
+   "message_id": "<179319612145.1965.17892872019420991281@musabalam.com>"
   },
   {
    "business": "Paradise Dentistry",

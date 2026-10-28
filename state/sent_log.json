@@ -2000,5 +2000,33 @@
   "subject": "Amy, homepage phone link dials a different number",
   "batch": "2026-10-26-us-mon2",
   "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:00:38.295358+00:00",
+  "to": "wecare@ottawahealthgroup.com",
+  "subject": "Ottawa Health Group team, Downtown booking link is broken",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:01:07.890249+00:00",
+  "to": "contact@ottawachiropracticstudio.ca",
+  "subject": "Dr. Stewart, three footer links open error pages",
+  "batch": "2026-10-26-canada-mon1",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:01:35.451962+00:00",
+  "to": "info@heightenedaesthetics.com",
+  "subject": "Stephanie, footer Services link opens Page not found",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
+ },
+ {
+  "at": "2026-10-28T14:02:01.985626+00:00",
+  "to": "support@dermamodespa.com",
+  "subject": "DermaMode Spa, footer phone link adds an extra 0",
+  "batch": "2026-10-26-us-mon2",
+  "status": "sent"
  }
 ]
