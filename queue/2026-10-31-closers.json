@@ -296,6 +296,48 @@
    "send_at": "2026-11-01T15:28:00+00:00",
    "local_send_hour_utc": 15,
    "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-14-close",
+   "business": "Lotus Aesthetics",
+   "to": "mandi@lotusaesthetics.org",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Mandi",
+   "thread_subject": "Mandi, your Reviews page only says \"Coming Soon\"",
+   "subject": "Re: Mandi, your Reviews page only says \"Coming Soon\"",
+   "body_text": "Hi Mandi,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T15:27:00+00:00",
+   "local_send_hour_utc": 15,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-15-close",
+   "business": "JC Family Dental",
+   "to": "jcfamilydentalaz@gmail.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Dr. Chung",
+   "thread_subject": "Dr. Chung, your \"Call us today\" button does nothing",
+   "subject": "Re: Dr. Chung, your \"Call us today\" button does nothing",
+   "body_text": "Hi Dr. Chung,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T15:42:00+00:00",
+   "local_send_hour_utc": 15,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-16-close",
+   "business": "Arizona Dental",
+   "to": "info@arizonadental.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Dr. Gerard",
+   "thread_subject": "Dr. Gerard, two different sets of hours on your site",
+   "subject": "Re: Dr. Gerard, two different sets of hours on your site",
+   "body_text": "Hi Dr. Gerard,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T15:49:00+00:00",
+   "local_send_hour_utc": 15,
+   "status": "queued"
   }
  ],
  "approval_code": "GMPR4",

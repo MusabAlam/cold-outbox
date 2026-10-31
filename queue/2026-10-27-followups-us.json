@@ -279,7 +279,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-14",
    "sent_at": "2026-10-27T16:00:36.329826+00:00",
-   "message_id": "<179311684155.2055.5769558758397285368@musabalam.com>"
+   "message_id": "<179311684155.2055.5769558758397285368@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "JC Family Dental",
@@ -298,7 +299,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-15",
    "sent_at": "2026-10-27T16:00:36.329826+00:00",
-   "message_id": "<179311686887.2055.1437712605029516403@musabalam.com>"
+   "message_id": "<179311686887.2055.1437712605029516403@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Arizona Dental",
@@ -317,7 +319,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-16",
    "sent_at": "2026-10-27T16:00:36.329826+00:00",
-   "message_id": "<179311689645.2055.14524038781383355822@musabalam.com>"
+   "message_id": "<179311689645.2055.14524038781383355822@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Kat Smart Aesthetics",
