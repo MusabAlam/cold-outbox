@@ -1,0 +1,77 @@
+{
+ "batch_id": "2026-10-31-closers",
+ "approval": "pending",
+ "created": "2026-10-31T09:00:40.730569+00:00",
+ "items": [
+  {
+   "id": "2026-10-27-followups-uk-01-close",
+   "business": "Avalon Care Dental Practice",
+   "to": "info@avaloncaredentalpractice.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Nicole",
+   "thread_subject": "Nicole, the email link on your site bounces",
+   "subject": "Re: Nicole, the email link on your site bounces",
+   "body_text": "Hi Nicole,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T08:22:00+00:00",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-02-close",
+   "business": "The Vallance Dental Centre",
+   "to": "reception@vallancedentalcentre.com",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Kelsie",
+   "thread_subject": "Kelsie, a homepage Contact Us button does nothing",
+   "subject": "Re: Kelsie, a homepage Contact Us button does nothing",
+   "body_text": "Hi Kelsie,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T08:12:00+00:00",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-03-close",
+   "business": "Manchester Dental",
+   "to": "info@manchesterdental.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Nafees",
+   "thread_subject": "Nafees, chiropody listed on your dental homepage",
+   "subject": "Re: Nafees, chiropody listed on your dental homepage",
+   "body_text": "Hi Nafees,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T08:18:00+00:00",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-04-close",
+   "business": "Excel Dental",
+   "to": "info@exceldental.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Moiz",
+   "thread_subject": "Moiz, your Gallery page shows an error",
+   "subject": "Re: Moiz, your Gallery page shows an error",
+   "body_text": "Hi Moiz,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T08:22:00+00:00",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-05-close",
+   "business": "Clarity Dental Clinic",
+   "to": "info@claritydentalclinic.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Suleman",
+   "thread_subject": "Suleman, your website shows a security warning",
+   "subject": "Re: Suleman, your website shows a security warning",
+   "body_text": "Hi Suleman,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T08:02:00+00:00",
+   "local_send_hour_utc": 8,
+   "status": "queued"
+  }
+ ]
+}

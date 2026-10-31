@@ -19,7 +19,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-01",
    "sent_at": "2026-10-27T09:00:34.890894+00:00",
-   "message_id": "<179309163786.2052.9881968644849803217@musabalam.com>"
+   "message_id": "<179309163786.2052.9881968644849803217@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "The Vallance Dental Centre",
@@ -38,7 +39,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-02",
    "sent_at": "2026-10-27T09:00:34.890894+00:00",
-   "message_id": "<179309166681.2052.9979105776862071411@musabalam.com>"
+   "message_id": "<179309166681.2052.9979105776862071411@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Manchester Dental",
@@ -57,7 +59,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-03",
    "sent_at": "2026-10-27T09:00:34.890894+00:00",
-   "message_id": "<179309169764.2052.1927946872502582228@musabalam.com>"
+   "message_id": "<179309169764.2052.1927946872502582228@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Excel Dental",
@@ -76,7 +79,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-04",
    "sent_at": "2026-10-27T09:00:34.890894+00:00",
-   "message_id": "<179309172848.2052.9595067749615850092@musabalam.com>"
+   "message_id": "<179309172848.2052.9595067749615850092@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Clarity Dental Clinic",
@@ -95,7 +99,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-05",
    "sent_at": "2026-10-27T09:00:34.890894+00:00",
-   "message_id": "<179309176034.2052.11158979078793942393@musabalam.com>"
+   "message_id": "<179309176034.2052.11158979078793942393@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Broom Lane Dental Care",
