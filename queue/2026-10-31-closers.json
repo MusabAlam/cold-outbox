@@ -170,6 +170,34 @@
    "send_at": "2026-11-01T13:00:00+00:00",
    "local_send_hour_utc": 13,
    "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-05-close",
+   "business": "Divine Skin",
+   "to": "lianna@divineskinslc.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Lianna",
+   "thread_subject": "Lianna, your Reviews link goes to an error page",
+   "subject": "Re: Lianna, your Reviews link goes to an error page",
+   "body_text": "Hi Lianna,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T14:16:00+00:00",
+   "local_send_hour_utc": 14,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-06-close",
+   "business": "BosBeauty",
+   "to": "2bosbeauty@gmail.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Boston",
+   "thread_subject": "Boston, your Salt Lake phone number calls St. George",
+   "subject": "Re: Boston, your Salt Lake phone number calls St. George",
+   "body_text": "Hi Boston,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T14:27:00+00:00",
+   "local_send_hour_utc": 14,
+   "status": "queued"
   }
  ],
  "approval_code": "GMPR4",

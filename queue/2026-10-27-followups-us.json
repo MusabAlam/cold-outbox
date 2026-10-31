@@ -99,7 +99,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-05",
    "sent_at": "2026-10-27T14:43:05.534725+00:00",
-   "message_id": "<179311224052.2136.16359903117918828499@musabalam.com>"
+   "message_id": "<179311224052.2136.16359903117918828499@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "BosBeauty",
@@ -118,7 +119,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-06",
    "sent_at": "2026-10-27T14:43:05.534725+00:00",
-   "message_id": "<179311226787.2136.4313173814726865818@musabalam.com>"
+   "message_id": "<179311226787.2136.4313173814726865818@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Altitude Med Spa",
