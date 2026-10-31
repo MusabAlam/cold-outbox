@@ -19,7 +19,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-01",
    "sent_at": "2026-10-27T14:00:39.069817+00:00",
-   "message_id": "<179310975088.1946.2024660645998670259@musabalam.com>"
+   "message_id": "<179310975088.1946.2024660645998670259@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "T Nails & Spa",
@@ -38,7 +39,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-02",
    "sent_at": "2026-10-27T14:00:39.069817+00:00",
-   "message_id": "<179310977806.1946.8993384367957451902@musabalam.com>"
+   "message_id": "<179310977806.1946.8993384367957451902@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "CrossFit Fair Oaks Ranch",
@@ -57,7 +59,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-03",
    "sent_at": "2026-10-27T14:00:39.069817+00:00",
-   "message_id": "<179310981462.1946.14468358897620931907@musabalam.com>"
+   "message_id": "<179310981462.1946.14468358897620931907@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "John the Greek Restaurant",
@@ -76,7 +79,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-04",
    "sent_at": "2026-10-27T14:00:39.069817+00:00",
-   "message_id": "<179310984882.1946.7465542871545104164@musabalam.com>"
+   "message_id": "<179310984882.1946.7465542871545104164@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Divine Skin",
