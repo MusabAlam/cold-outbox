@@ -548,6 +548,34 @@
    "send_at": "2026-11-01T19:31:00+00:00",
    "local_send_hour_utc": 19,
    "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-33-close",
+   "business": "Kaua'i Medspa",
+   "to": "donna@kauaimedspa.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Donna",
+   "thread_subject": "Donna, an \"AI Agent Test\" card on your homepage",
+   "subject": "Re: Donna, an \"AI Agent Test\" card on your homepage",
+   "body_text": "Hi Donna,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T19:47:00+00:00",
+   "local_send_hour_utc": 19,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-34-close",
+   "business": "Aesthetics & Cosmetics",
+   "to": "shaheen@aestheticsandcosmetics.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Shaheen",
+   "thread_subject": "Shaheen, \"Costmetics\" in your Google listing",
+   "subject": "Re: Shaheen, \"Costmetics\" in your Google listing",
+   "body_text": "Hi Shaheen,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T19:40:00+00:00",
+   "local_send_hour_utc": 19,
+   "status": "queued"
   }
  ],
  "approval_code": "GMPR4",

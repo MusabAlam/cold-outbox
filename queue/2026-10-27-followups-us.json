@@ -658,7 +658,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-33",
    "sent_at": "2026-10-27T19:43:57.759639+00:00",
-   "message_id": "<179313024150.2102.8214061890353040010@musabalam.com>"
+   "message_id": "<179313024150.2102.8214061890353040010@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Aesthetics & Cosmetics",
@@ -677,7 +678,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-34",
    "sent_at": "2026-10-27T19:43:57.759639+00:00",
-   "message_id": "<179313027082.2102.8977192447506905983@musabalam.com>"
+   "message_id": "<179313027082.2102.8977192447506905983@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Olakino Wellness Center",
