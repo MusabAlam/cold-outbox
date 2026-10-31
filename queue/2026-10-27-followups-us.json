@@ -358,7 +358,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-18",
    "sent_at": "2026-10-27T17:00:36.662886+00:00",
-   "message_id": "<179312047503.1964.4006990751667262757@musabalam.com>"
+   "message_id": "<179312047503.1964.4006990751667262757@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "You Beauty Lounge",
@@ -377,7 +378,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-19",
    "sent_at": "2026-10-27T17:00:36.662886+00:00",
-   "message_id": "<179312051109.1964.11693650057895095502@musabalam.com>"
+   "message_id": "<179312051109.1964.11693650057895095502@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "North Star Plastic Surgery",
@@ -396,7 +398,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-20",
    "sent_at": "2026-10-27T17:00:36.662886+00:00",
-   "message_id": "<179312054316.1964.5252429414799259655@musabalam.com>"
+   "message_id": "<179312054316.1964.5252429414799259655@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Anchorage Dermatology & Cosmetics",
@@ -415,7 +418,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-21",
    "sent_at": "2026-10-27T17:00:36.662886+00:00",
-   "message_id": "<179312056922.1964.3702014135677121179@musabalam.com>"
+   "message_id": "<179312056922.1964.3702014135677121179@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Niche aesthetics + wellness",
@@ -434,7 +438,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-22",
    "sent_at": "2026-10-27T17:30:30.489471+00:00",
-   "message_id": "<179312223417.2064.591768838134220790@musabalam.com>"
+   "message_id": "<179312223417.2064.591768838134220790@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Honolulu MedSpa",
