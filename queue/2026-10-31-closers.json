@@ -576,6 +576,34 @@
    "send_at": "2026-11-01T19:40:00+00:00",
    "local_send_hour_utc": 19,
    "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-35-close",
+   "business": "Olakino Wellness Center",
+   "to": "hello@olakinowellnesscenter.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Christina",
+   "thread_subject": "Christina, your phone number can't be tapped",
+   "subject": "Re: Christina, your phone number can't be tapped",
+   "body_text": "Hi Christina,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T19:21:00+00:00",
+   "local_send_hour_utc": 19,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-us-36-close",
+   "business": "Katie Baliaris Aesthetics",
+   "to": "soulbeautykauai@gmail.com",
+   "region": "us",
+   "kind": "closer",
+   "greeting": "Katie",
+   "thread_subject": "Katie, your consent form link leads to a \"Page not found\"",
+   "subject": "Re: Katie, your consent form link leads to a \"Page not found\"",
+   "body_text": "Hi Katie,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T19:08:00+00:00",
+   "local_send_hour_utc": 19,
+   "status": "queued"
   }
  ],
  "approval_code": "GMPR4",

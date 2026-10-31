@@ -698,7 +698,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-35",
    "sent_at": "2026-10-27T20:00:36.246479+00:00",
-   "message_id": "<179313123933.2086.10609901759764541999@musabalam.com>"
+   "message_id": "<179313123933.2086.10609901759764541999@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Katie Baliaris Aesthetics",
@@ -717,7 +718,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-us-36",
    "sent_at": "2026-10-27T20:00:36.246479+00:00",
-   "message_id": "<179313127569.2086.15538222025786491189@musabalam.com>"
+   "message_id": "<179313127569.2086.15538222025786491189@musabalam.com>",
+   "closer_queued": true
   }
  ],
  "approval_code": "RYBB3",
