@@ -119,7 +119,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-06",
    "sent_at": "2026-10-27T09:30:29.580245+00:00",
-   "message_id": "<179309343201.2021.16335392192714426768@musabalam.com>"
+   "message_id": "<179309343201.2021.16335392192714426768@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Victoria Clinic",
@@ -138,7 +139,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-07",
    "sent_at": "2026-10-27T09:30:29.580245+00:00",
-   "message_id": "<179309346509.2021.8488855430249183065@musabalam.com>"
+   "message_id": "<179309346509.2021.8488855430249183065@musabalam.com>",
+   "closer_queued": true
   },
   {
    "business": "Poundswick Lane Dental Practice",
@@ -157,7 +159,8 @@
    "status": "sent",
    "id": "2026-10-27-followups-uk-08",
    "sent_at": "2026-10-27T09:30:29.580245+00:00",
-   "message_id": "<179309349118.2021.3753656882599370752@musabalam.com>"
+   "message_id": "<179309349118.2021.3753656882599370752@musabalam.com>",
+   "closer_queued": true
   }
  ],
  "approval_code": "RRHSE",

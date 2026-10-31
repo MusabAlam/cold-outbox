@@ -72,6 +72,50 @@
    "send_at": "2026-11-01T08:02:00+00:00",
    "local_send_hour_utc": 8,
    "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-06-close",
+   "business": "Broom Lane Dental Care",
+   "to": "admin@smilecare.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Broom Lane Dental Care team",
+   "thread_subject": "Broom Lane Dental Care, your website is offline",
+   "subject": "Re: Broom Lane Dental Care, your website is offline",
+   "body_text": "Hi Broom Lane Dental Care team,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T09:32:00+00:00",
+   "local_send_hour_utc": 9,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-07-close",
+   "business": "Victoria Clinic",
+   "to": "info@victoriaclinic.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Maria",
+   "thread_subject": "Maria, your homepage lists two different closing times",
+   "subject": "Re: Maria, your homepage lists two different closing times",
+   "body_text": "Hi Maria,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T09:48:00+00:00",
+   "local_send_hour_utc": 9,
+   "status": "queued"
+  },
+  {
+   "id": "2026-10-27-followups-uk-08-close",
+   "business": "Poundswick Lane Dental Practice",
+   "to": "reception@poundswickdentalpractice.co.uk",
+   "region": "eu",
+   "kind": "closer",
+   "greeting": "Poundswick Lane Dental Practice team",
+   "thread_subject": "Poundswick Lane, your phone number can't be tapped",
+   "subject": "Re: Poundswick Lane, your phone number can't be tapped",
+   "body_text": "Hi Poundswick Lane Dental Practice team,\n\nI'll stop here so I'm not filling your inbox. If you ever want the list of fixes, just reply \"send it\" and I'll share it.\n\nWishing you a great season.",
+   "send_at": "2026-11-01T09:45:00+00:00",
+   "local_send_hour_utc": 9,
+   "status": "queued"
   }
- ]
+ ],
+ "approval_code": "GMPR4",
+ "digest_sent": "2026-10-31T09:30:29.769555+00:00"
 }
