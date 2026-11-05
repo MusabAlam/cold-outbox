@@ -1,0 +1,48 @@
+{
+ "batch_id": "2026-11-09-monday-dealbreakers",
+ "approval": "pending",
+ "items": [
+  {
+   "id": "nov9-03",
+   "business": "Bike Bar",
+   "to": "hello@bikebar.fit",
+   "region": "au",
+   "kind": "first",
+   "niche": "Gyms / fitness studios",
+   "country": "Australia",
+   "subject": "Lauren and JD, hidden casino links on your site",
+   "body_text": "Hi Lauren and JD,\n\nYour Bike Bar homepage has 13 hidden links to casino sites in its code. Riders can't see them, but Google can.\n\nThat usually means someone got into the site, and if Google spots it, it can flag or bury the site, so fewer people find you when searching for spin classes in Perth.\n\nYou can see it in 10 seconds: open your homepage, press Ctrl+U and search the page for \"casino\".\n\nWant me to send a screenshot and the fix? It's free.",
+   "send_at": "2026-11-09T00:40:00Z",
+   "local_send_hour_utc": 0,
+   "status": "queued"
+  },
+  {
+   "id": "nov9-01",
+   "business": "Injury Solution Law Firm, LLC",
+   "to": "info@injurysolutionlaw.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "law firm",
+   "country": "USA",
+   "subject": "Felipe, your website opens a security warning",
+   "body_text": "Hi Felipe,\n\nI tried to open your Injury Solution Law Firm website and Chrome showed a full-page \"Your connection is not private\" warning, on my phone and laptop. Its security certificate expired in August 2025.\n\nSomeone looking for a free consultation will usually leave at that screen and call the next firm.\n\nYou can see it in 10 seconds: open your website in Chrome on your phone.\n\nWant me to send a screenshot and the fix? It's free.",
+   "send_at": "2026-11-09T14:35:00Z",
+   "local_send_hour_utc": 14,
+   "status": "queued"
+  },
+  {
+   "id": "nov9-02",
+   "business": "Arcadia Dental Arts",
+   "to": "office@smilearcadia.com",
+   "region": "us",
+   "kind": "first",
+   "niche": "Dental clinics",
+   "country": "USA",
+   "subject": "Dr Pappas, your website shows a security warning",
+   "body_text": "Hi Dr Pappas,\n\nI tried to open your Arcadia Dental Arts website and got a full-page \"Your connection is not private\" warning on my phone and laptop. The security certificate expired on July 6.\n\nMost new patients will hit Back and call another dentist.\n\nYou can see it in 10 seconds: open Chrome and type the https version of your website address.\n\nWant me to send a screenshot and the fix? It's free.",
+   "send_at": "2026-11-09T15:40:00Z",
+   "local_send_hour_utc": 15,
+   "status": "queued"
+  }
+ ]
+}
