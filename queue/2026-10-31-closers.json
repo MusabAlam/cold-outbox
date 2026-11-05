@@ -1,6 +1,6 @@
 {
  "batch_id": "2026-10-31-closers",
- "approval": "pending",
+ "approval": "cancelled",
  "created": "2026-10-31T09:00:40.730569+00:00",
  "items": [
   {
@@ -607,5 +607,7 @@
   }
  ],
  "approval_code": "GMPR4",
- "digest_sent": "2026-10-31T09:30:29.769555+00:00"
+ "digest_sent": "2026-10-31T09:30:29.769555+00:00",
+ "cancelled_at": "2026-11-05T19:12:24.227937+00:00",
+ "cancelled_via": "Musab in chat with Claude"
 }
